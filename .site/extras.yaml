@@ -1,0 +1,185 @@
+# Configuração do conversor Google Docs -> notas do Obsidian/site.
+# Pode editar à vontade. Depois de editar, rode .site/atualizar.sh para publicar.
+
+# Pasta de cada aba principal do Omnibus.
+# Abas novas que não estiverem aqui viram uma pasta com o próprio nome.
+pastas:
+  "Omnibus": "Arcos"
+  "Edoran: O Grande Continente": "Lugares"
+  "Deuses": "Deuses"
+  "Personagens": "Personagens"
+  "Livros e cartas": "Livros e cartas"
+
+# Nome da nota quando ele deve ser diferente do título da aba.
+# Sem regra aqui, o nome é o título até a primeira vírgula (e ":" vira " -").
+nomes:
+  "Omnibus": "Prólogo"
+  "Duque Cesar Arlnd": "Cesar Arlnd"
+  "Duquesa Flea Thyon": "Flea Thyon"
+  "Duque Xanxus Gard": "Xanxus Gard"
+  "Duque Garamond Leope": "Garamond Leope"
+  "Duque Vicius Higfre": "Vicius Higfre"
+  "Duque Desmond Thorncrest": "Desmond Thorncrest"
+  "Rei Nuthre I": "Rei Nuthre"
+  "Garshnak Gromkar": "Garshnak"
+
+# Outros nomes pelos quais cada nota é citada no texto (para criar os links).
+apelidos:
+  "Bel'Agur": ["Belagur"]
+  "Fogbound Firewood": ["Firewood"]
+  "Cesar Arlnd": ["Duque Cesar Arlnd"]
+  "Flea Thyon": ["Duquesa Flea Thyon"]
+  "Xanxus Gard": ["Duque Xanxus Gard"]
+  "Garamond Leope": ["Duque Garamond Leope"]
+  "Vicius Higfre": ["Duque Vicius", "Vicius"]
+  "Desmond Thorncrest": ["Duque Desmond", "Desmond"]
+  "Rei Nuthre": ["Nuthre"]
+  "Lady Maria": ["Maria"]
+  "Mikha": ["Lorde Mikha"]
+  "Rainha Yilva": ["Yilva"]
+  "Cassian": ["Lobo Cinzento"]
+  "Lady Celeste Vaelor": ["Lady Celeste", "Celeste"]
+  "Hiff": ["Hiff O Iluminado"]
+  "O Homem da Máscara de Ferro": ["homem da máscara de ferro", "Homem da Máscara de Ferro"]
+  "Lazarus": ["Lazarus Morven"]
+  "Garshnak": ["Garshnak Gromkar", "Gashnack", "Karshnak", "Garshnak Grom'kar", "Gashnak"]
+  "Ignes": ["Ignis"]
+  "Solon": ["Sólon", "Mestre Solon"]
+
+# Tag de cada pasta (usada na busca do Obsidian).
+tags_por_pasta:
+  "Arcos": "arco"
+  "Lugares": "lugar"
+  "Deuses": "deus"
+  "Personagens": "personagem"
+  "Organizações e objetos": "organização"
+  "Livros e cartas": "carta"
+
+# Notas que não têm aba no Omnibus. Se um dia alguém criar uma aba com o
+# mesmo nome no Google Docs, a aba passa a valer e a nota daqui é ignorada.
+notas_extras:
+  - nome: "Soma"
+    pasta: "Personagens/Jogadores"
+    texto: "Filha de Lady Maria, revelou ser uma Dhampir ligada a um antigo projeto de arma alimentada por mil almas criado por sua família. Jurou vingança depois da execução da mãe. Rompeu o pacto com Lazarus ao entregar os ossos misteriosos a Solon. Recebeu de Sigrun Thorncrest a última carta de Desmond Thorncrest, e Tombadir lhe deixou um recado: Lila está esperando."
+  - nome: "Bram"
+    pasta: "Personagens/Jogadores"
+    texto: "Lança do Lobo de Cinza. Recebeu do Comandante Orsk a missão de descobrir o que aconteceu com os quarenta soldados desaparecidos da Companhia."
+  - nome: "Meggie"
+    pasta: "Personagens/Jogadores"
+    texto: "Integrante do grupo, presente nas Raízes do Éter quando Gideon Vance apareceu."
+  - nome: "Dahlia"
+    pasta: "Personagens/Jogadores"
+    apelidos: ["Dhalia"]
+    texto: "Integrante da companhia contratada por Lazarus."
+  - nome: "Aisha"
+    pasta: "Personagens/Jogadores"
+    texto: "Integrante do grupo original formado sob a tutela do Lobo Cinzento. Sua vila é Owl Groove."
+  - nome: "Aurora"
+    pasta: "Personagens/Jogadores"
+    texto: "Integrante do grupo original formado sob a tutela do Lobo Cinzento."
+  - nome: "Silvern"
+    pasta: "Personagens/Jogadores"
+    texto: "Integrante da companhia contratada por Lazarus."
+  - nome: "Oliver"
+    pasta: "Personagens/Jogadores"
+    texto: "Integrante da companhia contratada por Lazarus."
+  - nome: "Términa"
+    pasta: "Personagens/Nobreza de Xhalteah"
+    apelidos: ["Termina"]
+    texto: "A legítima herdeira do trono de Xhalteah, encontrada por Boorbach. Revelou sua identidade ao povo orc e recebeu a lealdade dos cinco clãs. Foi o gatilho do plano de Gideon Vance contra Zoltan. Foi morta por Hiff com a espada de Alaggio quando protegia Boorbach."
+  - nome: "Sigrun Thorncrest"
+    pasta: "Personagens/O Norte"
+    apelidos: ["Sigrun"]
+    texto: "Filha de Desmond Thorncrest, 19 anos, herdeira de um título sem exército. Recusou o perdão de Hiff no Conselho do Sino Rachado e entregou a Soma a última carta do pai."
+  - nome: "Edric Moran"
+    pasta: "Personagens/O Norte"
+    apelidos: ["Lorde Edric Moran", "Moran"]
+    texto: "O lorde mais rico que sobrou no Norte. No Conselho do Sino Rachado, defendeu aceitar o perdão de Hiff."
+  - nome: "Hask Brenner"
+    pasta: "Personagens/O Norte"
+    apelidos: ["Marechal Hask Brenner", "Hask"]
+    texto: "O velho marechal de Desmond Thorncrest. Perdeu um braço na última batalha. Restam a ele trezentos homens, cem em condições de lutar."
+  - nome: "Orsk"
+    pasta: "Personagens/O Norte"
+    apelidos: ["Comandante Orsk"]
+    texto: "Comandante do Lobo de Cinza, a Companhia de Vil'Aviv contratada por Desmond Thorncrest. Deu a Bram a missão de encontrar os quarenta soldados desaparecidos."
+  - nome: "Caius Merrow"
+    pasta: "Personagens/Ordem da Cruz"
+    apelidos: ["Inquisidor Caius Merrow", "Merrow"]
+    texto: "Inquisidor de Hiff no Norte. Chegou em \"missão de paz\" durante a Trégua da Neve, oferecendo perdão aos lordes e recolhendo \"hereges\"."
+  - nome: "Gideon Vance"
+    pasta: "Personagens/Arqui-magos"
+    apelidos: ["Gideon"]
+    texto: "Arquimago exilado pelo Coro dos Arquimagos há cinquenta anos. Apareceu nas Raízes do Éter para impedir Solon de matar o grupo e propôs o plano que derrotou Zoltan."
+  - nome: "Zoltan"
+    pasta: "Personagens/Inimigos"
+    apelidos: ["Zhaitan"]
+    texto: "O dragão necromante. Destruiu Celegon e apodreceu as Linhas de Ley. Foi derrotado no plano de Gideon Vance."
+  - nome: "Vruk"
+    pasta: "Personagens/Gorgol e os Clãs Orcs"
+    texto: "O traidor que abriu os portões de Gorgol a Zoltan, apontado por Garshnak."
+  - nome: "Lila"
+    pasta: "Personagens/Outros"
+    texto: "Citada por Tombadir no recado a Soma: \"Se sobreviver, volte para casa. Lila está esperando.\""
+  - nome: "Alaggio"
+    pasta: "Personagens/Outros"
+    apelidos: ["Alagio", "Herói Alaggio"]
+    texto: "O herói lendário que enfrentou o Rei Demônio e cravou sua espada numa rocha no centro de Xhalteah."
+  - nome: "King's Icewell"
+    pasta: "Lugares"
+    texto: "Cidade de mercado ao pé do Bastião de Thorncrest, no Norte. Onde aconteceu o Conselho do Sino Rachado durante a Trégua da Neve."
+  - nome: "Bastião de Thorncrest"
+    pasta: "Lugares"
+    texto: "A fortaleza de Desmond Thorncrest, acima de King's Icewell, defendida pelo Lobo de Cinza."
+  - nome: "Nelvar Mines"
+    pasta: "Lugares"
+    texto: "Antigas minas de prata transformadas em prisão pela Inquisição. Onde o grupo encontrou os soldados de Vil'Aviv e enfrentou o Balrog."
+  - nome: "Fort Kelra"
+    pasta: "Lugares"
+    apelidos: ["Forte Kelra"]
+    texto: "Fortaleza do Lorde Mikha. Para onde o grupo se teleportou depois de derrotar o Balrog."
+  - nome: "O'del Manor"
+    pasta: "Lugares"
+    texto: "Domínio governado por Tombadir."
+  - nome: "Tanah"
+    pasta: "Lugares"
+    texto: "Residência de Solon, onde aconteceu o Grande Conselho."
+  - nome: "Zoldrah"
+    pasta: "Lugares"
+    apelidos: ["Academia Arcana de Zoldrah"]
+    texto: "Sede da Academia Arcana, com as Raízes do Éter e o Planetário Arcano."
+  - nome: "Belegor"
+    pasta: "Lugares"
+    texto: "Reino de Ignes. Não confundir com Bel'Agur."
+  - nome: "Vil'Aviv"
+    pasta: "Lugares"
+    texto: "Cidade de onde vêm as Companhias, como o Lobo de Cinza."
+  - nome: "Owl Groove"
+    pasta: "Lugares"
+    texto: "A vila de Aisha, encontrada inexplicavelmente deserta."
+  - nome: "Verdantes"
+    pasta: "Lugares"
+    texto: "Terra natal de Boorbach, onde vive Aldric."
+  - nome: "Xylidur"
+    pasta: "Lugares"
+    texto: "Seu símbolo estava na arma do crime exibida por Vicius Higfre no julgamento."
+  - nome: "Ruínas de Tharin"
+    pasta: "Lugares"
+    texto: "Na Ilha da Rocha Partida. Onde Garshnak fechou os portões do mausoléu para garantir a fuga do grupo."
+  - nome: "Lobo de Cinza"
+    pasta: "Organizações e objetos"
+    texto: "A Companhia de Vil'Aviv contratada por Desmond Thorncrest para defender o Bastião de Thorncrest até o degelo. Comandada por Orsk."
+  - nome: "Ordem da Cruz"
+    pasta: "Organizações e objetos"
+    apelidos: ["Inquisição"]
+    texto: "O culto liderado por Hiff. Durante a Trégua da Neve, age no Norte como a Inquisição."
+  - nome: "Lâmina Escarlate"
+    pasta: "Organizações e objetos"
+    texto: "Guilda de vampiros liderada por Lazarus."
+  - nome: "Clã Gromkar"
+    pasta: "Organizações e objetos"
+    apelidos: ["Gromkar", "Grom'kar"]
+    texto: "Um dos cinco clãs de Gorgol, hoje comandado por Boorbach."
+  - nome: "Colar Vivre"
+    pasta: "Organizações e objetos"
+    texto: "A relíquia capaz de revelar o verdadeiro descendente do herói Alaggio."

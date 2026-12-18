@@ -1,0 +1,4025 @@
+{
+ "titulo": "Omnibus: Domínio dos Monarcas",
+ "abas": [
+  {
+   "id": "t.0",
+   "titulo": "Omnibus",
+   "paragrafos": [
+    {
+     "s": "TITLE",
+     "r": [
+      {
+       "t": "Omnibus\n",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "s": "SUBTITLE",
+     "r": [
+      {
+       "t": "Domínio dos Monarcas\n"
+      }
+     ]
+    },
+    {
+     "s": "NORMAL_TEXT",
+     "r": [
+      {
+       "t": "\n"
+      }
+     ]
+    },
+    {
+     "s": "NORMAL_TEXT",
+     "r": [
+      {
+       "t": "Na magnífica cidade de Xhalteah, uma falsa calmaria envolvia os reinos. As cicatrizes invisíveis da guerra persistem, sussurrando nos corações daqueles que ainda se lembravam dos dias sombrios em que a terra tremia sob o jugo demoníaco. Há séculos, corajosos guerreiros uniram forças para enfrentar o terror que ameaçava devorar toda a terra. Eles lutaram com bravura e sacrifício, selando finalmente o mal em seu abismo sombrio.\n"
+      }
+     ]
+    },
+    {
+     "s": "NORMAL_TEXT",
+     "r": [
+      {
+       "t": "\n"
+      }
+     ]
+    },
+    {
+     "s": "NORMAL_TEXT",
+     "r": [
+      {
+       "t": "Xhalteah, uma cidade aninhada entre colinas verdejantes e florestas antigas, erguia-se como um bastião de comércio e cultura. Suas muralhas altivas e torres majestosas testemunharam eras de prosperidade e intrigas. Nos dias atuais, os mercados pulsam com vida, os artífices exibiam suas obras e os eruditos buscavam sabedoria nas bibliotecas. O aroma de especiarias exóticas flutuava no ar, enquanto os mercadores exibiam suas mercadorias vindas de terras distantes, cada uma carregando consigo narrativas de aventuras e maravilhas desconhecidas.\n"
+      }
+     ]
+    },
+    {
+     "s": "NORMAL_TEXT",
+     "r": [
+      {
+       "t": "\n"
+      }
+     ]
+    },
+    {
+     "s": "NORMAL_TEXT",
+     "r": [
+      {
+       "t": "No entanto, nem tudo era tranquilidade e harmonia. O Rei Nuthre de Xhalteah, uma figura venerada por muitos, encontrava-se enfermo. Sua saúde debilitada projetava uma sombra sobre o reino, gerando ansiedade e incerteza entre seus súditos. Com a ausência de um herdeiro direto, a linha de sucessão tornava-se obscura, deixando o trono vulnerável à ganância e ambição dos nobres por poder.\n"
+      }
+     ]
+    },
+    {
+     "s": "NORMAL_TEXT",
+     "r": [
+      {
+       "t": "\n"
+      }
+     ]
+    },
+    {
+     "s": "NORMAL_TEXT",
+     "r": [
+      {
+       "t": "Então veio o anúncio crucial. O Rei Nuthre convocou os cidadãos de todos os recantos do reino para uma assembleia na praça central de Xhalteah. Rumores incendiaram-se como labaredas, alimentando a especulação e a curiosidade. O que estaria o monarca planejando? A notícia do anúncio iminente atraiu uma multidão fervorosa para a cidade. De todos os cantos de Xhalteah, indivíduos de diversas esferas da vida convergiram para presenciar o evento que prometia moldar o futuro do reino. Nobres, camponeses e aventureiros, todos se reuniram na praça, aguardando com expectativa o desenrolar dos acontecimentos.\n"
+      }
+     ]
+    },
+    {
+     "s": "NORMAL_TEXT",
+     "r": [
+      {
+       "t": "\n"
+      }
+     ]
+    },
+    {
+     "s": "NORMAL_TEXT",
+     "r": [
+      {
+       "t": "Assim, enquanto todos os olhares se voltavam para a figura do Rei Nuthre no palco público, os verdadeiros jogos de poder desdobravam-se nas sombras, onde interesses obscuros moviam-se como peças em um tabuleiro mortal. Herois improváveis e vilões astutos estavam prestes a serem lançados nesse turbilhão de traição e ambição, determinados a moldar o destino de Xhalteah de acordo com suas próprias vontades.\n"
+      }
+     ]
+    },
+    {
+     "s": "NORMAL_TEXT",
+     "r": [
+      {
+       "t": "\n"
+      }
+     ]
+    },
+    {
+     "s": "NORMAL_TEXT",
+     "r": [
+      {
+       "t": "É aqui, que nossa história começa.\n"
+      }
+     ]
+    }
+   ],
+   "filhas": [
+    {
+     "id": "t.vkh5geowrx82",
+     "titulo": "I: O Regicídio",
+     "paragrafos": [
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Tudo começou quando o Rei Nuthre, ciente de que seu trono repousava sobre uma farsa, confiou a um de seus agentes a missão secreta de procurar o enigmático Lobo Cinzento na taverna Sopro da Dama e obter o Colar Vivre, a única relíquia capaz de revelar o verdadeiro descendente do herói Alaggio.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Sob a tutela de Lobo Cinzento, formou-se um grupo improvável composto por Aisha, Aurora, Boorbach e Soma. A busca pela relíquia os levou até as muralhas gélidas de Forte Kelra, onde o jovem e arrogante Lorde Mikha, de apenas dezesseis anos, exigiu que exterminassem uma ameaça goblin nas ruínas vizinhas antes de revelar o paradeiro do colar.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Nas profundezas daquelas ruínas, os aventureiros enfrentaram goblins e um gigante, conseguindo resgatar o soldado Vidgur e a mensageira élfica Amenity.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Contudo, ao retornarem vitoriosos, descobriram o jogo duplo do anfitrião: Mikha revelou que o Colar Vivre já estava nas mãos do Duque Desmond Thorncrest e, quando o grupo tentou libertar a conselheira Dhara e outros prisioneiros de suas masmorras, o lorde os capturou em uma emboscada, acusando-os de conspiração e do assassinato do próprio Rei Nuthre.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Arrastados em correntes de volta à capital de Xhalteah, Soma foi obrigada a presenciar o peso implacável da conspiração que tomava a corte: Lady Maria, mãe de Soma, foi executada e decapitada em praça pública após seu próprio marido, Tombadir, entregar supostas provas de seu envolvimento no regicídio em aliança com o Duque Vicius. Diante do sangue derramado, Soma selou um juramento silencioso de vingança.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Logo depois, no salão de julgamento, Vicius voltou sua mira contra o grupo, exibindo a arma do crime marcada com o símbolo de Xylidur, quando o Duque Desmond Thorncrest irrompeu no salão, empenhando a honra de sua própria família para garantir a inocência dos acusados e reverter o veredito. Com o auxílio decisivo de Lobo Cinzento o grupo conseguiu romper o cerco e fugir.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Soma revelou sua verdadeira natureza como Dhampir ligada a um antigo projeto de arma alimentada por mil almas criado por sua família, enquanto Desmond informou que o Colar Vivre havia sido entregue à Rainha Yilva de Bel'Agur.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Naquela mesma noite, durante um sonho no acampamento, Atem, o Deus dos Jogos, apareceu a Boorbach com visões apocalípticas do futuro, ordenando que jamais deixasse Desmond morrer e entregando-lhe uma misteriosa engrenagem.\n"
+        }
+       ]
+      }
+     ],
+     "filhas": []
+    },
+    {
+     "id": "t.7qkdwftmh7md",
+     "titulo": "II: Fortaleza de Marfim",
+     "paragrafos": [
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Deixando Xhalteah para trás, os fugitivos seguiram rumo ao leste por terras cada vez mais inquietantes. Ao passarem por Owl Groove, a vila de Aisha, encontraram o vilarejo inexplicavelmente deserto. Mais adiante, nas Verdantes, chegaram à terra natal de Boorbach, onde seu pai, respeitado pelos orcs como xamã e líder espiritual, recebeu o grupo com hospitalidade, mas logo assumiu um semblante grave ao revelar que a mãe de Boorbach, Garshnak, havia partido para Gorgol movida por visões sobre a libertação dos cinco clãs. O ancião também alertou os viajantes sobre o terror de Kara, a Besta do Esquecimento, e mostrou a Boorbach uma caixa ornamentada guardando uma engrenagem, deixada ali pelo próprio Lobo Cinzento para Gashnack.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Ao cruzarem as montanhas rumo ao porto, os heróis enfrentaram um cultista ligado à líder Cereza. Por fim, embarcaram em Mokrash e atravessaram um mar hostil, sobrevivendo ao ataque de uma criatura colossal antes de aportarem com perturbadoras lacunas na memória.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Ao alcançarem Bel'Agur, o grupo deparou-se com uma nação sufocada pela miséria, pela proibição da magia e por uma praga cinzenta que apodrecia as plantações, enquanto uma junta de generais usurpava o poder e mantinha a Rainha Yilva dopada.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Unindo forças aos rebeldes liderados por Lady Celeste e Garret, os aventureiros invadiram a imponente Fortaleza de Marfim, resgataram a rainha, e interromperam os rituais sombrios ligados à Ordem da Cruz. \n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Recuperaram enfim o Colar Vivre, ao passo que as tensões cresciam, Boorbach abandona o grupo.\n"
+        }
+       ]
+      }
+     ],
+     "filhas": []
+    },
+    {
+     "id": "t.62xzy0i569nl",
+     "titulo": "III: A ameaça de Zoltan",
+     "paragrafos": [
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Dez anos se passaram desde que Boorbach se separou de seus antigos companheiros e cumpriu o propósito da jornada ao encontrar Termina, a legítima herdeira do trono de Xhalteah.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Quando o dragão necromante Zoltan despertou sua sombra sobre o continente, uma nova companhia, formada por Boorbach, Soma, Silvern, Dahlia e Oliver, foi contratada por Lazarus, da Lâmina Escarlate, para recuperar artefatos de uma caravana élfica. Em um desfiladeiro congelado, o grupo interceptou uma carta selada com magia de sangue que denunciava uma traição iminente: um dos cinco líderes orcs havia se aliado ao dragão para entregar Gorgol.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Ao chegarem ao grande acampamento de guerra, Boorbach reencontrou sua mãe, Gashnack, líder do Clã Gromkar, e expôs a conspiração diante dos representantes de Gromkar, Durokhan, Morgash, Throkmar e Gorgar\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Decididos a impedir que Zoltan ressuscitasse o antigo herói orc, navegaram até as Ruínas de Tharin, na Ilha da Rocha Partida. Embora o corpo já tivesse sido roubado, o grupo caiu em uma emboscada mortal do dragão, e Gashnack fechou os portões do mausoléu com as próprias mãos para garantir a fuga do filho e de seus aliados.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Mais tarde, quando Zoltan reergueu Gashnack como morta-viva para exigir a rendição da cidade, Termina conjurou um ritual que libertou sua alma das trevas; antes de perder os sentidos, a matriarca apontou Vruk como o traidor que havia aberto os portões ao inimigo. \n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Com Vruk aprisionado, Termina revelou sua identidade real ao povo orc, os cinco clãs juraram lealdade à herdeira de Xhalteah e Boorbach assumiu oficialmente o comando do Clã Gromkar.\n"
+        }
+       ]
+      }
+     ],
+     "filhas": []
+    },
+    {
+     "id": "t.stm8u06btgu1",
+     "titulo": "IV: Tambores de guerra",
+     "paragrafos": [
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A paz da trégua dos clãs mal tivera tempo de respirar quando um colossal feixe azul rasgou os céus do continente: Celegon caiu em ruínas e as próprias Linhas da Lei começaram a apodrecer sob o domínio de Zoltan.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Pouco depois, uma ave forjada em metal arcano pousou em Gorgol trazendo o chamado urgente do arquimago Sólon, que convocava todos os governantes sobreviventes para um tratado decisivo em sua residência em Tanah.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Sentindo o peso da ruína iminente, Soma rompeu de vez seu pacto com Lazarus e entregou os ossos misteriosos diretamente nas mãos de Sólon. Assim, os salões de Tanah tornaram-se o palco do Grande Conselho, reunindo figuras que antes só se encontravam em campos opostos: ao lado de Sólon e Soma estavam Desmond, agora Rei do Norte, os conspiradores Vicius e Tombadir,  líder de O'del Manor, a Rainha Yilva acompanhada do arquimago Ignes de Belegor, a misteriosa Arquimaga do Caos, elfos da noite, o homem da máscara de ferro e Lobo Cinzento.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "No ápice desse encontro, Lazarus surgiu diante de todos, baixou o capuz e lançou uma nova tempestade política sobre a mesa ao se declarar o filho bastardo de Yilva e opositor direto de Belegor, deixando o destino do continente suspenso às vésperas da guerra final contra Zoltan.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_2",
+       "r": [
+        {
+         "t": "A Descida às Raízes\n",
+         "b": 1
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "A Chegada e o Clima:",
+         "b": 1
+        },
+        {
+         "t": " A sessão começa com a tensão pós-Tratado das Cinzas. O grupo chega à Academia Arcana de Zoldrah. A marca de Lazarus queima sutilmente no peito dos jogadores (o Contrato de Alma). Mestre Solon guia o grupo para as profundezas da academia, descendo espirais de pedra maciça até as \"Raízes do Éter\". O ar cheira a ozônio, pedra fria e poeira milenar. Grossos veios azuis de magia pura (as Linhas de Ley) pulsam nas paredes.\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "O Diálogo com Mestre Solon:",
+         "b": 1
+        },
+        {
+         "t": " Solon para diante de imensas portas de chumbo. Sua postura é gélida e exausta.\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "\"A política da superfície é irrelevante agora. Vocês estão nas Raízes do Éter. Atrás destas portas jaz o cofre principal, onde estabilizarei a ressonância dos Ossos Negros de Celegon. Vocês aguardarão aqui, na Antecâmara do Planetário. Este local serve como o vestíbulo dos Arquivos Proibidos — onde Zoldrah guarda artefatos profanos e o conhecimento que a humanidade não deve acessar.\"\n",
+         "i": 1
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "Ele fixa um olhar duro e penetrante em cada um dos jogadores.\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "\"Não toquem nos expositores. Não interajam com o maquinário. Apenas respirem e esperem. Em tempos sombrios, a curiosidade é mais letal que a espada.\"\n",
+         "i": 1
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "Solon entra no cofre. As pesadas portas se fecham com um estrondo metálico. A "
+        },
+        {
+         "t": "party",
+         "i": 1
+        },
+        {
+         "t": " fica sozinha na gigantesca antecâmara, iluminada apenas pelo brilho do colossal "
+        },
+        {
+         "t": "Planetário Arcano",
+         "b": 1
+        },
+        {
+         "t": " no centro, que projeta o mapa de Edoran em fios de luz líquida.\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "O Combate\n",
+         "b": 1
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Insira combate aqui\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "O Flagrante de Solon (O Peso do Desespero)\n",
+         "b": 1
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "O som das últimas peças de cristal dos Censores caindo ao chão é subitamente engolido por um estrondo mecânico. As grossas trancas das portas de chumbo giram e se abrem com um gemido ensurdecedor.\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "O ar na Antecâmara muda instantaneamente. A temperatura cai para zero, e uma pressão mágica absurda esmaga os pulmões do grupo. Mestre Solon emerge das sombras do cofre. Ele não está apenas irritado; a fúria dele é uma tempestade arcana tangível. Seus olhos não têm pupilas, brilhando em um azul letal e cegante, e seus pés sequer tocam o chão. Ele flutua a centímetros da pedra, com as vestes chicoteando em ventos que não existem.\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "Ele vê as máquinas destruídas. Vê o Planetário exibindo o sombrio "
+        },
+        {
+         "t": "Protocolo Lâmina do Inverno",
+         "i": 1
+        },
+        {
+         "t": ". Vê os segredos de Maria nas mãos de Soma.\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "\"Eu os avisei...\"",
+         "i": 1
+        },
+        {
+         "t": " A voz de Solon não sai apenas de sua boca; ela reverbera nas paredes da caverna e dentro da mente de vocês. "
+        },
+        {
+         "t": "\"Eu disse para não tocarem em nada. Vocês acham que eu ",
+         "i": 1
+        },
+        {
+         "t": "quero",
+         "b": 1,
+         "i": 1
+        },
+        {
+         "t": " apagar a luz de Edoran? Vocês olharam para o abismo dos meus cálculos, viram o sangue de seis milhões de fins do mundo em minhas mãos, e ainda têm a arrogância de me julgar?!\"\n",
+         "i": 1
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "A pedra do chão sob os pés do grupo começa a rachar. Fagulhas de energia azul começam a orbitar o cajado do Arquimago, condensando-se em uma magia de aniquilação absoluta. Os feitiços de Meggie vacilam. A necromancia de Soma recua. É o ápice do desespero: um TPK (Total Party Kill) inevitável.\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "\"Vocês acham que são heróis? A ignorância de vocês condenará a humanidade! Edoran está necrosando, e a magia é o veneno que espalha a doença. O continente precisa da amputação.\"",
+         "i": 1
+        },
+        {
+         "t": " Solon ergue o cajado. "
+        },
+        {
+         "t": "\"Eu sinto muito, jovens... mas vocês não sairão de Zoldrah.\"\n",
+         "i": 1
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "A Chegada do Quarto Arquimago (A Lenda Banida)\n",
+         "b": 1
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "O feitiço está a um milissegundo de ser disparado. Mas então, das sombras da escadaria de acesso, um som calmo e quase mundano corta o zumbido arcano: "
+        },
+        {
+         "t": "Toc. Toc. Toc.",
+         "i": 1
+        },
+        {
+         "t": " Uma bengala de madeira escura bate na pedra, acompanhando passos firmes de botas de couro. Subitamente, a pressão mágica que esmagava a sala simplesmente... evapora. A energia acumulada no cajado de Solon hesita, suprimida pela mera presença da figura que entra na luz.\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "Um homem alto, de armadura de couro gasta e uma barba por fazer, surge. Seus olhos intensos de âmbar encontram os de Solon.\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "\"Amputar o braço para curar o arranhão, Solon?\"",
+         "i": 1
+        },
+        {
+         "t": " A voz do homem é magnética, profunda, pontuada por um leve tom de deboche. "
+        },
+        {
+         "t": "\"Eu esperava muito mais do suposto 'gênio de Zoldrah' após todos esses anos.\"\n",
+         "i": 1
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "Solon congela. A luz azul letal de seus olhos some, dando lugar a um choque indescritível que rapidamente se contorce em uma máscara de repulsa e raiva contida. Ele abaixa o cajado, a respiração ficando pesada.\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "\"Gideon...? Gideon Vance?\"",
+         "i": 1
+        },
+        {
+         "t": " O Arquimago cospe o nome como se fosse uma maldição, mas não dá um passo à frente. O respeito temeroso é evidente em sua hesitação. "
+        },
+        {
+         "t": "\"Como ousa pisar nestes salões? O Coro dos Arquimagos o exilou e apagou o seu nome há cinquenta anos. Você foi banido, Vance.\"\n",
+         "i": 1
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "Gideon abre um sorriso cínico, caminhando tranquilamente até o centro da sala. Ignorando a fúria do Arquimago, ele para entre Solon e a "
+        },
+        {
+         "t": "party",
+         "i": 1
+        },
+        {
+         "t": ". E, em uma demonstração absurda de deboche e confiança, "
+        },
+        {
+         "t": "Gideon dá as costas para Solon",
+         "b": 1
+        },
+        {
+         "t": ", virando-se para olhar diretamente para os jogadores.\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "Ele pisca amigavelmente para Boorbach, Meggie e Soma, com uma postura quase cômica.\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "\"Caramba, vocês têm um talento especial para irritar os velhos mais perigosos do continente, não é? Muito prazer, jovens. Meu nome é Gideon, e aparentemente, serei o advogado de defesa de vocês hoje.\"",
+         "i": 1
+        },
+        {
+         "t": " Ele se vira de lado, olhando para Solon pelo canto do olho. "
+        },
+        {
+         "t": "\"Os ermos estavam me entediando, Solon. E eu vejo que o medo entorpeceu o pouco de juízo que lhe restava. Abaixe essa varinha brilhante. Estes heróis não são seus inimigos.\"\n",
+         "i": 1
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "\"Abaixe o cajado?\"",
+         "i": 1
+        },
+        {
+         "t": " Solon agarra a arma com mais força, os nós dos dedos brancos. "
+        },
+        {
+         "t": "\"A sua imprevisibilidade era um risco que nós não podíamos calcular. Você era errático e louco demais até mesmo para os padrões de Lyra! O que o faz pensar que não vou carbonizar você junto com eles agora mesmo?\"\n",
+         "i": 1
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "Gideon se vira totalmente para Solon. O sorriso brincalhão desaparece. O ar ao redor dele parece se densificar.\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "\"Porque você não consegue, Solon. E porque você sabe que o meu tipo de 'loucura' é a única coisa que o seu precioso Planetário não consegue prever.\"",
+         "i": 1
+        },
+        {
+         "t": " Gideon aponta com a bengala para a máquina projetando o apocalipse. "
+        },
+        {
+         "t": "\"Vocês três Arquimagos se trancaram em suas torres e rodaram seis milhões de cenários. E a única resposta que a sua lógica perfeita achou foi o suicídio do mundo. Vocês falharam.\"\n",
+         "i": 1
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "Solon engole em seco, a exaustão de carregar o mundo lutando contra o orgulho ferido.\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "\"Não há força bélica capaz de quebrar as escamas daquele dragão, Gideon. A equação simplesmente não fecha!\"\n",
+         "i": 1
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "Gideon caminha até o Arquimago, a voz agora carregando um misto de autoridade irrefutável e um leve tom de misericórdia.\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "\"O Planetário calcula estatísticas e mortalidade. Ele não calcula o impossível. A sua lógica ditou as regras até aqui e levou o continente à beira do abismo. Agora, é a vez da minha loucura. Eu tenho a equação que falta, Solon. Eu tenho a solução que vocês três jamais encontrariam.\"\n",
+         "i": 1
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "Gideon bate a bengala no chão, e o eco parece selar a discussão.\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "\"Limpe a poeira dessa mesa e reúna os lordes e os Arquimagos de volta. Eu vou lhes ensinar como se caça um dragão.\"",
+         "i": 1
+        },
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "🗺️ O NOVO PLANO: O VÁCUO DO PREDADOR\n",
+         "b": 1
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O Cenário:",
+         "b": 1
+        },
+        {
+         "t": " O Salão de Guerra de Zoldrah. O mapa de Edoran brilha na mesa. Gideon Vance caminha ao redor dela, apagando as linhas mágicas projetadas por Solon com um aceno de mão. O silêncio é absoluto.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Gideon Vance:",
+         "b": 1
+        },
+        {
+         "t": " \"O erro de vocês é tratar Zhaitan como um exército invasor. Ele não é. Ele é um parasita colossal. Ele respira magia. O plano de Solon era envenenar o sangue do planeta para matar o parasita, matando o hospedeiro junto. O de vocês seria atirar poder no dragão, alimentando-o. Nós não vamos fazer nenhum dos dois. Se você quer matar um tubarão, você não atira água nele. Você o tira do oceano.\"\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Gideon crava uma adaga enferrujada bem no centro de Celegon, no mapa.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Gideon Vance:",
+         "b": 1
+        },
+        {
+         "t": " \"Nós vamos asfixiar o dragão. Solon, você não vai atirar magia nele. Você vai usar o Planetário para "
+        },
+        {
+         "t": "drenar",
+         "b": 1
+        },
+        {
+         "t": " as Linhas de Ley apenas no raio de oitenta quilômetros ao redor de Celegon. Um vácuo mágico perfeito. Um ponto cego no mundo. Por vinte minutos, a magia ali deixará de existir. Feitiços não funcionarão. A necrose vai estagnar. E o dragão, desesperado por 'ar', vai abrir seu núcleo para tentar puxar energia de mais longe. É aí que nós entramos.\"\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "⚔️ AS OBJEÇÕES (Diálogos Integrais)\n",
+         "b": 1
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "1. O Embate com Solon (O Medo do Vácuo)",
+         "b": 1
+        },
+        {
+         "t": " Mestre Solon arregala os olhos, as mãos tremendo sobre a mesa.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Mestre Solon:",
+         "b": 1
+        },
+        {
+         "t": " \"Você enlouqueceu, Gideon?! Criar um vácuo arcano continental?! As Linhas de Ley são como elásticos de pura energia. Se eu puxar a magia de Celegon para trás, a tensão vai se acumular nas bordas. Quando eu soltar, o rebote vai esmagar a crosta terrestre e destruir Zoldrah de dentro para fora!\"\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Gideon Vance:",
+         "b": 1
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(Caminhando até Solon, a voz calma e inabalável de um mestre ensinando um aluno)",
+         "i": 1
+        },
+        {
+         "t": " \"O rebote só destrói a represa se a água não tiver para onde fluir, Solon. Nós não vamos segurar a magia para sempre. Zhaitan vai estar no centro desse vácuo, de boca aberta, morrendo de fome. Quando você soltar a tensão, a magia não vai bater nas paredes da terra; ela vai jorrar direto para a garganta do dragão. E ele vai engasgar.\"\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "2. O Embate com Hiff (A Gaiola de Luz)",
+         "b": 1
+        },
+        {
+         "t": " Hiff levanta-se, a armadura branca rangendo. O desdém pinga de suas palavras.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Hiff:",
+         "b": 1
+        },
+        {
+         "t": " \"E enquanto o dragão 'engasga' no seu vácuo teórico, o que impede a criatura de simplesmente voar para fora do raio e atacar nossas cidades buscando energia? Vai me pedir para os meus paladinos correrem atrás dele com lanças mundanas?\"\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Gideon Vance:",
+         "b": 1
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(Gideon sorri, apontando para as bordas do vácuo no mapa)",
+         "i": 1
+        },
+        {
+         "t": " \"Não, Hiff. Eu vou pedir que você faça o que a sua Ordem clama fazer desde a fundação do império: confinar a escuridão. Seus exércitos não vão entrar no vácuo. Eles vão formar um anel ao redor dele. Dezenas de milhares de paladinos, ombro a ombro, conjurando uma abjuração divina para cima. Vocês vão construir um cilindro de luz até os céus. Uma gaiola de fé que Zhaitan não conseguirá atravessar quando tentar fugir da asfixia. O mundo não verá seus homens morrendo na lama; verá o exército imperial aprisionando a morte.\" "
+        },
+        {
+         "t": "(Hiff pondera. Uma prisão de luz gigante ao redor de Celegon, visível de todo o continente. O impacto teológico e político de aprisionar o fim do mundo o fascina. Ele se senta, concordando em silêncio).\n",
+         "i": 1
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "3. O Embate com Ignis e Lyra (Física Pura e o Teto Cego)",
+         "b": 1
+        },
+        {
+         "t": " Gideon aponta para os dois outros Arquimagos.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Gideon Vance:",
+         "b": 1
+        },
+        {
+         "t": " \"Sem magia no vale, a vantagem tática da horda acabou. O miasma necrótico vai cair no chão como poeira morta. Lyra, seus xamãs vão varrer a névoa com ventos cinéticos de fora do anel. Deixem o céu limpo. E Ignis...\"\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Ignis:",
+         "b": 1
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(Cético)",
+         "i": 1
+        },
+        {
+         "t": " \"Canhões de éter não funcionam num vácuo mágico, Vance. O plasma morre.\"\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Gideon Vance:",
+         "b": 1
+        },
+        {
+         "t": " \"Então tire os cristais e carregue os canhões com tungstênio sólido, chumbo e aço bruto. Quero artilharia balística da era das trevas. Se a magia não funciona lá dentro, os escudos arcanos dos Wyrms de osso também não. Vocês vão quebrar o exército de Zhaitan na base do bombardeio físico puro, esmagando os crânios sem dar a eles energia para se reerguerem.\"\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "4. O Embate com Lazarus (As Estacas no Coração)",
+         "b": 1
+        },
+        {
+         "t": " Lazarus Morven bate as unhas polidas na mesa. O sorriso felino carrega veneno.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Lazarus:",
+         "b": 1
+        },
+        {
+         "t": " \"Adorável. Uma zona morta onde a magia não funciona. E suponho que você quer que a Lâmina Escarlate marche no centro disso? Se não há magia, meus vampiros ficam lentos. Perdemos nossas ilusões, nossas curas. Você me pede para jogar meus imortais em um moedor de carne físico, apenas para distrair infantaria?\"\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Gideon Vance:",
+         "b": 1
+        },
+        {
+         "t": " "
+        },
+        {
+         "t": "(Gideon se apoia na mesa, o rosto a centímetros do de Lazarus)",
+         "i": 1
+        },
+        {
+         "t": " \"Eu não quero a sua guilda lutando, Morven. Eu quero que vocês pulem de aeronaves acima da zona morta. Vampiros são as únicas criaturas fisicamente duráveis o suficiente para sobreviver a uma queda livre direto no fosso necrótico sem magia de levitação. Vocês não vão lutar; vocês vão cravar âncoras arcanas no peito dos generais mortos-vivos. Quando Solon devolver a magia, essas âncoras vão explodir de dentro para fora, destruindo a cadeia de comando. Vocês farão o que fazem de melhor: assassinato de precisão, sem testemunhas. Sobreviva a isso, e Edoran terá uma dívida eterna de sangue com os vampiros.\" "
+        },
+        {
+         "t": "(Lazarus estreita os olhos. O risco de pular do céu sem magia é extremo, mas a utilidade tática dos seus \"imortais\" quebra o seu argumento de que vampiros não servem para a guerra de cerco. Ele aceita).\n",
+         "i": 1
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "5. O Embate de Gorgol e Boorbach (A Caçada Bruta)",
+         "b": 1
+        },
+        {
+         "t": " Gideon vira-se para Boorbach e as frentes orcs, e a voz dele engrossa, soando perigosamente como um verdadeiro deus da guerra.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Gideon Vance:",
+         "b": 1
+        },
+        {
+         "t": " \"Lá dentro do vácuo, não haverá feitiços de cura. Não haverá escudos brilhantes ou ressurreições. Será apenas carne, osso, aço e vontade. Quem em Edoran é moldado pela própria terra para esmagar montanhas com as mãos nuas?\"\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "(Gideon aponta para o próprio Boorbach)",
+         "i": 1
+        },
+        {
+         "t": " > "
+        },
+        {
+         "t": "Gideon Vance:",
+         "b": 1
+        },
+        {
+         "t": " \"Os Orcs não nasceram da magia, nasceram da rocha. Quando o vácuo se formar, a infantaria mortal vai recuar. Mas a Horda de Gorgol vai avançar. Vocês vão liderar o centro, Boorbach. Vocês vão marchar pelo inferno cinzento, destroçando esqueletos com puro dano de impacto, abrindo caminho até as garras de Zhaitan.\"\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "6. A Instrução Final ",
+         "b": 1
+        },
+        {
+         "t": "Tendo dobrado as potências de Edoran com lógica pura e exploração do orgulho alheio, Gideon vira-se para a "
+        },
+        {
+         "t": "party",
+         "i": 1
+        },
+        {
+         "t": ". O tom bélico suaviza, voltando a ser caloroso e trágico.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Gideon Vance:",
+         "b": 1
+        },
+        {
+         "t": " \"E então, sobram vocês. Boorbach e a horda orc abrirão o caminho até a boca do dragão. Quando Zhaitan estiver exposto, sofrendo no vácuo de Solon, a gaiola de Hiff o impedirá de fugir. Nós daremos o sinal.\"\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "(Ele olha diretamente para Términa)",
+         "i": 1
+        },
+        {
+         "t": " > "
+        },
+        {
+         "t": "Gideon Vance:",
+         "b": 1
+        },
+        {
+         "t": " \"Solon vai religar a energia do continente. A magia vai jorrar como um tsunami de volta para o vale, e o dragão vai tentar engolir tudo de uma vez. Mas antes que ele morda essa energia, Términa... você precisa estar na frente dele. Você é a única criatura viva que carrega a Faísca de Criação de dois mundos.\"\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Gideon Vance:",
+         "b": 1
+        },
+        {
+         "t": " \"Você vai canalizar o seu sangue híbrido nisso. O dragão vai engolir a sua faísca, achando que é magia pura. Mas não se combate o vazio com mais vazio, combate-se com a criação. O choque da sua linhagem divina com a necrose dele vai colapsar o núcleo do Ancião. Isso vai exigir muito de você, menina. Você vai sentir como se o seu espírito estivesse sendo puxado. Mas você não estará sozinha; os seus amigos garantirão que o caminho esteja livre. Vocês são o gatilho desta guerra.\"\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O silêncio no salão é o som da rendição. Gideon Vance amarrou cada líder com a corda do próprio ego e competência. A magia não vai lutar com magia; eles criaram uma armadilha perfeita de física, luz e vácuo.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A guerra contra Zoltan seguiu o plano de Gideon. Solon drenou as Linhas de Ley ao redor de Celegon e abriu um vácuo onde nenhuma magia funcionava. Os paladinos de Hiff ergueram a gaiola de luz que impediu o dragão de fugir, os xamãs de Lyra limparam o céu, a artilharia de Ignes despedaçou a horda de mortos-vivos e os vampiros de Lazarus caíram do alto sobre os generais inimigos. A Horda de Gorgol, com Boorbach no centro, abriu caminho até o dragão, e quando a magia voltou, Términa estava diante dele. Zoltan caiu, e ninguém morreu.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Depois da batalha, todos foram descansar em Xhalteah, e foi ali que Hiff armou a emboscada. Ele pretendia executar o grupo naquela noite e tomar o trono, e conseguiu. Uma grande batalha estourou no centro da capital entre a Ordem da Cruz e os soldados de Desmond e de Lazarus, que tentavam proteger os heróis e impedir o golpe. No meio dela, Hiff ergueu a espada cravada de Alaggio e a usou para matar Términa, que se pôs na frente de Boorbach para protegê-lo. Desmond ficou para enfrentar Hiff enquanto o grupo fugia com a ajuda do Lobo Cinzento, e morreu na luta.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Hiff se tornou Rei de Xhalteah e espalhou a mentira de que os heróis, e Boorbach em especial, mataram Términa enquanto ela tentava proteger Hiff, seu parente de sangue. Desde então eles são conhecidos como os Regicidas e caçados por todo o continente. Fugiram para o Norte.\n"
+        }
+       ]
+      }
+     ],
+     "filhas": []
+    },
+    {
+     "id": "t.qouvdyo95z3k",
+     "titulo": "V: A Trégua da Neve",
+     "paragrafos": [
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Os heróis fugiram para o Norte, as terras de Desmond. Seus rostos estavam pregados em cartazes por todo o continente, e Boorbach passou a ser chamado de \"o machado que matou a santa Términa\".\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O Norte se recusou a se ajoelhar e seguiu resistindo sem Desmond até o inverno. Então a neve fechou as estradas e parou a guerra, e os dois lados aceitaram a Trégua da Neve, que só dura até o degelo. Hiff aproveitou a pausa para mandar ao Norte a Inquisição em vez de soldados: o Inquisidor Caius Merrow chegou em \"missão de paz\", oferecendo perdão aos lordes que se ajoelhassem e recolhendo \"hereges\" que nunca mais eram vistos.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Os heróis chegaram a King's Icewell, cidade de mercado ao pé do Bastião de Thorncrest, disfarçados de mercenários. Eram os \"Corvos do Degelo\", escolta de uma caravana de refugiados, um disfarce arranjado por um velho aliado: Cassian, o Lobo Cinzento, hoje rei de Bel'Agur. Oficialmente recluso e doente em seu palácio, ele esperava o grupo na hospedaria Lareira Fria sob o nome de Mestre Cael, comerciante de sal. Na primeira noite, uma menina bateu à porta com um espinho de ferro negro, o símbolo de Thorncrest, e um convite para ir ao Sino depois da meia-noite, pelo porão da padaria.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Sob a torre do sino rachado, que não tocava desde a morte de Desmond, reunia-se o que restou da liderança do Norte: Sigrun Thorncrest, filha de Desmond, de dezenove anos, herdeira de um título sem exército; Lorde Edric Moran, o mais rico dos lordes que sobraram; o Marechal Hask Brenner, velho marechal de Desmond, que perdeu um braço na última batalha; e o Comandante Orsk, do Lobo de Cinza, a Companhia de Vil'Aviv contratada por Desmond para defender o Bastião \"até o degelo\". Cassian também estava à mesa, encapuzado, apresentado apenas como um emissário do sul.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "As notícias eram todas ruins. O tesouro de Desmond tinha acabado no contrato do Lobo de Cinza. Restavam ao Norte trezentos homens, cem em condições de lutar, contra os dez mil que Hiff traria no degelo, e o contrato da Companhia terminava junto com o inverno, enquanto corria o boato de que Vil'Aviv negociava com o próprio Hiff. Gorgol se recusava a lutar ao lado de quem abrigasse o machado que matou Términa. E o último emissário que Desmond mandou ao sul, para O'del Manor, nunca voltou; pouco depois, os prisioneiros do Norte começaram a desaparecer. Moran defendeu aceitar o perdão de Hiff, Sigrun se recusou, e o Conselho terminou dividido.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Quando os outros saíram, Sigrun entregou a Soma uma carta lacrada que o pai deixara para a filha da Marquesa Maero. Nela, Desmond dizia ter conhecido Maria e saber que ela não matou o Rei Nuthre, contava que seus soldados capturados não apareciam em nenhuma prisão do sul e lembrava o que os velhos de O'del Manor contam: a árvore daquela casa só se curva ao sangue de quem a plantou. No fim, pedia que dissessem ao Lobo Cinzento que ele tinha orgulho.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Naquela mesma noite, o Comandante Orsk chamou Bram para conversar a sós. Quarenta soldados do Lobo de Cinza tinham saído em patrulha e nunca chegaram a King's Icewell. A Inquisição dizia que a nevasca os engolira, mas a trilha terminava na estrada das Nelvar Mines. Como um ataque da Companhia quebraria a trégua, Orsk deu a missão a quem não existia em nenhum contrato: Bram e os Corvos deveriam descobrir o que tinha acontecido com eles.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Nas Nelvar Mines, antigas minas de prata que a Inquisição transformou em prisão, o grupo encontrou os soldados de Vil'Aviv entre os prisioneiros. Perto do fundo da mina, libertou um anão que prometeu pagar a dívida, e a revolta dos prisioneiros abriu caminho para a descida até uma saída secreta, selada a solda, no fundo das galerias.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Lá embaixo, Tombadir os esperava. Numa emboscada, o Senhor de O'del Manor libertou um Balrog contra o grupo e, antes de partir, deixou um recado para Soma: \"Se sobreviver, volte para casa. Lila está esperando.\"\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O grupo derrotou o Balrog e, com um poder de teleporte, escapou do fundo da mina direto para Fort Kelra. Lá, o Lobo de Cinza revelou que havia um traidor entre os duques do Norte, e que esse mesmo duque dava uma festa para a alta sociedade naquela noite. O grupo decidiu se infiltrar na festa para reunir informações e levá-las a Sigrun.\n"
+        }
+       ]
+      }
+     ],
+     "filhas": []
+    }
+   ]
+  },
+  {
+   "id": "t.40j55qcgypyh",
+   "titulo": "Edoran: O Grande Continente",
+   "paragrafos": [
+    {
+     "s": "NORMAL_TEXT",
+     "r": [
+      {
+       "t": "\n"
+      }
+     ]
+    }
+   ],
+   "filhas": [
+    {
+     "id": "t.dvve35n0m9sx",
+     "titulo": "Xhalteah",
+     "paragrafos": [
+      {
+       "s": "HEADING_1",
+       "r": [
+        {
+         "t": "Xhalteah\n",
+         "b": 1
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Ao Norte do grande continente o Reino de Xhalteah se faz uma nação monarquista,  comandada até então pelo Rei Nuthre 1°, filho de Jhountein O Sábio e neto de Varthonff O sem Alma, é o reino mais próspero em riquezas e poderio militar, porém considerado um reino em decadência social, uma alta criminalidade, fanatismo religioso e venda de escravos o torna um país pouco bem visto porém de alta influência no continente.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Xhalteah, a cidade das colinas verdejantes e das florestas ancestrais, é uma joia que brilha com uma mistura única de história, cultura e prosperidade. Suas ruas pavimentadas serpenteiam entre edifícios antigos e modernos, criando um cenário encantador que atrai visitantes de todas as partes. As praças são decoradas com estátuas de heróis lendários e fontes ornamentadas, enquanto os mercados exalam aromas tentadores de especiarias.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A arquitetura de Xhalteah é uma mescla fascinante de estilos, refletindo os séculos de influências culturais que moldaram a cidade. Muralhas altas e torres imponentes recordam os tempos de conflitos e defesas estratégicas, enquanto palácios e mansões nobres exibem a opulência e o refinamento da aristocracia. No entanto, é nas ruas estreitas do centro histórico que se encontram os tesouros mais preciosos, como as antigas bibliotecas com seus tomos empoeirados, as tavernas animadas onde se contam histórias de tempos passados e os ateliês de artistas talentosos que mantêm viva a tradição artística da cidade.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Além de sua riqueza cultural, Xhalteah também é um importante centro comercial e político da região. Os mercadores viajam de longe para negociar nos mercados movimentados, trazendo consigo produtos exóticos e materiais valiosos que alimentam a economia local. Nos salões do poder, os líderes e nobres discutem os destinos do reino, tecendo alianças e estratégias que moldam todo o cenário político da região. Assim, a cidade continua a desempenhar um papel vital como centro de atividade e influência.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "No centro da cidade, destacava-se um ponto de interesse emblemático e histórico: a espada cravada do Herói Alaggio. Um artefato lendário, monumento ao feito heroico de Alaggio, o valente guerreiro que enfrentou o Rei Demônio nos tempos sombrios do passado. Após a vitória, Alaggio fincou sua espada em uma rocha, simbolizando não apenas a derrota do demônio, mas também o poder e a coragem dos heróis de Xhalteah.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A espada permanecia intocada há gerações, pois a lenda dizia que somente o descendente direto de Alaggio seria capaz de erguê-la novamente. Curiosamente, o Rei Nuthre, embora fosse o herdeiro dessa linhagem, optava por não utilizar a espada como símbolo de poder. Em vez disso, ele acreditava que o verdadeiro poder residia na diplomacia e na política, em vez da força bruta representada pela espada.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Assim, a espada cravada de Alaggio tornou-se não apenas um ponto turístico, mas também um símbolo da história e das escolhas do reino de Xhalteah. Os visitantes de outras terras ficavam maravilhados ao contemplar a lâmina e ouvir as histórias contadas pelos locais sobre a batalha que moldou o destino de seu reino.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O Reino de Xhalteah é uma monarquia feudal com uma estrutura política complexa. No topo está o Rei, cujo poder é nominalmente absoluto, mas na prática é mitigado pela influência dos duques e de suas respectivas famílias.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Os seis duques:\n",
+         "b": 1
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Cesar Arlnd\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Flea Thyon\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Xanxus Gard\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Garamond Leope\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Vicius Higfre\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Desmond Thorncrest\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Cada um governando uma região do reino com relativa autonomia. Os duques possuem considerável poder e riqueza, com seus próprios exércitos privados e vastas terras.\n"
+        }
+       ]
+      }
+     ],
+     "filhas": []
+    },
+    {
+     "id": "t.cq2untnmgkfu",
+     "titulo": "Bel'Agur",
+     "paragrafos": [
+      {
+       "s": "HEADING_1",
+       "r": [
+        {
+         "t": "Bel'Agur\n",
+         "b": 1
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Ao oeste do continente fica o reino ilhado de Bel'Agur, era sustentado por suas grandes navegações. Reino Parlamentar, apesar de haver uma Rainha, a viúva Rainha Yilva, as decisões militares e econômicas, eram feitas por um parlamento regido pelos nobres cavaleiros da corte, assim como foi desejado por ele antes de sua morte, a venda de escravos era proibida neste reino porém a aquisição de um é permitida, contanto que seja feita em terras estrangeiras.\n"
+        }
+       ]
+      }
+     ],
+     "filhas": []
+    },
+    {
+     "id": "t.1orrwn4peuyf",
+     "titulo": "Barrens",
+     "paragrafos": [
+      {
+       "s": "HEADING_1",
+       "r": [
+        {
+         "t": "Barrens\n",
+         "b": 1
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Ao extremo sul ficam as terras livres de Barrens, mas não se engane, a única liberdade que ganhará lá será a morte. Decadente, sem rei ou regente, os povos de lá vivem em constante medo de caçadores de escravos, milícias de bandidos e bestas míticas que ficam à espreita na escuridão, de fato uma terra livre.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Livre de leis, humanidade e empatia, nunca houve um consenso de quem comanda aquelas terras, o nome da vez é Hiff O Iluminado, um messias segundo correm as histórias pela estrada, um portador de um fragmento de Deus.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "…\n"
+        }
+       ]
+      }
+     ],
+     "filhas": []
+    },
+    {
+     "id": "t.j2pjgqxd1kps",
+     "titulo": "Celegon",
+     "paragrafos": [
+      {
+       "s": "HEADING_1",
+       "r": [
+        {
+         "t": "Celegon\n",
+         "b": 1
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Reino dos High Elfs, foi destruido por Zhaitan o Dragão Necromante."
+        },
+        {
+         "t": "\n"
+        }
+       ]
+      }
+     ],
+     "filhas": []
+    },
+    {
+     "id": "t.2kbopiivdok8",
+     "titulo": "Gorgol",
+     "paragrafos": [
+      {
+       "s": "HEADING_1",
+       "r": [
+        {
+         "t": "Gorgol\n",
+         "b": 1
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Gorgol vive um momento de tensão crescente, onde os cinco clãs permanecem unidos apenas por tradição, mas profundamente divididos em propósito. O Clã Gromkar, liderado por Karshnak, busca guiar os orcs por um caminho espiritual e alinhado à vida e ao legado de Alaggio, enquanto o Clã Durokhan defende ordem, força e estabilidade por meio da indústria e da guerra estruturada. Nas sombras, o Clã Morgash cresce em influência com práticas ligadas à morte e presságios sombrios, gerando desconfiança entre os demais, enquanto o Clã Throkmar mantém uma postura mais neutra e aberta ao mundo exterior, servindo como ponte com outras nações. Já o Clã Gorgar atua como guardião das tradições ancestrais, tentando impedir que os conflitos internos levem Gorgol à ruína.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Sem um Warchief para unificar essas visões, o conselho dos clãs se torna cada vez mais instável, e o risco de uma ruptura ou de manipulação externa nunca foi tão alto. O último Warchief de Gorgol foi Garrosh Grito Infernal, ele morreu já faz 3 gerações e desde então não teve nenhum Orc capaz de unificar os clãs.\n"
+        }
+       ]
+      }
+     ],
+     "filhas": []
+    }
+   ]
+  },
+  {
+   "id": "t.hzolnei32d2",
+   "titulo": "Deuses",
+   "paragrafos": [
+    {
+     "s": "NORMAL_TEXT",
+     "r": [
+      {
+       "t": "\n"
+      }
+     ]
+    }
+   ],
+   "filhas": [
+    {
+     "id": "t.u4i31g4dovdc",
+     "titulo": "Dormin, o Arquiteto",
+     "paragrafos": [
+      {
+       "s": "HEADING_1",
+       "r": [
+        {
+         "t": "Dormin, o Arquiteto\n",
+         "b": 1
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Dormin é uma figura misteriosa e enigmática, pouco conhecida pelos habitantes do mundo. Diz-se que ele é o criador de todos os outros deuses, sendo o arquiteto do universo e do equilíbrio divino. No entanto, após o fim da Primeira Era, Dormin desapareceu dos registros históricos e mitológicos, deixando apenas lendas e especulações sobre seu destino. Algumas tradições afirmam que ele sacrificou sua própria existência para dar vida aos deuses e ao mundo que eles habitam, enquanto outras sugerem que ele ascendeu a um plano superior de existência, além do alcance dos mortais e dos próprios deuses. Seu nome é raramente invocado e seu culto é praticamente desconhecido nos dias atuais, mas alguns sábios e estudiosos dedicam suas vidas à busca de vestígios de sua existência perdida, na esperança de desvendar os mistérios da criação e do cosmos.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Dormin permanece como uma figura obscura e intrigante no panteão, envolto em mistério e especulação.\n"
+        }
+       ]
+      }
+     ],
+     "filhas": []
+    },
+    {
+     "id": "t.36sobiyp64be",
+     "titulo": "Olara, a Deusa do Sol",
+     "paragrafos": [
+      {
+       "s": "HEADING_1",
+       "r": [
+        {
+         "t": "Olara, a Deusa do Sol\n",
+         "b": 1
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Olara é reverenciada como a senhora da luz radiante do Sol e do calor. Ela é retratada como uma figura celestial, envolta em raios dourados e com uma coroa de chamas. Olara é adorada como a fonte de vida e energia que nutre o mundo. Seu templo é um santuário de vidro, onde os devotos podem sentir o calor do Sol e contemplar sua majestade.\n"
+        }
+       ]
+      }
+     ],
+     "filhas": []
+    },
+    {
+     "id": "t.wsdr2by8kiaa",
+     "titulo": "Phiates, a Deusa da Razão",
+     "paragrafos": [
+      {
+       "s": "HEADING_1",
+       "r": [
+        {
+         "t": "Phiates, a Deusa da Razão\n",
+         "b": 1
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Phiates é venerada como a sábia guardiã da razão e da sabedoria. Ela é retratada como uma mulher serena, com um livro aberto em uma mão e uma pena na outra. Phiates é a padroeira dos filósofos, estudiosos e estrategistas. Ela é invocada por aqueles que buscam clareza mental e orientação intelectual. Seu templo é uma biblioteca imponente, onde os sábios podem estudar e refletir em paz.\n"
+        }
+       ]
+      }
+     ],
+     "filhas": []
+    },
+    {
+     "id": "t.cwal6rj0hlsn",
+     "titulo": "Atem, o Deus dos Jogos",
+     "paragrafos": [
+      {
+       "s": "HEADING_1",
+       "r": [
+        {
+         "t": "Atem, o Deus dos Jogos\n",
+         "b": 1
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Atem é reverenciado como o mestre das competições e dos jogos de sorte e habilidade. Ele é retratado como uma figura enigmática, com um sorriso irônico e olhos brilhantes que refletem as muitas reviravoltas do destino. Atem preside sobre todos os tipos de jogos, desde os mais simples jogos de tabuleiro até os torneios de combate mais elaborados. Ele é invocado por jogadores e estrategistas em busca de sorte e astúcia em seus empreendimentos. Atem é conhecido por sua imparcialidade implacável, concedendo vitória aos mais dignos e derrota aos arrogantes. No entanto, ele também pode ser caprichoso, testando a bravura e a habilidade dos jogadores com desafios inesperados. \n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Aqueles que ganham o seu favor são recompensados com glória e fama, enquanto aqueles que o desafiam são ensinados pela humildade e pela adversidade. Em seu templo, os devotos se reúnem para competir em jogos de habilidade e estratégia, oferecendo suas preces em busca de orientação e proteção em suas disputas. Atem é o padroeiro dos jogadores, dos estrategistas e de todos aqueles que buscam a emoção da competição.\n"
+        }
+       ]
+      }
+     ],
+     "filhas": []
+    },
+    {
+     "id": "t.5wt8lcassn7c",
+     "titulo": "Zenith, a Deusa da Magia Arcana",
+     "paragrafos": [
+      {
+       "s": "HEADING_1",
+       "r": [
+        {
+         "t": "Zenith, a Deusa da Magia Arcana\n",
+         "b": 1
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Zenith é venerada como a divindade suprema da magia arcana e dos segredos ocultos. Ela é retratada como uma figura misteriosa envolta em névoa brilhante, com olhos que brilham com o poder da magia. Zenith é a guardiã dos conhecimentos arcanos e a fonte de poder para todos os magos e feiticeiros. Sua influência se estende sobre os reinos dos mortais e além, e ela é frequentemente consultada por aqueles em busca de sabedoria mística.\n"
+        }
+       ]
+      }
+     ],
+     "filhas": []
+    },
+    {
+     "id": "t.n5gxffhjeu0l",
+     "titulo": "Asura, o Rei Demônio",
+     "paragrafos": [
+      {
+       "s": "HEADING_1",
+       "r": [
+        {
+         "t": "Asura, o Rei Demônio\n",
+         "b": 1
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Asura é o temido Rei Demônio, senhor dos reinos sombrios e mestre das trevas. Ele é uma figura colossal e imponente, com chifres retorcidos e olhos flamejantes. Asura é conhecido por sua crueldade implacável e sede de poder. Ele busca subjugar todos os reinos sob seu domínio e espalhar a corrupção por onde passa. No entanto, há rumores de que seu poder é mantido em xeque pela influência sutil de Zenith, a Deusa da Magia Arcana.\n"
+        }
+       ]
+      }
+     ],
+     "filhas": []
+    },
+    {
+     "id": "t.i3o0tx397p52",
+     "titulo": "Thalassa, a Deusa dos Mares",
+     "paragrafos": [
+      {
+       "s": "HEADING_1",
+       "r": [
+        {
+         "t": "Thalassa, a Deusa dos Mares\n",
+         "b": 1
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Thalassa é reverenciada como a divindade dos mares e oceanos. Ela é retratada como uma sereia de beleza incomparável, com longos cabelos ondulantes e olhos da cor do mar profundo. Thalassa é adorada pelos marinheiros e navegantes, que fazem oferendas em sua honra em busca de proteção e boa sorte em suas viagens.\n"
+        }
+       ]
+      }
+     ],
+     "filhas": []
+    },
+    {
+     "id": "t.45yo25hg98oo",
+     "titulo": "Gwyn, o Deus da Forja",
+     "paragrafos": [
+      {
+       "s": "HEADING_1",
+       "r": [
+        {
+         "t": "Gwyn, o Deus da Forja\n",
+         "b": 1
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Gwyn é o senhor das forjas e o padroeiro dos ferreiros e artífices. Ele é representado como um gigante musculoso com um martelo em chamas, moldando o metal incandescente em suas mãos habilidosas. Gwyn é venerado por aqueles que trabalham com fogo e metal, e ele é invocado para abençoar armas e armaduras com sua habilidade divina.\n"
+        }
+       ]
+      }
+     ],
+     "filhas": []
+    },
+    {
+     "id": "t.i9eeqq313pvn",
+     "titulo": "Lúthien, a Deusa da Lua",
+     "paragrafos": [
+      {
+       "s": "HEADING_1",
+       "r": [
+        {
+         "t": "Lúthien, a Deusa da Lua\n",
+         "b": 1
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Lúthien é a divindade da lua e da noite. Ela é retratada como uma figura etérea, envolta em um manto prateado e coroada com um crescente lunar. Lúthien é adorada como a guardiã dos sonhos e dos mistérios noturnos. Ela é frequentemente invocada por aqueles que buscam orientação espiritual e proteção durante a escuridão da noite.\n"
+        }
+       ]
+      }
+     ],
+     "filhas": []
+    },
+    {
+     "id": "t.jsjtwuhyg4px",
+     "titulo": "Thanatos, o Deus da Morte",
+     "paragrafos": [
+      {
+       "s": "HEADING_1",
+       "r": [
+        {
+         "t": "Thanatos, o Deus da Morte\n",
+         "b": 1
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Thanatos é temido como o senhor dos mortos e o guia das almas para o além. Ele é representado como um espectral ceifador, com uma foice afiada e vestes negras. Thanatos é tanto temido quanto reverenciado, pois ele decide o destino final de todas as almas. Ele é invocado por necromantes e aqueles que buscam o conhecimento dos mistérios além da vida mortal.\n"
+        }
+       ]
+      }
+     ],
+     "filhas": []
+    },
+    {
+     "id": "t.sxb4vcqeok3v",
+     "titulo": "Elysia, a Deusa da Vida",
+     "paragrafos": [
+      {
+       "s": "HEADING_1",
+       "r": [
+        {
+         "t": "Elysia, a Deusa da Vida\n",
+         "b": 1
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Elysia é venerada como a protetora da vida e da fertilidade. Ela é retratada como uma mulher radiante, com longos cabelos dourados e vestes adornadas com flores. Elysia é adorada por agricultores e curandeiros, que fazem oferendas em sua honra para garantir colheitas abundantes e curas milagrosas. Sua presença traz esperança e renovação a todos os que a invocam.\n"
+        }
+       ]
+      }
+     ],
+     "filhas": []
+    },
+    {
+     "id": "t.z12blncrurt0",
+     "titulo": "Zephyro, o Deus do Tempo",
+     "paragrafos": [
+      {
+       "s": "HEADING_1",
+       "r": [
+        {
+         "t": "Zephyro, o Deus do Tempo\n",
+         "b": 1
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Zephyro é o guardião do fluxo do tempo e do destino. Ele é representado como um ancião sábio, com uma barba longa e vestes que fluem como as estações. Zephyro observa o passado, o presente e o futuro, e sua vontade é imutável. Ele é invocado por aqueles que buscam compreender os mistérios do tempo e por aqueles que desejam influenciar o curso dos acontecimentos.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      }
+     ],
+     "filhas": []
+    }
+   ]
+  },
+  {
+   "id": "t.yywfcts5hzsf",
+   "titulo": "Personagens",
+   "paragrafos": [
+    {
+     "s": "NORMAL_TEXT",
+     "r": [
+      {
+       "t": "\n"
+      }
+     ]
+    }
+   ],
+   "filhas": [
+    {
+     "id": "t.uh9fg6t4m98n",
+     "titulo": "Jogadores",
+     "paragrafos": [
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      }
+     ],
+     "filhas": [
+      {
+       "id": "t.49muj9g3g782",
+       "titulo": "Boorbach",
+       "paragrafos": [
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Boorbach nasceu da união improvável entre dois mundos que raramente se tocam sem violência. Filho de um clérigo humano devoto e de uma general orc, matriarca de um dos grandes clãs, ele cresceu carregando no sangue tanto o peso da fé quanto o chamado da guerra. De sua mãe, herdou o corpo forte, a presença imponente e a noção de liderança que protege antes de dominar. De seu pai, aprendeu que a vida não é apenas algo a ser defendido, mas celebrada, cultivada e curada. Enquanto outros meio-orcs lutam para provar seu valor, Boorbach jamais duvidou do seu: ele o sente pulsar em cada batida do coração.\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Desde cedo, demonstrou um amor profundo pela vida em todas as suas formas. Não apenas pelas árvores e animais, mas pelo calor da carne, pelo riso compartilhado, pela dor superada e pelo prazer de simplesmente existir. Foi nesse sentimento intenso e quase indomável que encontrou Elysia, a Deusa da Vida. Para Boorbach, ela não é uma entidade distante envolta em dogmas, mas uma presença viva no mundo: no sangue que estanca após a batalha, no corpo que se reergue depois da queda, no desejo que lembra aos mortais que ainda estão vivos. Sua devoção nunca foi contida ou silenciosa, mas visceral, vibrante e profundamente humana.\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Esse mesmo amor pela vida moldou seu jeito de viver e se relacionar. Boorbach cria laços com facilidade, sejam eles de amizade, companheirismo ou intimidade. Em suas andanças, não evita conexões; pelo contrário, ele as busca, pois acredita que cada encontro é uma celebração da existência. Para ele, negar o toque, o afeto ou o desejo seria negar um dos maiores presentes concedidos por Elysia. Ainda assim, por trás da postura expansiva e do sorriso fácil, existe um protetor feroz, alguém que não hesita em colocar o próprio corpo entre o perigo e aqueles que considera seus.\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Recusando-se a herdar o lugar de sua mãe como líder do clã, Boorbach escolheu outro caminho. Estabeleceu-se em uma cabana na floresta, próxima a uma guilda de druidas que o acolheu e o treinou desde jovem. Aquele lugar tornou-se seu lar e seu refúgio, um espaço onde ele aprendeu a ouvir a terra, a curar com mãos firmes e a lutar usando o próprio corpo como escudo. Ali, fortaleceu-se como druida e guerreiro, alguém capaz de resistir aos golpes mais brutais enquanto mantém outros de pé, equilibrando destruição e renovação com a mesma naturalidade.\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Por muito tempo, acreditou que poderia permanecer à margem do destino que seu sangue insistia em lhe impor. No entanto, os acontecimentos recentes começam a desfazer essa ilusão. Algo se move no mundo, puxando Boorbach para fora da floresta e de sua vida relativamente simples. O clã de sua mãe, a fé de seu pai e a própria vontade de Elysia parecem convergir, exigindo uma escolha que ele adiou por anos. Talvez não seja mais possível apenas proteger a vida à sua volta. Talvez seja hora de se tornar um símbolo dela, mesmo que isso signifique caminhar novamente em direção à guerra.\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Me tornei Chieftain dos Gromkar\n"
+          }
+         ],
+         "l": 1
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Manhoso, o Chifre de Ferro\n"
+          }
+         ],
+         "l": 1
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Espada quebrada do Clã Gromkar\n"
+          }
+         ],
+         "l": 1
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Cajado de Firewood\n"
+          }
+         ],
+         "l": 1
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Colar Vivre\n"
+          }
+         ],
+         "l": 1
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Pano Preto Fino\n"
+          }
+         ],
+         "l": 1
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Ervas para Poções\n"
+          }
+         ],
+         "l": 1
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Tochas Aprimoradas\n"
+          }
+         ],
+         "l": 1
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Cordão com Anel de Coroa de Chifres\n"
+          }
+         ],
+         "l": 1
+        }
+       ],
+       "filhas": []
+      }
+     ]
+    },
+    {
+     "id": "t.d70dp32foasu",
+     "titulo": "Nobreza de Xhalteah",
+     "paragrafos": [
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      }
+     ],
+     "filhas": [
+      {
+       "id": "t.9lr1d7s9xpw3",
+       "titulo": "Duque Cesar Arlnd",
+       "paragrafos": [
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "HEADING_1",
+         "r": [
+          {
+           "t": "Duque Cesar Arlnd\n",
+           "b": 1
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Cesar Arlnd é um estrategista brilhante e um líder carismático. Ele governa sobre uma região fértil e rica em recursos naturais, o que lhe confere uma grande base de apoio entre a população local. Arlnd é conhecido por sua astúcia política e habilidades militares, tornando-o um dos duques mais respeitados e temidos do reino. Por trás de sua fachada de lealdade ao rei, Cesar Arlnd secretamente planeja expandir seu domínio e, eventualmente, reivindicar o trono para si.\n"
+          }
+         ]
+        }
+       ],
+       "filhas": []
+      },
+      {
+       "id": "t.91mpp940qxdb",
+       "titulo": "Duquesa Flea Thyon",
+       "paragrafos": [
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "HEADING_1",
+         "r": [
+          {
+           "t": "Duquesa Flea Thyon\n",
+           "b": 1
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Flea Thyon é uma mulher de grande ambição e determinação. Ela governa sobre uma região estrategicamente importante, com acesso a rotas comerciais vitais e fortalezas defensáveis. Thyon é conhecida por sua crueldade calculista e sua habilidade em manipular as fraquezas de seus rivais. Embora ela se mantenha leal ao rei em público, por trás dos bastidores, Flea Thyon está constantemente tecendo intrincadas redes de alianças para fortalecer sua posição e garantir sua ascensão ao trono.\n"
+          }
+         ]
+        }
+       ],
+       "filhas": []
+      },
+      {
+       "id": "t.6uzmleypcodg",
+       "titulo": "Duque Xanxus Gard",
+       "paragrafos": [
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "HEADING_1",
+         "r": [
+          {
+           "t": "Duque Xanxus Gard\n",
+           "b": 1
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Xanxus Gard é um homem de poucas palavras, mas suas ações falam por si. Ele governa sobre uma região montanhosa e de difícil acesso, onde seus exércitos podem se esconder e se preparar para o combate. Gard é conhecido por sua ferocidade no campo de batalha e sua determinação em proteger seus interesses a qualquer custo. Por trás de uma fachada de lealdade ao rei, Xanxus Gard está constantemente planejando maneiras de aumentar sua influência e consolidar seu poder sobre as terras vizinhas.\n"
+          }
+         ]
+        }
+       ],
+       "filhas": []
+      },
+      {
+       "id": "t.k0itlxzci44",
+       "titulo": "Duque Garamond Leope",
+       "paragrafos": [
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "HEADING_1",
+         "r": [
+          {
+           "t": "Duque Garamond Leope\n",
+           "b": 1
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Garamond Leope é um homem de gostos luxuosos e ambições desmedidas. Ele governa sobre uma região rica em cultura e arte, onde a riqueza flui livremente e os prazeres da vida são abundantes. Leope é conhecido por sua extravagância e generosidade, mas também por sua crueldade implacável quando confrontado com oposição. Embora ele se curve diante do rei em público, nos bastidores, Garamond Leope está sempre conspirando para expandir seu território e fortalecer sua posição na corte.\n"
+          }
+         ]
+        }
+       ],
+       "filhas": []
+      },
+      {
+       "id": "t.rbf3vlhx4yd4",
+       "titulo": "Duque Vicius Higfre",
+       "paragrafos": [
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "HEADING_1",
+         "r": [
+          {
+           "t": "Duque Vicius Higfre\n",
+           "b": 1
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Vicius Higfre é um mestre das sombras, operando nas margens da sociedade e tecendo teias de intriga e decepção. Ele governa sobre uma região de pântanos e florestas escuras, onde seus espiões e assassinos podem se mover sem serem detectados. Higfre é conhecido por sua astúcia e sua capacidade de manipular os outros para alcançar seus objetivos. Por trás de uma máscara de lealdade ao rei, Vicius Higfre está sempre planejando sua próxima jogada, preparando-se para o dia em que poderá reivindicar o trono para si.\n"
+          }
+         ]
+        }
+       ],
+       "filhas": []
+      },
+      {
+       "id": "t.aijc0ykrteai",
+       "titulo": "Duque Desmond Thorncrest",
+       "paragrafos": [
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "HEADING_1",
+         "r": [
+          {
+           "t": "Duque Desmond Thorncrest\n",
+           "b": 1
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Desmond Thorncrest é um enigma entre os duques de Xhalteah. Ele governa sobre uma região remota, próxima das montanhas de gelo, onde as terras são áridas e pouco habitadas. Sua família, há gerações, recebeu a sagrada tarefa de serem os guardiões de um dos fragmentos de Nazarick, um artefato antigo de poder desconhecido. Este fragmento foi partido pelo Grande Heroi que derrotou o Rei Demônio, e sua verdadeira natureza e propósito permanecem envoltos em mistério.\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Desmond Thorncrest é um homem de poucas palavras, conhecido por sua devoção ao rei e à proteção do fragmento de Nazarick. Enquanto os outros duques buscam poder e influência, Thorncrest mantém-se fiel ao seu dever de guardião, mantendo-se distante das intrigas da corte. Sua lealdade ao rei é inabalável, e ele está disposto a sacrificar tudo para proteger o reino e o artefato sagrado sob sua responsabilidade.\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Apesar de sua obscuridade e distância das intrigas políticas do reino, muitos especulam sobre o verdadeiro poder do fragmento de Nazarick e como ele pode influenciar os eventos futuros em Xhalteah. Enquanto isso, Desmond Thorncrest permanece vigilante, pronto para defender seu território e cumprir sua missão sagrada, independentemente das consequências.\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Desmond se tornou Rei do Norte. Na noite do golpe de Hiff em Xhalteah, ficou para enfrentá-lo enquanto o grupo fugia, e morreu na luta. Sua filha, Sigrun, herdou o título, e uma última carta dele chegou às mãos de Soma.\n"
+          }
+         ]
+        }
+       ],
+       "filhas": []
+      },
+      {
+       "id": "t.8bpatf21a7h8",
+       "titulo": "Rei Nuthre I",
+       "paragrafos": [
+        {
+         "s": "HEADING_1",
+         "r": [
+          {
+           "t": "Rei Nuthre I\n",
+           "b": 1
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "O antigo governante de Xhalteah, “descendente” do lendário herói Alagio, assassinado no início da campanha.\n"
+          }
+         ]
+        }
+       ],
+       "filhas": []
+      },
+      {
+       "id": "t.z1vaet45k3vl",
+       "titulo": "Lady Maria",
+       "paragrafos": [
+        {
+         "s": "HEADING_1",
+         "r": [
+          {
+           "t": "Lady Maria\n",
+           "b": 1
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Falecida Marquesa e mãe de Soma, executada publicamente sob falsas acusações de traição. Ela foi responsável por transformar Soma em uma Dhampir (ou Ghoul).\n"
+          }
+         ]
+        }
+       ],
+       "filhas": []
+      },
+      {
+       "id": "t.lm1ouscanwpo",
+       "titulo": "Tombadir",
+       "paragrafos": [
+        {
+         "s": "HEADING_1",
+         "r": [
+          {
+           "t": "Tombadir\n",
+           "b": 1
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Marido de Lady Maria, suspeito de ter vazado os projetos de armas dela e conspirado para incriminá-la.\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Hoje é o Senhor de O'del Manor. No fundo das Nelvar Mines, emboscou o grupo, libertou um Balrog contra eles e deixou um recado para Soma: Lila está esperando.\n"
+          }
+         ]
+        }
+       ],
+       "filhas": []
+      },
+      {
+       "id": "t.72jrfmac2wov",
+       "titulo": "Mikha",
+       "paragrafos": [
+        {
+         "s": "HEADING_1",
+         "r": [
+          {
+           "t": "Mikha\n",
+           "b": 1
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Um lorde jovem e soberbo do Forte Kelra que desejava a morte do próprio irmão.\n"
+          }
+         ]
+        }
+       ],
+       "filhas": []
+      },
+      {
+       "id": "t.1x9h7calhawt",
+       "titulo": "Milos",
+       "paragrafos": [
+        {
+         "s": "HEADING_1",
+         "r": [
+          {
+           "t": "Milos\n",
+           "b": 1
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "O jovem irmão de Mikha, verdadeiro herdeiro do Forte Kelra, que possui a habilidade mágica de curar ferimentos.\n"
+          }
+         ]
+        }
+       ],
+       "filhas": []
+      }
+     ]
+    },
+    {
+     "id": "t.yi4wf5jy6ukb",
+     "titulo": "Nobreza de Bel'Agur",
+     "paragrafos": [
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      }
+     ],
+     "filhas": [
+      {
+       "id": "t.9us6r1letpet",
+       "titulo": "Rainha Yilva",
+       "paragrafos": [
+        {
+         "s": "HEADING_1",
+         "r": [
+          {
+           "t": "Rainha Yilva\n",
+           "b": 1
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "A monarca do reino, mantida enfraquecida e prisioneira dentro de seu próprio palácio, envenenada lentamente pelos Generais do Parlamento sob o pretexto de ser uma medicação.\n"
+          }
+         ]
+        }
+       ],
+       "filhas": []
+      },
+      {
+       "id": "t.pf7ds22xf8sj",
+       "titulo": "Alister, Príncipe de Bel'Agur",
+       "paragrafos": [
+        {
+         "s": "HEADING_1",
+         "r": [
+          {
+           "t": "Alister, Príncipe de Bel'Agur\n",
+           "b": 1
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "O"
+          },
+          {
+           "t": " herdeiro mais velho.\n"
+          }
+         ]
+        }
+       ],
+       "filhas": []
+      },
+      {
+       "id": "t.7h093l6bpsyb",
+       "titulo": "Eldrick, Príncipe de Bel'Agur",
+       "paragrafos": [
+        {
+         "s": "HEADING_1",
+         "r": [
+          {
+           "t": "Eldrick, Príncipe de Bel'Agur\n",
+           "b": 1
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "O príncipe do meio e de conexões militares.\n"
+          }
+         ]
+        }
+       ],
+       "filhas": []
+      },
+      {
+       "id": "t.poefmlzd62me",
+       "titulo": "Cassian, Príncipe de Bel'Agur, Lobo Cinzento",
+       "paragrafos": [
+        {
+         "s": "HEADING_1",
+         "r": [
+          {
+           "t": "Cassian, Príncipe de Bel'Agur, Lobo Cinzento\n",
+           "b": 1
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "O terceiro irmão de outro pai, desaparecido há 10 anos. Lobo Cinzento: Um agente secreto de altíssimo nível do Rei Nuthre.\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Na Noite dos Regicidas, ajudou o grupo a fugir da capital enquanto Desmond enfrentava Hiff. Hoje é rei de Bel'Agur e, oficialmente, está recluso e doente em seu palácio. Na Trégua da Neve, foi ao Norte disfarçado de Mestre Cael, comerciante de sal, e arranjou o disfarce dos Corvos do Degelo.\n"
+          }
+         ]
+        }
+       ],
+       "filhas": []
+      },
+      {
+       "id": "t.k9335m2wn796",
+       "titulo": "Lady Celeste Vaelor",
+       "paragrafos": [
+        {
+         "s": "HEADING_1",
+         "r": [
+          {
+           "t": "Lady Celeste Vaelor\n",
+           "b": 1
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Diplomata em Bel'Agur e líder da revolução contra os generais.\n"
+          }
+         ]
+        }
+       ],
+       "filhas": []
+      },
+      {
+       "id": "t.qdlzb9w23lap",
+       "titulo": "Eldrin Faereth",
+       "paragrafos": [
+        {
+         "s": "HEADING_1",
+         "r": [
+          {
+           "t": "Eldrin Faereth\n",
+           "b": 1
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Velho alquimista desaparecido, procurado por saber como curar a Rainha.\n"
+          }
+         ]
+        }
+       ],
+       "filhas": []
+      },
+      {
+       "id": "t.qnt2ka3v1j2o",
+       "titulo": "Garret",
+       "paragrafos": [
+        {
+         "s": "HEADING_1",
+         "r": [
+          {
+           "t": "Garret\n",
+           "b": 1
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Ex-pescador da corte de Bel'Agur que atua na resistência.\n"
+          }
+         ]
+        }
+       ],
+       "filhas": []
+      }
+     ]
+    },
+    {
+     "id": "t.vbahmnhc1r5c",
+     "titulo": "Nobreza de Celegon",
+     "paragrafos": [
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      }
+     ],
+     "filhas": [
+      {
+       "id": "t.a83bsw4py2yu",
+       "titulo": "Logan Tekori",
+       "paragrafos": [
+        {
+         "s": "HEADING_1",
+         "r": [
+          {
+           "t": "Logan Tekori\n",
+           "b": 1
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Comandante que chegou com armadura prateada e 50 soldados em Celegon para montar as defesas contra mortos-vivos.\n"
+          }
+         ]
+        }
+       ],
+       "filhas": []
+      }
+     ]
+    },
+    {
+     "id": "t.fq4nexln2v63",
+     "titulo": "Ordem da Cruz",
+     "paragrafos": [
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      }
+     ],
+     "filhas": [
+      {
+       "id": "t.ed05txeubfhk",
+       "titulo": "Hiff",
+       "paragrafos": [
+        {
+         "s": "HEADING_1",
+         "r": [
+          {
+           "t": "Hiff\n",
+           "b": 1
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Líder do culto \"Ordem da Cruz\", que se dizem benfeitores purificando a maldição, mas conduzem rituais nefastos. Foi quem roubou a joia mágica ancestral das ruínas de Calanta.\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Parente de sangue de Términa. No fim da guerra contra Zoltan, armou um golpe em Xhalteah: ergueu a espada de Alaggio, matou Términa e tomou o trono. Hoje é o Rei de Xhalteah e culpa os heróis pela morte dela.\n"
+          }
+         ]
+        }
+       ],
+       "filhas": []
+      },
+      {
+       "id": "t.v644smkhrbtx",
+       "titulo": "Phineas",
+       "paragrafos": [
+        {
+         "s": "HEADING_1",
+         "r": [
+          {
+           "t": "Phineas\n",
+           "b": 1
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Sacerdote/Cultista parceiro de Hiff.\n"
+          }
+         ]
+        }
+       ],
+       "filhas": []
+      },
+      {
+       "id": "t.ydor6ix06hih",
+       "titulo": "O Homem da Máscara de Ferro",
+       "paragrafos": [
+        {
+         "s": "HEADING_1",
+         "r": [
+          {
+           "t": "O Homem da Máscara de Ferro\n",
+           "b": 1
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Uma figura usando uma máscara prateada com um símbolo da cruz vermelha.\n"
+          }
+         ]
+        }
+       ],
+       "filhas": []
+      }
+     ]
+    },
+    {
+     "id": "t.zg9t5mpr7mon",
+     "titulo": "Lâmina Escarlate",
+     "paragrafos": [
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      }
+     ],
+     "filhas": [
+      {
+       "id": "t.uag4zu1147mg",
+       "titulo": "Lazarus",
+       "paragrafos": [
+        {
+         "s": "HEADING_1",
+         "r": [
+          {
+           "t": "Lazarus\n",
+           "b": 1
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Lazarus Morven, líder da Lâmina Escarlate, uma guilda de vampiros. Contratou a companhia de Boorbach, Soma, Silvern, Dahlia e Oliver para recuperar artefatos de uma caravana élfica, e a marca do seu Contrato de Alma ficou no peito do grupo. Soma rompeu de vez o pacto ao entregar os ossos misteriosos diretamente a Sólon.\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "No Grande Conselho de Tanah, baixou o capuz diante de todos e se declarou filho bastardo da Rainha Yilva e opositor direto de Belegor. Ninguém tem notícias dele desde a revolta em Xhalteah."
+          },
+          {
+           "t": "\n"
+          }
+         ]
+        }
+       ],
+       "filhas": []
+      }
+     ]
+    },
+    {
+     "id": "t.in9rwbw2k1y4",
+     "titulo": "Gorgol e os Clãs Orcs",
+     "paragrafos": [
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      }
+     ],
+     "filhas": [
+      {
+       "id": "t.5yhkqf7v1ge3",
+       "titulo": "Aldric, o Xamã",
+       "paragrafos": [
+        {
+         "s": "HEADING_1",
+         "r": [
+          {
+           "t": "Aldric\n",
+           "b": 1
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Embora os orcs das Verdantes o enxerguem e respeitem como xamã e líder espiritual da vila, na prática Aldric é um clérigo, um devoto que une fé, cura e conhecimento das tradições antigas. Em uma comunidade majoritariamente orc que também acolhe outras raças, ele atua como ponte entre povos e crenças, preservando inclusive as histórias ancestrais da criação dos orcs por Gwyn (Deus da Forja) e Asura (o Deus Demônio).\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Aldric e sua mulher, Gashnack, se encontram raramente devido ao dever constante dela junto ao Clã Gromkar e aos conselhos de Gorgol, mas ele confia plenamente em sua esposa e apoia suas decisões como líder do clã na busca pela libertação e pelo futuro do povo orc, mesmo quando as visões que ela compartilha carregam o peso de uma guerra iminente. Para Boorbach, ele representa tanto a raiz espiritual quanto o peso da responsabilidade que o filho tentou evitar ao deixar a vila, seguindo ainda como guardião silencioso de informações delicadas.\n"
+          }
+         ]
+        }
+       ],
+       "filhas": []
+      },
+      {
+       "id": "t.r1y751e2vlog",
+       "titulo": "Garshnak Gromkar",
+       "paragrafos": [
+        {
+         "s": "HEADING_1",
+         "r": [
+          {
+           "t": "Garshnak Grom'kar\n",
+           "b": 1
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Guerreira respeitada e mãe de Boorbach, é a líder do Clã Gromkar e esposa de Aldric, o líder espiritual da vila nas Verdantes. Movida por visões sobre a libertação dos cinco clãs e de um orc sentado no trono, ela partiu para Gorgol, a grande cidade que reúne os clãs Grom'kar, Durokhan, Morgash, Throkmar e Gorgar, buscando unir o seu povo em meio às disputas políticas.\n"
+          }
+         ]
+        }
+       ],
+       "filhas": []
+      },
+      {
+       "id": "t.ssif1kjyem5g",
+       "titulo": "Torbald",
+       "paragrafos": [
+        {
+         "s": "HEADING_1",
+         "r": [
+          {
+           "t": "Torbald\n",
+           "b": 1
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Orc do Clã Grom'kar, colega de infância de Boorbach e atual comandante de um batalhão orc. Enquanto Boorbach seguiu o caminho espiritual ao lado do pai nas Verdantes, Torbald permaneceu nas fileiras de guerra e conquistou seu posto pela disciplina no campo de batalha, tornando-se uma das lideranças militares de confiança sob o comando de Gashnack em Gorgol. Apesar dos caminhos opostos que tomaram na juventude, a lealdade entre os dois nunca se perdeu.\n"
+          }
+         ]
+        }
+       ],
+       "filhas": []
+      }
+     ]
+    },
+    {
+     "id": "t.wvn3yjqavvs7",
+     "titulo": "Arqui-magos",
+     "paragrafos": [
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      }
+     ],
+     "filhas": [
+      {
+       "id": "t.im78jqno6tdq",
+       "titulo": "Ignes",
+       "paragrafos": [
+        {
+         "s": "HEADING_1",
+         "r": [
+          {
+           "t": "Ignes\n",
+           "b": 1
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Arqui-mago de Belegor.\n"
+          }
+         ]
+        }
+       ],
+       "filhas": []
+      },
+      {
+       "id": "t.l6zbkj5suubm",
+       "titulo": "Lyra",
+       "paragrafos": [
+        {
+         "s": "HEADING_1",
+         "r": [
+          {
+           "t": "Lyra\n",
+           "b": 1
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Uma dos três Arquimagos de Edoran, ao lado de Solon e Ignes. No plano de Gideon contra Zoltan, seus xamãs varreriam a névoa necrótica com ventos de fora do anel, deixando o céu limpo."
+          },
+          {
+           "t": "\n"
+          }
+         ]
+        }
+       ],
+       "filhas": []
+      },
+      {
+       "id": "t.ykzfgjt3tt3p",
+       "titulo": "Solon",
+       "paragrafos": [
+        {
+         "s": "HEADING_1",
+         "r": [
+          {
+           "t": "Solon\n",
+           "b": 1
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Arquimago que vive em Tanah, um dos três Arquimagos de Edoran, ao lado de Ignes e Lyra. Quando Celegon caiu, convocou os governantes sobreviventes para o Grande Conselho em sua residência, por meio de uma ave forjada em metal arcano, e recebeu de Soma os ossos misteriosos.\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Depois do Conselho, levou o grupo às Raízes do Éter, sob a Academia Arcana de Zoldrah, para estabilizar os Ossos Negros de Celegon. Ali o grupo descobriu o Protocolo Lâmina do Inverno: depois de calcular milhões de cenários contra Zoltan, Solon concluiu que a única saída era cortar a magia do continente. Ao ser flagrado, quase matou o grupo, e só parou quando Gideon Vance interveio."
+          },
+          {
+           "t": "\n"
+          }
+         ]
+        }
+       ],
+       "filhas": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t.5huap08tusel",
+   "titulo": "Livros e cartas",
+   "paragrafos": [
+    {
+     "s": "NORMAL_TEXT",
+     "r": [
+      {
+       "t": "\n"
+      }
+     ]
+    }
+   ],
+   "filhas": [
+    {
+     "id": "t.kczxa4nerdqp",
+     "titulo": "Fogbound Firewood",
+     "paragrafos": [
+      {
+       "s": "HEADING_1",
+       "r": [
+        {
+         "t": "Fogbound Firewood\n",
+         "b": 1
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Ao norte das estradas mais seguras, onde a umidade se agarra às roupas e o sol mal rompe a copa das árvores, ergue-se a "
+        },
+        {
+         "t": "Fogbound Firewood",
+         "b": 1
+        },
+        {
+         "t": ", uma floresta antiga envolta por névoa constante e por histórias que poucos ousam confirmar. Seu nome é sussurrado com cautela por viajantes, lenhadores e caçadores, pois há muito se diz que aquela mata não é apenas um lugar, mas uma presença.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A floresta é marcada por troncos escurecidos, raízes grossas que se retorcem sobre o solo encharcado e árvores de casca rachada, como se tivessem ardido por dentro sem jamais serem consumidas por completo. Em certas noites, quando a neblina se adensa e o vento cessa por completo, madeira morta espalhada pelo chão começa a emitir um brilho rubro e discreto, semelhante ao de brasas escondidas sob cinzas frias. Não são chamas comuns. Não se espalham, não devoram a mata, e tampouco aquecem como deveriam. Apenas queimam baixo, como se a própria floresta respirasse por entre madeira e fumaça.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Os moradores das vilas vizinhas evitam entrar em suas profundezas sem um motivo urgente. Dizem que a neblina engole sons, apaga trilhas e faz o caminho de volta parecer diferente do caminho de ida. Alguns relatam vultos entre as árvores. Outros juram ouvir estalos de galhos onde não há ninguém. Há também quem fale de clareiras silenciosas, cobertas por pó acinzentado que brilha à luz da lua, e de flores raras que desabrocham apenas antes do amanhecer, quando a névoa é mais espessa e o mundo parece suspenso entre o sono e a morte.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Apesar de sua fama, a Fogbound Firewood também atrai cobiça. Sua madeira é rara, densa, resistente e valorizada por ferreiros, ritualistas e artesãos. Dizem que carvões feitos dela queimam por tempo incomum, e que objetos talhados de seus galhos suportam calor, frio e magia melhor do que qualquer madeira comum. O problema é que quase toda extração feita ali cobra algum preço.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_2",
+       "r": [
+        {
+         "t": "Rumores sobre a Fogbound Firewood\n",
+         "b": 1
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A floresta queima por dentro\u000b",
+         "b": 1
+        },
+        {
+         "t": " Velhos lenhadores dizem que as árvores da Fogbound Firewood têm brasas no coração, vestígios de um fogo antigo que jamais se apagou por inteiro.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A névoa conhece nomes\u000b",
+         "b": 1
+        },
+        {
+         "t": " Há quem jure que, se alguém pronunciar o nome de um morto dentro da floresta, a névoa muda de direção e passa a seguir quem falou.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "As brasas são olhos\u000b",
+         "b": 1
+        },
+        {
+         "t": " Crianças das vilas próximas contam que os pontos vermelhos vistos no escuro não são madeira queimando, mas algo observando entre os troncos.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Nada se perde, só é tomado\u000b",
+         "b": 1
+        },
+        {
+         "t": " Objetos desaparecidos na floresta às vezes reaparecem dias depois em outro lugar, cobertos de cinza fina e com marcas de calor.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A madeira da floresta lembra quem a cortou\u000b",
+         "b": 1
+        },
+        {
+         "t": " Ferramentas, cajados ou talismãs feitos com madeira da Fogbound Firewood podem reagir de forma estranha perto de seu portador original, aquecendo ou vibrando quando perigo se aproxima.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Uma fogueira acesa ali nunca é só uma fogueira\u000b",
+         "b": 1
+        },
+        {
+         "t": " Acampamentos feitos no interior da mata podem atrair sonhos perturbadores, vozes na fumaça ou visitantes que não deixam pegadas.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      }
+     ],
+     "filhas": []
+    },
+    {
+     "id": "t.9cjodz40l1h0",
+     "titulo": "Carta interceptada",
+     "paragrafos": [
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Milorde,\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Sua informação foi preciosa. Os Corvos foram às Nelvar Mines, como o senhor disse, e o Senhor de O'del Manor os esperou no fundo, pelo caminho que o velho marechal tão gentilmente revelou no seu porão. Considere a sua parte cumprida. No degelo, Sua Majestade cumprirá a dele. O título de Duque do Norte estará esperando por quem soube escolher o lado certo antes dos outros.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "— C. M.\n"
+        }
+       ]
+      }
+     ],
+     "filhas": []
+    }
+   ]
+  }
+ ]
+}
