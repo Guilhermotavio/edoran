@@ -128,7 +128,7 @@
        "s": "NORMAL_TEXT",
        "r": [
         {
-         "t": "Tudo começou quando o Rei Nuthre, ciente de que seu trono repousava sobre uma farsa, confiou a um de seus agentes a missão secreta de procurar o enigmático Lobo Cinzento na taverna Sopro da Dama e obter o Colar Vivre, a única relíquia capaz de revelar o verdadeiro descendente do herói Alaggio.\n"
+         "t": "Tudo começou quando o Rei Nuthre, ciente de que seu trono repousava sobre uma farsa, confiou a um de seus agentes a missão secreta de procurar o enigmático Lobo Cinzento na taverna Sopro da Dama e obter o Colar Vivre, a única relíquia capaz de revelar o verdadeiro descendente do herói Alagio.\n"
         }
        ]
       },
@@ -247,7 +247,7 @@
        "s": "NORMAL_TEXT",
        "r": [
         {
-         "t": "Deixando Xhalteah para trás, os fugitivos seguiram rumo ao leste por terras cada vez mais inquietantes. Ao passarem por Owl Groove, a vila de Aisha, encontraram o vilarejo inexplicavelmente deserto. Mais adiante, nas Verdantes, chegaram à terra natal de Boorbach, onde seu pai, respeitado pelos orcs como xamã e líder espiritual, recebeu o grupo com hospitalidade, mas logo assumiu um semblante grave ao revelar que a mãe de Boorbach, Garshnak, havia partido para Gorgol movida por visões sobre a libertação dos cinco clãs. O ancião também alertou os viajantes sobre o terror de Kara, a Besta do Esquecimento, e mostrou a Boorbach uma caixa ornamentada guardando uma engrenagem, deixada ali pelo próprio Lobo Cinzento para Gashnack.\n"
+         "t": "Deixando Xhalteah para trás, os fugitivos seguiram rumo ao leste por terras cada vez mais inquietantes. Ao passarem por Owl Groove, a vila de Aisha, encontraram o vilarejo inexplicavelmente deserto. Mais adiante, nas Verdantes, chegaram à terra natal de Boorbach, onde seu pai, respeitado pelos orcs como xamã e líder espiritual, recebeu o grupo com hospitalidade, mas logo assumiu um semblante grave ao revelar que a mãe de Boorbach, Garshnak, havia partido para Gorgol movida por visões sobre a libertação dos cinco clãs. O ancião também alertou os viajantes sobre o terror de Kara, a Besta do Esquecimento, e mostrou a Boorbach uma caixa ornamentada guardando uma engrenagem, deixada ali pelo próprio Lobo Cinzento para Garshnak.\n"
         }
        ]
       },
@@ -295,7 +295,7 @@
        "s": "NORMAL_TEXT",
        "r": [
         {
-         "t": "Unindo forças aos rebeldes liderados por Lady Celeste e Garret, os aventureiros invadiram a imponente Fortaleza de Marfim, resgataram a rainha, e interromperam os rituais sombrios ligados à Ordem da Cruz. \n"
+         "t": "Unindo forças aos rebeldes liderados por Lady Celeste e Garret, os aventureiros invadiram a imponente Fortaleza de Marfim e resgataram a rainha, mas não conseguiram salvar a terra. A Ordem da Cruz, liderada por Hiff, \"O Iluminado\", chegou primeiro e conteve a praga, deixando a Rainha Yilva e o reino sob uma dívida política e financeira impagável com a Ordem. Foi uma vitória pela metade: em gratidão, a rainha entregou o Colar Vivre ao grupo.\n"
         }
        ]
       },
@@ -311,7 +311,71 @@
        "s": "NORMAL_TEXT",
        "r": [
         {
-         "t": "Recuperaram enfim o Colar Vivre, ao passo que as tensões cresciam, Boorbach abandona o grupo.\n"
+         "t": "Derrotados politicamente por Hiff, os heróis decidiram seguir rumo ao reino élfico de Celegon. No caminho, uma crise interna rachou o grupo: Boorbach descobriu que Soma, movida pela fome de sangue, havia matado uma criança humana para se alimentar. Uma discussão violenta tomou conta do acampamento, e o restante do grupo ficou do lado de Soma. Indignado, Boorbach abandonou os companheiros e levou consigo o Colar Vivre.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Os demais subiram o rio de navio até Celegon e encontraram o reino sitiado por hordas de mortos-vivos que atacavam em ondas incessantes. Para conter a invasão, contaram com a ajuda de Ego, um garotinho misterioso e imensamente poderoso. Nesse meio-tempo, Soma abandonou o grupo e sumiu nas sombras.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Investigando a origem do ataque, os heróis perceberam que as Linhas de Ley de Celegon estavam sendo corrompidas por dentro por uma organização secreta. Tentaram intervir, mas um erro permitiu que um dos capangas do culto tocasse um sino ancestral. O som ecoou por toda a região, ativou as runas de corrupção e despertou o Dragão Ancião Zhaitan.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Diante do cataclismo, Ego sacrificou a própria existência para restaurar a barreira mágica do castelo de Celegon, dando aos sobreviventes o tempo de que precisavam para tentar fugir. O destino daquele grupo permaneceu um mistério.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Pouco antes da queda de Celegon, nos confins do continente, Boorbach e Lobo Cinzento haviam encontrado Términa, a legítima herdeira do trono de Xhalteah.\n"
         }
        ]
       }
@@ -320,7 +384,7 @@
     },
     {
      "id": "t.62xzy0i569nl",
-     "titulo": "III: A ameaça de Zoltan",
+     "titulo": "III: A ameaça de Zhaitan",
      "paragrafos": [
       {
        "s": "NORMAL_TEXT",
@@ -342,7 +406,7 @@
        "s": "NORMAL_TEXT",
        "r": [
         {
-         "t": "Quando o dragão necromante Zoltan despertou sua sombra sobre o continente, uma nova companhia, formada por Boorbach, Soma, Silvern, Dahlia e Oliver, foi contratada por Lazarus, da Lâmina Escarlate, para recuperar artefatos de uma caravana élfica. Em um desfiladeiro congelado, o grupo interceptou uma carta selada com magia de sangue que denunciava uma traição iminente: um dos cinco líderes orcs havia se aliado ao dragão para entregar Gorgol.\n"
+         "t": "Quando o dragão necromante Zhaitan despertou sua sombra sobre o continente, uma nova companhia, formada por Boorbach, Soma, Dahlia e Meggie, à qual mais tarde se juntariam Vash e Bram, foi contratada por Lazarus, da Lâmina Escarlate, para recuperar artefatos de uma caravana élfica. Em um desfiladeiro congelado, o grupo interceptou uma carta selada com magia de sangue que denunciava uma traição iminente: um dos cinco líderes orcs havia se aliado ao dragão para entregar Gorgol.\n"
         }
        ]
       },
@@ -358,7 +422,7 @@
        "s": "NORMAL_TEXT",
        "r": [
         {
-         "t": "Ao chegarem ao grande acampamento de guerra, Boorbach reencontrou sua mãe, Gashnack, líder do Clã Gromkar, e expôs a conspiração diante dos representantes de Gromkar, Durokhan, Morgash, Throkmar e Gorgar\n"
+         "t": "Ao chegarem ao grande acampamento de guerra, Boorbach reencontrou sua mãe, Garshnak, líder do Clã Gromkar, e expôs a conspiração diante dos representantes de Gromkar, Durokhan, Morgash, Throkmar e Gorgar\n"
         }
        ]
       },
@@ -374,7 +438,7 @@
        "s": "NORMAL_TEXT",
        "r": [
         {
-         "t": "Decididos a impedir que Zoltan ressuscitasse o antigo herói orc, navegaram até as Ruínas de Tharin, na Ilha da Rocha Partida. Embora o corpo já tivesse sido roubado, o grupo caiu em uma emboscada mortal do dragão, e Gashnack fechou os portões do mausoléu com as próprias mãos para garantir a fuga do filho e de seus aliados.\n"
+         "t": "Decididos a impedir que Zhaitan ressuscitasse o antigo herói orc, navegaram até as Ruínas de Tharin, na Ilha da Rocha Partida. Embora o corpo já tivesse sido roubado, o grupo caiu em uma emboscada mortal do dragão, e Garshnak fechou os portões do mausoléu com as próprias mãos para garantir a fuga do filho e de seus aliados.\n"
         }
        ]
       },
@@ -390,7 +454,7 @@
        "s": "NORMAL_TEXT",
        "r": [
         {
-         "t": "Mais tarde, quando Zoltan reergueu Gashnack como morta-viva para exigir a rendição da cidade, Termina conjurou um ritual que libertou sua alma das trevas; antes de perder os sentidos, a matriarca apontou Vruk como o traidor que havia aberto os portões ao inimigo. \n"
+         "t": "Mais tarde, quando Zhaitan reergueu Garshnak como morta-viva para exigir a rendição da cidade, Termina canalizou seus poderes sagrados, expurgou a essência do dragão e trouxe a matriarca de volta à vida; ressuscitada, Garshnak apontou Vruk como o traidor que havia aberto os portões ao inimigo. \n"
         }
        ]
       },
@@ -421,7 +485,7 @@
        "s": "NORMAL_TEXT",
        "r": [
         {
-         "t": "A paz da trégua dos clãs mal tivera tempo de respirar quando um colossal feixe azul rasgou os céus do continente: Celegon caiu em ruínas e as próprias Linhas da Lei começaram a apodrecer sob o domínio de Zoltan.\n"
+         "t": "A paz da trégua dos clãs mal tivera tempo de respirar quando um colossal feixe azul rasgou os céus do continente: Celegon caiu em ruínas e as próprias Linhas da Lei começaram a apodrecer sob o domínio de Zhaitan.\n"
         }
        ]
       },
@@ -469,7 +533,7 @@
        "s": "NORMAL_TEXT",
        "r": [
         {
-         "t": "No ápice desse encontro, Lazarus surgiu diante de todos, baixou o capuz e lançou uma nova tempestade política sobre a mesa ao se declarar o filho bastardo de Yilva e opositor direto de Belegor, deixando o destino do continente suspenso às vésperas da guerra final contra Zoltan.\n"
+         "t": "No ápice desse encontro, Lobo Cinzento se levantou diante de todos, baixou o capuz e lançou uma nova tempestade política sobre a mesa ao se declarar o filho bastardo de Yilva e opositor direto de Belegor, deixando o destino do continente suspenso às vésperas da guerra final contra Zhaitan.\n"
         }
        ]
       },
@@ -1282,7 +1346,7 @@
        "s": "NORMAL_TEXT",
        "r": [
         {
-         "t": "A guerra contra Zoltan seguiu o plano de Gideon. Solon drenou as Linhas de Ley ao redor de Celegon e abriu um vácuo onde nenhuma magia funcionava. Os paladinos de Hiff ergueram a gaiola de luz que impediu o dragão de fugir, os xamãs de Lyra limparam o céu, a artilharia de Ignes despedaçou a horda de mortos-vivos e os vampiros de Lazarus caíram do alto sobre os generais inimigos. A Horda de Gorgol, com Boorbach no centro, abriu caminho até o dragão, e quando a magia voltou, Términa estava diante dele. Zoltan caiu, e ninguém morreu.\n"
+         "t": "A guerra contra Zhaitan seguiu o plano de Gideon. Solon drenou as Linhas de Ley ao redor de Celegon e abriu um vácuo onde nenhuma magia funcionava. Os paladinos de Hiff ergueram a gaiola de luz que impediu o dragão de fugir, os xamãs de Lyra limparam o céu, a artilharia de Ignes despedaçou a horda de mortos-vivos e os vampiros de Lazarus caíram do alto sobre os generais inimigos. A Horda de Gorgol, com Boorbach no centro, abriu caminho até o dragão, e quando a magia voltou, Términa estava diante dele. Zhaitan caiu, e ninguém morreu.\n"
         }
        ]
       },
@@ -1298,7 +1362,7 @@
        "s": "NORMAL_TEXT",
        "r": [
         {
-         "t": "Depois da batalha, todos foram descansar em Xhalteah, e foi ali que Hiff armou a emboscada. Ele pretendia executar o grupo naquela noite e tomar o trono, e conseguiu. Uma grande batalha estourou no centro da capital entre a Ordem da Cruz e os soldados de Desmond e de Lazarus, que tentavam proteger os heróis e impedir o golpe. No meio dela, Hiff ergueu a espada cravada de Alaggio e a usou para matar Términa, que se pôs na frente de Boorbach para protegê-lo. Desmond ficou para enfrentar Hiff enquanto o grupo fugia com a ajuda do Lobo Cinzento, e morreu na luta.\n"
+         "t": "Depois da batalha, todos foram descansar em Xhalteah, e foi ali que Hiff armou a emboscada. Ele pretendia executar o grupo naquela noite e tomar o trono, e conseguiu. Uma grande batalha estourou no centro da capital entre a Ordem da Cruz e os soldados de Desmond e de Lazarus, que tentavam proteger os heróis e impedir o golpe. No meio dela, Hiff ergueu a espada cravada de Alagio e a usou para matar Términa, que se pôs na frente de Boorbach para protegê-lo. Desmond ficou para enfrentar Hiff enquanto o grupo fugia com a ajuda do Lobo Cinzento, e morreu na luta.\n"
         }
        ]
       },
@@ -1585,7 +1649,7 @@
        "s": "NORMAL_TEXT",
        "r": [
         {
-         "t": "No centro da cidade, destacava-se um ponto de interesse emblemático e histórico: a espada cravada do Herói Alaggio. Um artefato lendário, monumento ao feito heroico de Alaggio, o valente guerreiro que enfrentou o Rei Demônio nos tempos sombrios do passado. Após a vitória, Alaggio fincou sua espada em uma rocha, simbolizando não apenas a derrota do demônio, mas também o poder e a coragem dos heróis de Xhalteah.\n"
+         "t": "No centro da cidade, destacava-se um ponto de interesse emblemático e histórico: a espada cravada do Herói Alagio. Um artefato lendário, monumento ao feito heroico de Alagio, o valente guerreiro que enfrentou o Rei Demônio nos tempos sombrios do passado. Após a vitória, Alagio fincou sua espada em uma rocha, simbolizando não apenas a derrota do demônio, mas também o poder e a coragem dos heróis de Xhalteah.\n"
         }
        ]
       },
@@ -1601,7 +1665,7 @@
        "s": "NORMAL_TEXT",
        "r": [
         {
-         "t": "A espada permanecia intocada há gerações, pois a lenda dizia que somente o descendente direto de Alaggio seria capaz de erguê-la novamente. Curiosamente, o Rei Nuthre, embora fosse o herdeiro dessa linhagem, optava por não utilizar a espada como símbolo de poder. Em vez disso, ele acreditava que o verdadeiro poder residia na diplomacia e na política, em vez da força bruta representada pela espada.\n"
+         "t": "A espada permanecia intocada há gerações, pois a lenda dizia que somente o descendente direto de Alagio seria capaz de erguê-la novamente. Curiosamente, o Rei Nuthre, embora fosse o herdeiro dessa linhagem, optava por não utilizar a espada como símbolo de poder. Em vez disso, ele acreditava que o verdadeiro poder residia na diplomacia e na política, em vez da força bruta representada pela espada.\n"
         }
        ]
       },
@@ -1617,7 +1681,7 @@
        "s": "NORMAL_TEXT",
        "r": [
         {
-         "t": "Assim, a espada cravada de Alaggio tornou-se não apenas um ponto turístico, mas também um símbolo da história e das escolhas do reino de Xhalteah. Os visitantes de outras terras ficavam maravilhados ao contemplar a lâmina e ouvir as histórias contadas pelos locais sobre a batalha que moldou o destino de seu reino.\n"
+         "t": "Assim, a espada cravada de Alagio tornou-se não apenas um ponto turístico, mas também um símbolo da história e das escolhas do reino de Xhalteah. Os visitantes de outras terras ficavam maravilhados ao contemplar a lâmina e ouvir as histórias contadas pelos locais sobre a batalha que moldou o destino de seu reino.\n"
         }
        ]
       },
@@ -1891,7 +1955,7 @@
        "s": "NORMAL_TEXT",
        "r": [
         {
-         "t": "Gorgol vive um momento de tensão crescente, onde os cinco clãs permanecem unidos apenas por tradição, mas profundamente divididos em propósito. O Clã Gromkar, liderado por Karshnak, busca guiar os orcs por um caminho espiritual e alinhado à vida e ao legado de Alaggio, enquanto o Clã Durokhan defende ordem, força e estabilidade por meio da indústria e da guerra estruturada. Nas sombras, o Clã Morgash cresce em influência com práticas ligadas à morte e presságios sombrios, gerando desconfiança entre os demais, enquanto o Clã Throkmar mantém uma postura mais neutra e aberta ao mundo exterior, servindo como ponte com outras nações. Já o Clã Gorgar atua como guardião das tradições ancestrais, tentando impedir que os conflitos internos levem Gorgol à ruína.\n"
+         "t": "Gorgol vive um momento de tensão crescente, onde os cinco clãs permanecem unidos apenas por tradição, mas profundamente divididos em propósito. O Clã Gromkar, liderado por Garshnak, busca guiar os orcs por um caminho espiritual e alinhado à vida e ao legado de Alagio, enquanto o Clã Durokhan defende ordem, força e estabilidade por meio da indústria e da guerra estruturada. Nas sombras, o Clã Morgash cresce em influência com práticas ligadas à morte e presságios sombrios, gerando desconfiança entre os demais, enquanto o Clã Throkmar mantém uma postura mais neutra e aberta ao mundo exterior, servindo como ponte com outras nações. Já o Clã Gorgar atua como guardião das tradições ancestrais, tentando impedir que os conflitos internos levem Gorgol à ruína.\n"
         }
        ]
       },
@@ -3204,7 +3268,7 @@
          "s": "NORMAL_TEXT",
          "r": [
           {
-           "t": "Na Noite dos Regicidas, ajudou o grupo a fugir da capital enquanto Desmond enfrentava Hiff. Hoje é rei de Bel'Agur e, oficialmente, está recluso e doente em seu palácio. Na Trégua da Neve, foi ao Norte disfarçado de Mestre Cael, comerciante de sal, e arranjou o disfarce dos Corvos do Degelo.\n"
+           "t": "No Grande Conselho de Tanah, baixou o capuz diante de todos e se declarou filho bastardo da Rainha Yilva. Na Noite dos Regicidas, ajudou o grupo a fugir da capital enquanto Desmond enfrentava Hiff. Hoje é rei de Bel'Agur e, oficialmente, está recluso e doente em seu palácio. Na Trégua da Neve, foi ao Norte disfarçado de Mestre Cael, comerciante de sal, e arranjou o disfarce dos Corvos do Degelo.\n"
           }
          ]
         }
@@ -3412,7 +3476,7 @@
          "s": "NORMAL_TEXT",
          "r": [
           {
-           "t": "Parente de sangue de Términa. No fim da guerra contra Zoltan, armou um golpe em Xhalteah: ergueu a espada de Alaggio, matou Términa e tomou o trono. Hoje é o Rei de Xhalteah e culpa os heróis pela morte dela.\n"
+           "t": "Parente de sangue de Términa. No fim da guerra contra Zhaitan, armou um golpe em Xhalteah: ergueu a espada de Alagio, matou Términa e tomou o trono. Hoje é o Rei de Xhalteah e culpa os heróis pela morte dela.\n"
           }
          ]
         }
@@ -3516,7 +3580,7 @@
          "s": "NORMAL_TEXT",
          "r": [
           {
-           "t": "Lazarus Morven, líder da Lâmina Escarlate, uma guilda de vampiros. Contratou a companhia de Boorbach, Soma, Silvern, Dahlia e Oliver para recuperar artefatos de uma caravana élfica, e a marca do seu Contrato de Alma ficou no peito do grupo. Soma rompeu de vez o pacto ao entregar os ossos misteriosos diretamente a Sólon.\n"
+           "t": "Lazarus Morven, líder da Lâmina Escarlate, uma guilda de vampiros. Contratou a companhia de Boorbach, Soma, Dahlia e Meggie para recuperar artefatos de uma caravana élfica, e a marca do seu Contrato de Alma ficou no peito do grupo. Soma rompeu de vez o pacto ao entregar os ossos misteriosos diretamente a Sólon.\n"
           }
          ]
         },
@@ -3532,7 +3596,7 @@
          "s": "NORMAL_TEXT",
          "r": [
           {
-           "t": "No Grande Conselho de Tanah, baixou o capuz diante de todos e se declarou filho bastardo da Rainha Yilva e opositor direto de Belegor. Ninguém tem notícias dele desde a revolta em Xhalteah."
+           "t": "Ninguém tem notícias dele desde a revolta em Xhalteah."
           },
           {
            "t": "\n"
@@ -3599,7 +3663,7 @@
          "s": "NORMAL_TEXT",
          "r": [
           {
-           "t": "Aldric e sua mulher, Gashnack, se encontram raramente devido ao dever constante dela junto ao Clã Gromkar e aos conselhos de Gorgol, mas ele confia plenamente em sua esposa e apoia suas decisões como líder do clã na busca pela libertação e pelo futuro do povo orc, mesmo quando as visões que ela compartilha carregam o peso de uma guerra iminente. Para Boorbach, ele representa tanto a raiz espiritual quanto o peso da responsabilidade que o filho tentou evitar ao deixar a vila, seguindo ainda como guardião silencioso de informações delicadas.\n"
+           "t": "Aldric e sua mulher, Garshnak, se encontram raramente devido ao dever constante dela junto ao Clã Gromkar e aos conselhos de Gorgol, mas ele confia plenamente em sua esposa e apoia suas decisões como líder do clã na busca pela libertação e pelo futuro do povo orc, mesmo quando as visões que ela compartilha carregam o peso de uma guerra iminente. Para Boorbach, ele representa tanto a raiz espiritual quanto o peso da responsabilidade que o filho tentou evitar ao deixar a vila, seguindo ainda como guardião silencioso de informações delicadas.\n"
           }
          ]
         }
@@ -3663,7 +3727,7 @@
          "s": "NORMAL_TEXT",
          "r": [
           {
-           "t": "Orc do Clã Grom'kar, colega de infância de Boorbach e atual comandante de um batalhão orc. Enquanto Boorbach seguiu o caminho espiritual ao lado do pai nas Verdantes, Torbald permaneceu nas fileiras de guerra e conquistou seu posto pela disciplina no campo de batalha, tornando-se uma das lideranças militares de confiança sob o comando de Gashnack em Gorgol. Apesar dos caminhos opostos que tomaram na juventude, a lealdade entre os dois nunca se perdeu.\n"
+           "t": "Orc do Clã Grom'kar, colega de infância de Boorbach e atual comandante de um batalhão orc. Enquanto Boorbach seguiu o caminho espiritual ao lado do pai nas Verdantes, Torbald permaneceu nas fileiras de guerra e conquistou seu posto pela disciplina no campo de batalha, tornando-se uma das lideranças militares de confiança sob o comando de Garshnak em Gorgol. Apesar dos caminhos opostos que tomaram na juventude, a lealdade entre os dois nunca se perdeu.\n"
           }
          ]
         }
@@ -3727,7 +3791,7 @@
          "s": "NORMAL_TEXT",
          "r": [
           {
-           "t": "Uma dos três Arquimagos de Edoran, ao lado de Solon e Ignes. No plano de Gideon contra Zoltan, seus xamãs varreriam a névoa necrótica com ventos de fora do anel, deixando o céu limpo."
+           "t": "Uma dos três Arquimagos de Edoran, ao lado de Solon e Ignes. No plano de Gideon contra Zhaitan, seus xamãs varreriam a névoa necrótica com ventos de fora do anel, deixando o céu limpo."
           },
           {
            "t": "\n"
@@ -3770,7 +3834,7 @@
          "s": "NORMAL_TEXT",
          "r": [
           {
-           "t": "Depois do Conselho, levou o grupo às Raízes do Éter, sob a Academia Arcana de Zoldrah, para estabilizar os Ossos Negros de Celegon. Ali o grupo descobriu o Protocolo Lâmina do Inverno: depois de calcular milhões de cenários contra Zoltan, Solon concluiu que a única saída era cortar a magia do continente. Ao ser flagrado, quase matou o grupo, e só parou quando Gideon Vance interveio."
+           "t": "Depois do Conselho, levou o grupo às Raízes do Éter, sob a Academia Arcana de Zoldrah, para estabilizar os Ossos Negros de Celegon. Ali o grupo descobriu o Protocolo Lâmina do Inverno: depois de calcular milhões de cenários contra Zhaitan, Solon concluiu que a única saída era cortar a magia do continente. Ao ser flagrado, quase matou o grupo, e só parou quando Gideon Vance interveio."
           },
           {
            "t": "\n"
