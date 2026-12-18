@@ -375,7 +375,7 @@
        "s": "NORMAL_TEXT",
        "r": [
         {
-         "t": "Pouco antes da queda de Celegon, nos confins do continente, Boorbach e Lobo Cinzento haviam encontrado Términa, a legítima herdeira do trono de Xhalteah.\n"
+         "t": "Pouco antes do despertar de Zhaitan, nos confins do continente, Boorbach e Lobo Cinzento haviam encontrado Términa, a legítima herdeira do trono de Xhalteah.\n"
         }
        ]
       }
@@ -406,7 +406,7 @@
        "s": "NORMAL_TEXT",
        "r": [
         {
-         "t": "Quando o dragão necromante Zhaitan despertou sua sombra sobre o continente, uma nova companhia, formada por Boorbach, Soma, Dahlia e Meggie, à qual mais tarde se juntariam Vash e Bram, foi contratada por Lazarus, da Lâmina Escarlate, para recuperar artefatos de uma caravana élfica. Em um desfiladeiro congelado, o grupo interceptou uma carta selada com magia de sangue que denunciava uma traição iminente: um dos cinco líderes orcs havia se aliado ao dragão para entregar Gorgol.\n"
+         "t": "Quando o dragão necromante Zhaitan despertou sua sombra sobre o continente, uma nova companhia, formada por Boorbach, Soma, Dahlia e Meggie, à qual mais tarde se juntariam Vash e Bram, foi contratada por Lazarus, da Lâmina Escarlate, para encontrar uma caravana élfica desaparecida perto de Gorgol e recuperar seus artefatos, ossos de energia obscura e grimórios sobre Celegon, além de seus sete refugiados. Guiado por três bruxas que surgiam e sumiam na mata, o grupo atravessou a Floresta da Neblina até um desfiladeiro congelado, onde encontrou mortos os sete elfos da caravana e interceptou uma carta selada com magia de sangue que denunciava uma traição iminente: um dos cinco líderes orcs havia se aliado ao dragão para entregar Gorgol.\n"
         }
        ]
       },
@@ -533,7 +533,71 @@
        "s": "NORMAL_TEXT",
        "r": [
         {
-         "t": "No ápice desse encontro, Lobo Cinzento se levantou diante de todos, baixou o capuz e lançou uma nova tempestade política sobre a mesa ao se declarar o filho bastardo de Yilva e opositor direto de Belegor, deixando o destino do continente suspenso às vésperas da guerra final contra Zhaitan.\n"
+         "t": "No ápice desse encontro, Lobo Cinzento se levantou diante de todos, baixou o capuz e lançou uma nova tempestade política sobre a mesa ao se declarar opositor do governo de Bel'Agur e filho bastardo de Yilva, o verdadeiro herdeiro do reino, deixando o destino do continente suspenso às vésperas da guerra final contra Zhaitan.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Antes que a poeira baixasse, Hiff declarou que Bel'Agur agora pertencia à Ordem da Cruz, já que fora ela quem curara a Rainha Yilva do envenenamento, e que nenhum herdeiro apagaria essa dívida. Lazarus deu um passo à frente, sorrindo, e comprou as dívidas de Bel'Agur em nome da Lâmina Escarlate. Hiff aceitou vender, e o reino passou das mãos da Ordem para as da Lâmina Escarlate e do Lobo Cinzento.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Em seguida, Lazarus cobrou reparação pelo contrato quebrado. Um pergaminho em chamas surgiu diante do grupo, um colar de runas se fechou no pescoço de Soma, e as marcas do Contrato de Alma queimaram em todos: a partir dali, os heróis eram fiadores da Lâmina Escarlate, obrigados a cumprir sem falhas qualquer missão dada por ela. Se Cassian e Bel'Agur caíssem, as runas os consumiriam até que a dívida do reino fosse paga. Das chamas de Lazarus saiu ainda um novo companheiro: Vash, um infernal de pele roxa e rosto de leão, funcionário da Lâmina, que passaria a ser os olhos de Lazarus junto ao grupo. Sua arma trazia o símbolo de Xylidur.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Hiff, por sua vez, pagou pela defesa de Xhalteah e conseguiu de Vicius passagem livre para os soldados da Ordem pela capital. Foi Solon quem calou o salão, erguendo os ossos: a morte não aceitaria ouro, e o verdadeiro perigo estava lá fora, vindo devorar todos os vivos. Mais tarde, o Lobo Cinzento contou que Desmond pedira sua ajuda sem dizer por quê, e que o Norte proclamara independência de Xhalteah, incluindo Nexus Bridge.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Na véspera da guerra, Boorbach entregou a cada companheiro um broche que simbolizava Términa e o próprio grupo.\n"
         }
        ]
       },
@@ -1974,6 +2038,3501 @@
          "t": "Sem um Warchief para unificar essas visões, o conselho dos clãs se torna cada vez mais instável, e o risco de uma ruptura ou de manipulação externa nunca foi tão alto. O último Warchief de Gorgol foi Garrosh Grito Infernal, ele morreu já faz 3 gerações e desde então não teve nenhum Orc capaz de unificar os clãs.\n"
         }
        ]
+      }
+     ],
+     "filhas": []
+    },
+    {
+     "id": "t.9yhg9uisfql2",
+     "titulo": "Vil'Aviv",
+     "paragrafos": [
+      {
+       "s": "HEADING_1",
+       "r": [
+        {
+         "t": "Vil'Aviv\n",
+         "b": 1
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A Cidade sob a Muralha\n",
+         "i": 1
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Vil'Aviv é uma cidade-quartel sem pátria, erguida na base da Muralha de energia que fecha Edoran ao resto do continente. Seu povo não planta, não navega e não reina: guarda a Muralha e vende a própria espada a qualquer reino que possa pagar.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Nenhum exército de Edoran se compara aos soldados de Vil'Aviv. São criados para a guerra desde os sete anos, num lugar onde nunca é noite e onde a morte, literalmente, brilha a poucos passos de casa. Reis os contratam, generais os temem, e todos os desprezam um pouco, porque um vilaviviano que hoje defende seu trono pode amanhã estar do outro lado do campo.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\"Os deuses fugiram. A Muralha ficou. Nós ficamos com ela.\" — ditado vilaviviano\n",
+         "i": 1
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Localização:",
+         "b": 1
+        },
+        {
+         "t": " na fronteira extrema de Edoran, encostada na Muralha, numa planície de vidro e cinza.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Gentílico:",
+         "b": 1
+        },
+        {
+         "t": " vilaviviano (eles mesmos dizem apenas \"da Vigília\").\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "População:",
+         "b": 1
+        },
+        {
+         "t": " cerca de 40 mil, dos quais um terço em armas e outro terço em contrato fora da cidade.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Governo:",
+         "b": 1
+        },
+        {
+         "t": " conselho militar, a Mesa de Ferro, presidida pelo Primeiro Escudo.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Fé:",
+         "b": 1
+        },
+        {
+         "t": " a Vigília. Nenhum deus, apenas o dever de vigiar a Muralha.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Principal riqueza:",
+         "b": 1
+        },
+        {
+         "t": " contratos de guerra, vidro de muralha e aço temperado na luz.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Lema:",
+         "b": 1
+        },
+        {
+         "t": " \"O contrato é a nossa terra.\"\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Significado do nome:",
+         "b": 1
+        },
+        {
+         "t": " na língua antiga dos fundadores, \"a primavera que restou\".\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_2",
+       "r": [
+        {
+         "t": "A Muralha\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A Muralha é uma parede de energia pura, sem começo nem fim conhecidos, que separa Edoran do resto do continente. Tocar nela queima até o osso. Ninguém sabe quem a ergueu, nem o que existe do outro lado.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Vista de longe, parece uma aurora parada no chão: uma cortina vertical de luz branca, com veios azulados e dourados que correm devagar, de baixo para cima. Ela some nas nuvens. Nenhuma escalada, voo ou feitiço já encontrou o topo. De perto, é impossível olhar diretamente para ela por muito tempo. O ar vibra num zumbido grave e constante, que os vilavivianos deixam de ouvir na infância e os estrangeiros nunca esquecem.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "O Vidro\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Nos últimos duzentos passos antes da Muralha, o calor transformou a terra numa planície de vidro negro e esverdeado, lisa, rachada e estalando. É o Vidro. Ali nada cresce, e o ar queima os pulmões de quem respira fundo demais.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A mais de 200 passos:",
+         "b": 1
+        },
+        {
+         "t": " calor de verão forte. É onde começa a cidade.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "De 200 a 50 passos (o Vidro):",
+         "b": 1
+        },
+        {
+         "t": " calor de forja. Pele exposta queima em minutos.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "De 50 a 10 passos:",
+         "b": 1
+        },
+        {
+         "t": " o metal esquenta até ficar rubro. Cabelos e roupas pegam fogo.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A menos de 10 passos:",
+         "b": 1
+        },
+        {
+         "t": " nenhuma criatura conhecida sobrevive mais que alguns instantes.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Contato:",
+         "b": 1
+        },
+        {
+         "t": " a carne vira cinza. Não existe ferida para curar, porque não sobra o que ferir.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "Fenômenos\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A Muralha não projeta sombra.",
+         "b": 1
+        },
+        {
+         "t": " Nada colocado diante dela faz sombra do lado da luz.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Os pássaros desviam.",
+         "b": 1
+        },
+        {
+         "t": " Nenhuma ave voa a menos de uma milha dela. Os vilavivianos chamam o céu acima da cidade de \"o Céu Vazio\".\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Ela respira.",
+         "b": 1
+        },
+        {
+         "t": " Mais ou menos uma vez a cada geração, a luz pulsa por uma noite inteira, mais forte e mais fraca, como um peito subindo e descendo. Os registros da Vigília anotam cada \"Respiração\" com data e duração.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "As Silhuetas.",
+         "b": 1
+        },
+        {
+         "t": " Em noites raras, sentinelas juram ver formas do outro lado, imensas e imóveis, como se alguém também estivesse vigiando. Nunca duas sentinelas descrevem a mesma coisa.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O que se joga nela some.",
+         "b": 1
+        },
+        {
+         "t": " Pedras, flechas e corpos desaparecem sem barulho ao tocá-la.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "O que se diz sobre ela\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Os vilavivianos:",
+         "b": 1
+        },
+        {
+         "t": " a Muralha foi erguida para proteger Edoran de algo, e alguém precisa vigiar caso ela caia.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Os sábios de Zoldrah:",
+         "b": 1
+        },
+        {
+         "t": " é uma construção arcana de escala impossível, talvez anterior aos próprios Dragões Anciões.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A Ordem da Cruz:",
+         "b": 1
+        },
+        {
+         "t": " uma penitência divina que cerca um mundo pecador. Alguns pregadores dizem que ela cairá quando o último herege for queimado.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Os clãs orcs de Gorgol:",
+         "b": 1
+        },
+        {
+         "t": " o \"Fogo que Fecha a Casa\". Os anciãos dizem que, além dela, está a terra de onde os orcs vieram.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Os elfos de Celegon (antes da queda):",
+         "b": 1
+        },
+        {
+         "t": " chamavam-na \"o Selo\" e se recusavam a falar dela com outras raças.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O povo comum:",
+         "b": 1
+        },
+        {
+         "t": " que é o fim do mundo, e pronto.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_2",
+       "r": [
+        {
+         "t": "História\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "A Primavera Cinzenta\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Antes da Muralha, existia um reino chamado Aviv, cujas terras ficavam além do lugar onde hoje está a parede de luz. Na fronteira com Edoran, Aviv mantinha uma fortaleza de passagem, guardada pela Sétima Coorte: três mil soldados, suas famílias, ferreiros, curandeiros e escribas.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Numa manhã de primavera, a Muralha se ergueu, sem aviso, som ou tremor, cortando a estrada, a fortaleza e metade do acampamento. Quem estava do lado errado virou cinza. Quem estava do lado de Edoran nunca mais viu casa. O comandante da Coorte, Ilhar, o Primeiro Escudo, ordenou que ninguém abandonasse o posto até que viesse de Aviv a ordem de recuar. A ordem nunca veio. O posto virou cidade, e a cidade ganhou o nome de Vil'Aviv.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "Os Anos de Fome\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A terra ao redor da Muralha é seca, quente e cinzenta. Nas primeiras gerações, Vil'Aviv quase morreu de fome. O que salvou a cidade foi a única coisa que ela tinha de sobra: soldados. O Primeiro Contrato foi assinado em troca de grãos, uma centena de lanças por um inverno de comida. Desde então, a cidade vive de vender guerra.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "A Batalha dos Irmãos\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Com o tempo, reinos rivais começaram a contratar Companhias de Vil'Aviv ao mesmo tempo. Na Batalha dos Irmãos, duas Companhias vilavivianas se encontraram em lados opostos e lutaram até o fim, porque o contrato mandava. Morreram mais de oitocentos vilavivianos num único dia. Da vergonha dessa batalha nasceu a Lei do Escudo Partido.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "A Noite da Brecha\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Há cerca de três séculos, durante uma Respiração, a luz da Muralha se apagou num trecho estreito por uma noite inteira. Os registros oficiais dizem apenas que \"algo atravessou\", que a Vigília lutou até o amanhecer e que, quando a luz voltou, metade da cidade estava morta. Desde então existe a Guarda Cinzenta, uma tropa que nunca é contratada por ninguém e cuja única função é estar pronta caso a Brecha se repita.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "A era recente\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Nas últimas décadas, Vil'Aviv vendeu Companhias para quase todos os lados. Lutaram contra pragas em Bel'Agur, guardaram caravanas de Zoldrah e operaram a artilharia pesada na batalha em Celegon que asfixiou o Dragão Ancião Zhaitan. Depois da Noite dos Regicidas, Companhias vilavivianas acabaram dos dois lados da guerra entre Xhalteah e o Norte. Com a morte de Desmond Thorncrest, a Companhia que o servia ficou sem contratante.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_2",
+       "r": [
+        {
+         "t": "A cidade\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Vil'Aviv é uma cidade sem noite: a luz da Muralha ilumina as ruas a qualquer hora, e as sombras apontam sempre para longe dela. O tempo é medido pelo sol do lado oposto e pelos sinos das trocas de turno da Vigília, a cada seis horas. As casas têm quartos sem janelas, enterrados no chão, para que se possa dormir.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A cidade é feita de basalto negro, vidro de muralha e ferro escurecido, sem nenhum enfeite além dos nomes dos mortos gravados nas paredes. As fachadas voltadas para a Muralha são cegas. A cidade sobe em terraços: quanto mais perto da luz, mais sagrado e mais militar; quanto mais longe, mais comum e mais estrangeiro.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "Os distritos\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O Anel da Vigília:",
+         "b": 1
+        },
+        {
+         "t": " torres de vigia à beira do Vidro, com sentinelas em turnos de seis horas. O lugar mais honrado da cidade.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O Campo dos Nomes:",
+         "b": 1
+        },
+        {
+         "t": " esplanada de obsidiana com os nomes de todos os vilavivianos mortos desde a Primavera Cinzenta.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A Forja:",
+         "b": 1
+        },
+        {
+         "t": " quartéis, arenas e dormitórios onde as crianças são treinadas.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A Cidadela de Ferro:",
+         "b": 1
+        },
+        {
+         "t": " sede da Mesa de Ferro, arquivo dos contratos e arsenal principal.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Os Alojamentos das Companhias:",
+         "b": 1
+        },
+        {
+         "t": " cada Companhia tem seu bloco, com estandarte, refeitório e sala de memórias.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O Bairro dos Mantenedores:",
+         "b": 1
+        },
+        {
+         "t": " ferreiros, vidreiros, curandeiros e escribas.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O Fórum dos Contratos:",
+         "b": 1
+        },
+        {
+         "t": " onde emissários estrangeiros negociam. O único lugar onde forasteiros podem dormir.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A Feira de Fora:",
+         "b": 1
+        },
+        {
+         "t": " mercado de comerciantes estrangeiros, fora dos muros.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "As muralhas de pedra da cidade são viradas para o lado errado: protegem Vil'Aviv de Edoran, não da Muralha. No alto de cada torre do Anel há um farol de vidro que concentra a luz num feixe, capaz de mandar sinais a grandes distâncias ou de cegar um exército inteiro.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_2",
+       "r": [
+        {
+         "t": "Governo e hierarquia\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Vil'Aviv é governada por soldados que já não lutam. O poder vem do mérito em batalha, nunca do sangue.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O Primeiro Escudo:",
+         "b": 1
+        },
+        {
+         "t": " comandante supremo, eleito vitalício pela Mesa de Ferro entre os veteranos mais condecorados. Assina os contratos e representa a cidade diante dos reis. O atual é "
+        },
+        {
+         "t": "Corvan Thale",
+         "b": 1
+        },
+        {
+         "t": ", um velho de um olho só, pragmático até a crueldade.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A Voz da Vigília:",
+         "b": 1
+        },
+        {
+         "t": " comanda o Anel e a Guarda Cinzenta, guarda os registros das Respirações e pode vetar qualquer contrato que enfraqueça a vigilância da Muralha. A atual é "
+        },
+        {
+         "t": "Maelis Orn",
+         "b": 1
+        },
+        {
+         "t": ", uma mulher silenciosa que passou mais tempo no Anel do que qualquer pessoa viva.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A Mesa de Ferro:",
+         "b": 1
+        },
+        {
+         "t": " doze ex-comandantes de Companhia, os \"Doze\". Votam os grandes contratos, julgam crimes graves e elegem o Primeiro Escudo.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Os Pesadores:",
+         "b": 1
+        },
+        {
+         "t": " os juízes do contrato. Negociam com emissários estrangeiros e julgam quando um contrato foi cumprido ou quebrado.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Pela "
+        },
+        {
+         "t": "Lei do Terço",
+         "b": 1
+        },
+        {
+         "t": ", pelo menos um terço dos soldados deve estar sempre na cidade, guardando a Muralha.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "As patentes\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Cria:",
+         "b": 1
+        },
+        {
+         "t": " criança ou jovem em treinamento na Forja, dos 7 aos 17 anos.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Lança:",
+         "b": 1
+        },
+        {
+         "t": " soldado que passou na Prova da Muralha.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Escudo:",
+         "b": 1
+        },
+        {
+         "t": " veterano que cumpriu ao menos um contrato.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Porta-Estandarte:",
+         "b": 1
+        },
+        {
+         "t": " líder de uma dezena.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Mão:",
+         "b": 1
+        },
+        {
+         "t": " oficial de campo, comanda cem soldados.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Comandante:",
+         "b": 1
+        },
+        {
+         "t": " líder de uma Companhia inteira, de 300 a 1.000 soldados.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Doze:",
+         "b": 1
+        },
+        {
+         "t": " membro da Mesa de Ferro.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "As camadas da sociedade\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Portadores de Escudo:",
+         "b": 1
+        },
+        {
+         "t": " os cidadãos plenos, todo vilaviviano que passou na Prova. Homens e mulheres servem e comandam do mesmo jeito.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Mantenedores:",
+         "b": 1
+        },
+        {
+         "t": " quem não passou na Prova ou não pode mais lutar. Respeitados e essenciais, mas sem voto nos contratos.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Filhos da Coorte:",
+         "b": 1
+        },
+        {
+         "t": " as crianças pertencem à cidade. Até os sete anos vivem com a família; depois, vão para a Forja.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Os Sem Escudo:",
+         "b": 1
+        },
+        {
+         "t": " banidos por covardia, quebra de contrato ou traição. Têm o nome raspado das paredes e são expulsos.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Forasteiros:",
+         "b": 1
+        },
+        {
+         "t": " não têm direito algum, salvo no Fórum dos Contratos.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_2",
+       "r": [
+        {
+         "t": "A Forja\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Todo vilaviviano passa dez anos na Forja, dos 7 aos 17, e termina diante da Muralha numa prova que nem todos sobrevivem. No dia em que completa sete anos, a criança recebe dos pais o "
+        },
+        {
+         "t": "Último Abraço",
+         "b": 1
+        },
+        {
+         "t": " e é entregue a um instrutor. A partir dali, não tem mais nome, só um número.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Os Anos de Pedra (7 a 10):",
+         "b": 1
+        },
+        {
+         "t": " resistência. Carregar pedras, marchar no calor, dormir pouco.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Os Anos de Ferro (10 a 13):",
+         "b": 1
+        },
+        {
+         "t": " armas e formações. Cada Cria recebe um Irmão de Escudo.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Os Anos de Vidro (13 a 16):",
+         "b": 1
+        },
+        {
+         "t": " vida perto do Vidro, tática, leitura de contratos, sinais de farol e primeiras escoltas reais.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A Caçada (16):",
+         "b": 1
+        },
+        {
+         "t": " um mês sozinho no Ermo Cinzento, com uma faca e um cantil.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A Prova da Muralha (17):",
+         "b": 1
+        },
+        {
+         "t": " a passagem para a vida adulta.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Irmãos de Escudo",
+         "b": 1
+        },
+        {
+         "t": " são o laço mais forte da cultura vilaviviana, mais forte que família e casamento. Se um morre em combate, o outro carrega o escudo dele até o Campo dos Nomes.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "A Prova da Muralha\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Na troca de turno da meia-noite, a Cria atravessa o Vidro descalça até o Marco, um pilar de basalto a trinta passos da Muralha, e fica de pé ali, com um escudo de vidro diante do corpo, até o sino seguinte, seis horas depois. Quem recua se torna Mantenedor. Quem cai nem sempre volta vivo. Quem fica volta ao amanhecer como Lança. Alguns dizem ter ouvido algo dentro do zumbido: um sussurro, uma palavra, um nome. A Forja ensina que é delírio do calor.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Ao amanhecer, o novo Lança pressiona o antebraço esquerdo contra uma placa de vidro aquecida na luz da Muralha. A queimadura cicatriza em linhas verticais, como os veios da parede: a "
+        },
+        {
+         "t": "Marca",
+         "b": 1
+        },
+        {
+         "t": ", que qualquer um em Edoran sabe reconhecer. Na mesma manhã, ele escolhe seu "
+        },
+        {
+         "t": "nome de escudo",
+         "b": 1
+        },
+        {
+         "t": ". Um forasteiro adulto também pode pedir a "
+        },
+        {
+         "t": "Prova Tardia",
+         "b": 1
+        },
+        {
+         "t": ", com um Comandante como padrinho. Poucos sobrevivem; menos ainda passam.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_2",
+       "r": [
+        {
+         "t": "Cultura e costumes\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "O Código do Contrato\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O contrato é a nossa terra.",
+         "b": 1
+        },
+        {
+         "t": " Uma vez assinado, é cumprido até a última letra.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O cliente nunca é traído.",
+         "b": 1
+        },
+        {
+         "t": " Nenhuma oferta maior compra um vilaviviano no meio de um contrato.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Não julgamos a causa, julgamos o preço.\n",
+         "b": 1
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A Vigília vem antes de tudo.",
+         "b": 1
+        },
+        {
+         "t": " Nenhum contrato pode ser usado contra a Muralha ou contra a cidade.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Se o contratante morre,",
+         "b": 1
+        },
+        {
+         "t": " o contrato passa aos herdeiros. Sem herdeiros, a Companhia cumpre a última ordem recebida até o fim do prazo e depois volta para casa.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "A Lei do Escudo Partido\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Quando duas Companhias de Vil'Aviv se encontram em lados opostos, elas não lutam entre si. Os dois Comandantes duelam no meio do campo até que um se renda ou não possa mais lutar, e o escudo do perdedor é partido ao meio. A Companhia derrotada deixa o campo e devolve metade do pagamento. Nenhum vilaviviano assina um contrato que omita essa lei.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "Costumes\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A saudação:",
+         "b": 1
+        },
+        {
+         "t": " o punho direito tocando a Marca no antebraço esquerdo.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A Mesa Comum:",
+         "b": 1
+        },
+        {
+         "t": " todos comem juntos. Pão preto, lentilha, carne seca e o amargo "
+        },
+        {
+         "t": "chá de cinza",
+         "b": 1
+        },
+        {
+         "t": ".\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O silêncio em batalha:",
+         "b": 1
+        },
+        {
+         "t": " um único grito no início do combate, \"Vigília!\", e depois só tambores e sinais.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Bebida:",
+         "b": 1
+        },
+        {
+         "t": " proibida durante contrato.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Linhas de contrato:",
+         "b": 1
+        },
+        {
+         "t": " cada contrato cumprido é gravado como uma linha fina na armadura.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A língua:",
+         "b": 1
+        },
+        {
+         "t": " comandos, juramentos e orações são ditos em "
+        },
+        {
+         "t": "aviviano antigo",
+         "b": 1
+        },
+        {
+         "t": ", a língua da Sétima Coorte.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Música:",
+         "b": 1
+        },
+        {
+         "t": " tambores de bronze, trompas de chifre e vozes graves. O "
+        },
+        {
+         "t": "Canto da Vigília",
+         "b": 1
+        },
+        {
+         "t": " é entoado a cada troca de turno: "
+        },
+        {
+         "t": "\"Ainda de pé, ainda acordados, a primavera não voltou. Se a ordem vier, estaremos aqui. Se não vier, estaremos aqui.\"\n",
+         "i": 1
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Casamento:",
+         "b": 1
+        },
+        {
+         "t": " um "
+        },
+        {
+         "t": "Pacto de Lar",
+         "b": 1
+        },
+        {
+         "t": ", contrato renovado a cada sete anos ou desfeito sem drama.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Funerais:",
+         "b": 1
+        },
+        {
+         "t": " o morto é "
+        },
+        {
+         "t": "devolvido à luz",
+         "b": 1
+        },
+        {
+         "t": ", deitado junto ao Marco ao amanhecer. Quem morre longe é queimado onde caiu, e só o escudo volta para casa.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "Festas\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A Noite da Primavera:",
+         "b": 1
+        },
+        {
+         "t": " aniversário da Primavera Cinzenta. A cidade para por uma hora em silêncio diante da Muralha, a Hora da Espera, e depois faz a única grande festa do ano.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O Dia dos Nomes:",
+         "b": 1
+        },
+        {
+         "t": " cada Companhia lê os nomes dos seus mortos do ano no Campo dos Nomes.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O Retorno:",
+         "b": 1
+        },
+        {
+         "t": " quando uma Companhia volta de um contrato, é recebida no portão com tambores.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "Crimes e punições\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Covardia em batalha:",
+         "b": 1
+        },
+        {
+         "t": " exílio. O nome é raspado de todas as paredes, e a Marca é cortada com uma lâmina.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Quebrar um contrato:",
+         "b": 1
+        },
+        {
+         "t": " exílio do culpado e multa pesada para toda a Companhia.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Matar outro vilaviviano fora do Escudo Partido:",
+         "b": 1
+        },
+        {
+         "t": " morte. O culpado é entregue à Muralha, caminhando até ela pelo próprio pé.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Roubo ou briga:",
+         "b": 1
+        },
+        {
+         "t": " trabalho forçado entre os Mantenedores.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Revelar os segredos da Cidadela:",
+         "b": 1
+        },
+        {
+         "t": " morte, sem julgamento público.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_2",
+       "r": [
+        {
+         "t": "Fé: a Vigília\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Vil'Aviv não tem deuses. Para um povo que pune a deserção com o exílio, os deuses que abandonaram Edoran são os maiores covardes que já existiram, e nos sermões da Forja são chamados de "
+        },
+        {
+         "t": "Desertores",
+         "b": 1
+        },
+        {
+         "t": ". Um vilaviviano pode proteger um templo, desde que paguem, mas nunca se ajoelha diante de um altar.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A única exceção é "
+        },
+        {
+         "t": "Atem",
+         "b": 1
+        },
+        {
+         "t": ", o Deus dos Jogos, o único que ficou no posto. Antes de um duelo do Escudo Partido, é comum que os dois Comandantes joguem um dado no chão e o deixem lá, sem olhar o resultado, \"para que Atem também jogue\".\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "No lugar da religião existe a Vigília: não há templos, só o Anel; não há rezas, só o relatório de turno (\"A luz está de pé. Nada atravessou.\"); não há sacerdotes. Uma crença antiga, passada de Irmão de Escudo para Irmão de Escudo, diz que a Muralha deixa os mortos atravessarem de volta para Aviv. Por isso um vilaviviano não chora em funerais. Diz apenas: \"Chegou em casa antes de mim.\"\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_2",
+       "r": [
+        {
+         "t": "Guerra\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Uma Companhia de Vil'Aviv vale três vezes o seu número em soldados comuns, pela disciplina: não recuam, não saqueiam sem ordem, não fogem e não falam.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O escudo de vidro:",
+         "b": 1
+        },
+        {
+         "t": " alto, de vidro de muralha num quadro de ferro, polido como espelho.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A Agulha:",
+         "b": 1
+        },
+        {
+         "t": " a lança longa, arma principal da formação.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O Dente:",
+         "b": 1
+        },
+        {
+         "t": " espada curta e larga.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A armadura:",
+         "b": 1
+        },
+        {
+         "t": " lamelar de ferro escurecido, cinza e preta, coberta de linhas de contrato.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O visor fumado:",
+         "b": 1
+        },
+        {
+         "t": " placa de vidro escurecido no elmo. Vilavivianos não podem ser cegados por clarão, magia de luz ou sol de frente.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "Formações\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O Muro:",
+         "b": 1
+        },
+        {
+         "t": " a parede de escudos, avançando um passo por batida de tambor.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A Respiração:",
+         "b": 1
+        },
+        {
+         "t": " a parede se abre e se fecha em ritmo, engolindo quem tenta passar.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Os Mil Sóis:",
+         "b": 1
+        },
+        {
+         "t": " a fileira inclina os escudos espelhados para o sol e cega o inimigo.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O Silêncio:",
+         "b": 1
+        },
+        {
+         "t": " ataque noturno sem tochas e sem palavras.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A Vigília Dupla:",
+         "b": 1
+        },
+        {
+         "t": " em cercos, metade dorme enquanto metade luta, em turnos de seis horas.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_3",
+       "r": [
+        {
+         "t": "As Companhias\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Os Filhos da Primavera",
+         "b": 1
+        },
+        {
+         "t": " (uma flor de ferro): a mais antiga, infantaria pesada. Raramente sai da cidade.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A Agulha Negra",
+         "b": 1
+        },
+        {
+         "t": " (uma lança negra sobre fundo cinza): os melhores lanceiros de Edoran. Hoje guarda o palácio do Rei Hiff, em Xhalteah.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O Lobo de Cinza",
+         "b": 1
+        },
+        {
+         "t": " (um lobo uivando para a Muralha): infantaria de montanha e frio. No Norte, cumpre a última ordem de Desmond Thorncrest: defender a fortaleza do Duque até o fim do prazo.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O Martelo",
+         "b": 1
+        },
+        {
+         "t": " (um martelo partindo uma pedra): engenharia de cerco e artilharia. Serviu na batalha de Celegon.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O Sol Partido",
+         "b": 1
+        },
+        {
+         "t": " (um sol cortado ao meio): cavalaria leve e batedores. Em Bel'Agur, escoltando os comboios do porto para Cassian.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A Mão Quieta",
+         "b": 1
+        },
+        {
+         "t": " (uma mão fechada sobre a boca): infiltração, sabotagem e assassinato. Ninguém fora da Mesa de Ferro sabe para quem trabalha.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A Guarda Cinzenta",
+         "b": 1
+        },
+        {
+         "t": " (um olho aberto): defesa contra a Brecha. Nunca é contratada.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_2",
+       "r": [
+        {
+         "t": "Economia e relações\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Vil'Aviv não produz comida suficiente para si mesma. Compra o que come com sangue, vidro e aço. Dois terços de cada contrato vão para o tesouro da cidade e um terço fica com a Companhia. O vidro de muralha e o "
+        },
+        {
+         "t": "aço de luz",
+         "b": 1
+        },
+        {
+         "t": ", temperado no calor do Vidro, são cobiçados em todo o continente: uma espada vilaviviana custa o preço de um cavalo de guerra. Dentro dos muros, usam-se fichas de ferro cunhadas pela Cidadela.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Xhalteah:",
+         "b": 1
+        },
+        {
+         "t": " o maior cliente da história da cidade. Hoje, a Agulha Negra guarda o palácio do Rei Hiff.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O Norte:",
+         "b": 1
+        },
+        {
+         "t": " o Lobo de Cinza defende a fortaleza de um duque morto contra o mesmo Hiff que paga a Agulha Negra.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Bel'Agur:",
+         "b": 1
+        },
+        {
+         "t": " cliente recente e pontual. Cassian paga bem e não faz perguntas.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Gorgol:",
+         "b": 1
+        },
+        {
+         "t": " respeito mútuo e desconfiança antiga. Os orcs nunca contrataram Vil'Aviv, mas compram seu aço. São o único povo que os vilavivianos consideram iguais em combate.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Zoldrah:",
+         "b": 1
+        },
+        {
+         "t": " os sábios querem estudar a Muralha há séculos. Vil'Aviv cobra pelo acesso ao Vidro e nunca deixa um mago chegar perto do Marco.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A Ordem da Cruz:",
+         "b": 1
+        },
+        {
+         "t": " tenta converter os vilavivianos há gerações. Seus pregadores são ouvidos educadamente no Fórum e mandados embora.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_2",
+       "r": [
+        {
+         "t": "Vil'Aviv hoje\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A guerra entre Xhalteah e o Norte fechou as estradas por onde chegava o grão, e a cidade raciona comida pela primeira vez em gerações. Ao mesmo tempo, desde a morte de Zhaitan, a Muralha respirou três vezes em um ano, quando antes isso acontecia uma vez por geração. As sentinelas veem Silhuetas quase toda semana, e a Guarda Cinzenta dobrou os turnos.\n"
+        }
+       ]
+      }
+     ],
+     "filhas": []
+    },
+    {
+     "id": "t.6pv6s3o46s9z",
+     "titulo": "Belegor",
+     "paragrafos": [
+      {
+       "s": "HEADING_1",
+       "r": [
+        {
+         "t": "Belegor\n",
+         "b": 1
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A Cidade-Ilha da Tecnomancia\n",
+         "i": 1
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Belegor é um titã de ferro, bronze e runas: uma cidade-porto construída sobre pilares metálicos que se estendem ao mar e ao céu. Ali o Arquimago Ignes ergueu o Obelisco do Progresso, uma torre-fábrica onde runas e circuitos arcanos se unem para moldar a tecnomancia de Belegor, a Archtech. É a capital do fazer, onde a magia vira máquina e a máquina aprende a cantar.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_2",
+       "r": [
+        {
+         "t": "Geografia e infraestrutura\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Píeres rúnicos:",
+         "b": 1
+        },
+        {
+         "t": " docas que flutuam por éter; cordas e rampas ligam a cidade às rotas de dirigíveis.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O Obelisco do Progresso:",
+         "b": 1
+        },
+        {
+         "t": " torre que funciona como fundição, laboratório e manifesto. Suas runas pulsantes iluminam a cidade à noite.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Distritos:",
+         "b": 1
+        },
+        {
+         "t": " Altura (a zona da elite e dos inventores), Fornalha (indústria pesada), Quarteirão dos Autômatos (onde construções sencientes despertam) e o Pátio dos Veleiros Aéreos.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_2",
+       "r": [
+        {
+         "t": "Sociedade e cultura\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Classe trabalhadora mecanizada:",
+         "b": 1
+        },
+        {
+         "t": " operários que convivem com autômatos; oficinas e guildas dominam a vida social.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Estética:",
+         "b": 1
+        },
+        {
+         "t": " neon rúnico, engrenagens e faíscas, numa arquitetura que corta o céu.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Emancipação da Engrenagem:",
+         "b": 1
+        },
+        {
+         "t": " um movimento crescente que exige direitos para os autômatos sencientes.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_2",
+       "r": [
+        {
+         "t": "Economia e tecnologia\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Indústria:",
+         "b": 1
+        },
+        {
+         "t": " armas de pulso arcano, motores rúnicos, dirigíveis comerciais e criaturas mecânicas.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Exportação:",
+         "b": 1
+        },
+        {
+         "t": " produtos de Archtech para os reinos e hangares para exploradores.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Pirataria industrial:",
+         "b": 1
+        },
+        {
+         "t": " roubo de runas e falsificação de circuitos arcanos.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_2",
+       "r": [
+        {
+         "t": "Poder e política\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Conselho das Forjas:",
+         "b": 1
+        },
+        {
+         "t": " assembleia das guildas industriais, onde Ignes é a voz mais influente, mesmo quando não está presente.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Espiões e patentes:",
+         "b": 1
+        },
+        {
+         "t": " roubo de projetos e de \"patentes rúnicas\", que Ignes protege com um sigilo quase religioso.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_2",
+       "r": [
+        {
+         "t": "Locais notáveis\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O Arsenal Luminário:",
+         "b": 1
+        },
+        {
+         "t": " onde armas de pulso são testadas em arenas privadas.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A Doca de Lançamento da Auroravela:",
+         "b": 1
+        },
+        {
+         "t": " estaleiro de dirigíveis de competição.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O Santuário dos Circuitos:",
+         "b": 1
+        },
+        {
+         "t": " templo híbrido onde magos e engenheiros rezam pela estabilidade das runas.\n"
+        }
+       ],
+       "l": 1
+      }
+     ],
+     "filhas": []
+    },
+    {
+     "id": "t.z43lydvkvb6o",
+     "titulo": "Zoldrah",
+     "paragrafos": [
+      {
+       "s": "HEADING_1",
+       "r": [
+        {
+         "t": "Zoldrah\n",
+         "b": 1
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A Cidade do Conhecimento\n",
+         "i": 1
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Zoldrah é um labirinto de pedra, pergaminho e luz translúcida: a cidade-biblioteca cujas prateleiras são ladeiras e cujas torres abrigam salas onde o tempo parece respeitar menos quem não conhece as regras. Fundamento da ordem arcana, é lá que o Arquimago Solon mantém a Academia Arcana e a rígida Licença de Arcano.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_2",
+       "r": [
+        {
+         "t": "Geografia e arquitetura\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Prateleiras-cidadela:",
+         "b": 1
+        },
+        {
+         "t": " edifícios inteiros feitos de estantes, com corredores que se movem em ciclos diurnos.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A Biblioteca Magna:",
+         "b": 1
+        },
+        {
+         "t": " coleção que reúne milênios de conhecimento, com muitos textos únicos e idiomas extintos.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A Academia e o Hall de Provas:",
+         "b": 1
+        },
+        {
+         "t": " campo de testes com arenas, câmaras de ilusão e salas de lógica viva.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "As Raízes do Éter:",
+         "b": 1
+        },
+        {
+         "t": " as profundezas da Academia, onde pulsam as Linhas de Ley e fica o Planetário Arcano.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_2",
+       "r": [
+        {
+         "t": "Cultura e hábitos\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Disciplina:",
+         "b": 1
+        },
+        {
+         "t": " o silêncio é valorizado, com códigos de vestimenta e cerimonial de estudo.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Ordem das Páginas:",
+         "b": 1
+        },
+        {
+         "t": " guilda de copistas, lexicógrafos e guardiões do selo.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Valor social:",
+         "b": 1
+        },
+        {
+         "t": " ser aprovado na Licença de Arcano é o prestígio supremo; famílias inteiras economizam por gerações para pagar tutores.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_2",
+       "r": [
+        {
+         "t": "Instituições e governo\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Concílio dos Mestres:",
+         "b": 1
+        },
+        {
+         "t": " inclui Solon e define currículos, livros proibidos e políticas de ensino.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Tribunal de Licenciamento:",
+         "b": 1
+        },
+        {
+         "t": " administra as provas e julga transgressores.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Serviços:",
+         "b": 1
+        },
+        {
+         "t": " cartografia mística, tradução de ruínas e detecção de heresias.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_2",
+       "r": [
+        {
+         "t": "A Licença de Arcano\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Todo aspirante a mago precisa passar pelo treinamento formal da Academia. A Licença é uma série de provas que medem teoria, execução, resistência moral e criatividade sob pressão. Os testes simulam perda, tentação e combate, e muitos candidatos falham tragicamente.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_2",
+       "r": [
+        {
+         "t": "Locais notáveis\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O Círculo das Letras:",
+         "b": 1
+        },
+        {
+         "t": " fórum público onde debates acalorados definem novas interpretações arcanas.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O Cofre dos Tomos Selados:",
+         "b": 1
+        },
+        {
+         "t": " seção restrita, com grimórios que \"não devem\" ser lidos.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O Scriptorium do Silente:",
+         "b": 1
+        },
+        {
+         "t": " onde magias vocais são estudadas e proibidas.\n"
+        }
+       ],
+       "l": 1
+      }
+     ],
+     "filhas": []
+    },
+    {
+     "id": "t.nqpzur88032q",
+     "titulo": "O'nima",
+     "paragrafos": [
+      {
+       "s": "HEADING_1",
+       "r": [
+        {
+         "t": "O'nima\n",
+         "b": 1
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O Olho do Tornado\n",
+         "i": 1
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O'nima é um arquipélago de ilhas flutuantes preso no interior de um tornado colossal: não um fenômeno do clima, mas um vórtice vivo de magia. A física ali é instável. Trechos de solo e montanhas giram em órbitas próprias, portas levam a lugares que não estavam ali antes e o dia pode dobrar sobre si mesmo. A Arquimaga Lyra é a sua guardiã, e muitos juram que ela é o tornado tanto quanto o tornado a abriga.\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_2",
+       "r": [
+        {
+         "t": "Geografia e física local\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Ilhas-rotor:",
+         "b": 1
+        },
+        {
+         "t": " blocos de terra que descrevem trajetórias circulares ao redor do Olho. Algumas têm gravidade invertida por períodos; outras, rios que correm para cima.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O Olho:",
+         "b": 1
+        },
+        {
+         "t": " um cilindro de vento e luz no centro, origem das correntes e o lugar onde a presença de Lyra é mais forte.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Pontos de ancoragem:",
+         "b": 1
+        },
+        {
+         "t": " cadeias rúnicas e gigantescos ferrolhos de pedra que impedem as ilhas menores de serem expelidas. Muitos foram roubados por caçadores de tempestade.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Flora e fauna:",
+         "b": 1
+        },
+        {
+         "t": " gale-lírios que só florescem com vento, gárgulas-de-vórtice que se alimentam de mana do ar e os temíveis drakes-de-tempestade.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_2",
+       "r": [
+        {
+         "t": "Sociedade e cultura\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Habitantes:",
+         "b": 1
+        },
+        {
+         "t": " nômades que pulam de ilha em ilha, os \"andarilhos de maré\" que surfam correntes de ar e tribos de catadores de destroços.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Música e rito:",
+         "b": 1
+        },
+        {
+         "t": " cantos de vento, rituais que \"convidam as correntes\" para permitir a passagem. O cumprimento comum é inclinar-se e espalhar cinzas ao vento.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Regras locais:",
+         "b": 1
+        },
+        {
+         "t": " nada entra sem convite, e insultar o Olho é blasfêmia. O visitante recebe uma \"Corrente\", um laço de tecido marcado com runas que o protege dentro de certa órbita.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_2",
+       "r": [
+        {
+         "t": "Economia e trocas\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Comércio:",
+         "b": 1
+        },
+        {
+         "t": " fragmentos de vidro-tempestade (vidro que captura relâmpagos), cristais de mana instáveis e artefatos desmontados de viajantes perdidos.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Transporte:",
+         "b": 1
+        },
+        {
+         "t": " capitães de dirigíveis dispostos a arriscar o Olho, vendidos no mercado negro.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Renda:",
+         "b": 1
+        },
+        {
+         "t": " batedores vendem mapas das rotas aéreas, que só existem por algumas horas.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_2",
+       "r": [
+        {
+         "t": "Instituições e poder\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Corte do Olho:",
+         "b": 1
+        },
+        {
+         "t": " conselho informal dos anciãos dos clãs e dos Tecelões, que leem os padrões das correntes. Lyra raramente aparece em público, mas seu \"Sussurro\" basta para mudar decisões.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Proteção:",
+         "b": 1
+        },
+        {
+         "t": " tempestades vivas e guardiões elementais. Quem tenta impor uma lei de fora sofre a \"expulsão de correntes\".\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "HEADING_2",
+       "r": [
+        {
+         "t": "Locais notáveis\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "\n"
+        }
+       ]
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "A Torre do Sopro:",
+         "b": 1
+        },
+        {
+         "t": " refúgio de Lyra no Olho, construída de uma pedra que nunca cai. Dizem que quem alcança o topo ouve o passado do vento.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "O Mercado da Gira:",
+         "b": 1
+        },
+        {
+         "t": " feira suspensa de artefatos e mapas mutáveis.\n"
+        }
+       ],
+       "l": 1
+      },
+      {
+       "s": "NORMAL_TEXT",
+       "r": [
+        {
+         "t": "Os Estaleiros de Salvevento:",
+         "b": 1
+        },
+        {
+         "t": " docas improvisadas onde dirigíveis em mau estado são consertados à força.\n"
+        }
+       ],
+       "l": 1
       }
      ],
      "filhas": []
@@ -3479,6 +7038,22 @@
            "t": "Parente de sangue de Términa. No fim da guerra contra Zhaitan, armou um golpe em Xhalteah: ergueu a espada de Alagio, matou Términa e tomou o trono. Hoje é o Rei de Xhalteah e culpa os heróis pela morte dela.\n"
           }
          ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "O homem belo e esguio que se apresentava em público como Hiff era, na verdade, um servo fingindo ser ele. O verdadeiro Hiff sempre foi o Homem da Máscara de Ferro.\n"
+          }
+         ]
         }
        ],
        "filhas": []
@@ -3535,6 +7110,22 @@
            "t": "Uma figura usando uma máscara prateada com um símbolo da cruz vermelha.\n"
           }
          ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Por trás da máscara estava o verdadeiro Hiff. O homem que aparecia em público com o nome dele era apenas um dublê. Ninguém sabe ainda por que ele se escondia.\n"
+          }
+         ]
         }
        ],
        "filhas": []
@@ -3580,7 +7171,7 @@
          "s": "NORMAL_TEXT",
          "r": [
           {
-           "t": "Lazarus Morven, líder da Lâmina Escarlate, uma guilda de vampiros. Contratou a companhia de Boorbach, Soma, Dahlia e Meggie para recuperar artefatos de uma caravana élfica, e a marca do seu Contrato de Alma ficou no peito do grupo. Soma rompeu de vez o pacto ao entregar os ossos misteriosos diretamente a Sólon.\n"
+           "t": "Lazarus Morven, líder da Lâmina Escarlate, uma guilda de vampiros. Contratou a companhia de Boorbach, Soma, Dahlia e Meggie para encontrar uma caravana élfica desaparecida perto de Gorgol e recuperar seus artefatos e refugiados. Soma rompeu de vez o pacto ao entregar os ossos misteriosos diretamente a Sólon.\n"
           }
          ]
         },
@@ -3596,7 +7187,7 @@
          "s": "NORMAL_TEXT",
          "r": [
           {
-           "t": "Ninguém tem notícias dele desde a revolta em Xhalteah."
+           "t": "No Grande Conselho de Tanah, comprou as dívidas de Bel'Agur em nome da Lâmina Escarlate e, como reparação pelo contrato quebrado, tornou o grupo fiador da guilda por meio de um Contrato de Alma. Ninguém tem notícias dele desde a revolta em Xhalteah."
           },
           {
            "t": "\n"
@@ -3767,7 +7358,138 @@
          "s": "NORMAL_TEXT",
          "r": [
           {
-           "t": "Arqui-mago de Belegor.\n"
+           "t": "Arquimago de Belegor, um dos três Arquimagos de Edoran, ao lado de Solon e Lyra."
+          },
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "HEADING_2",
+         "r": [
+          {
+           "t": "Personalidade e filosofia\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Visionário e inquieto, Ignes enxerga a magia como uma ferramenta de evolução. Onde outros veem limites, ele enxerga caminhos. Para ele, a fusão entre arcano e tecnologia é inevitável, e resistir a ela é resistir ao futuro.\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "HEADING_2",
+         "r": [
+          {
+           "t": "Aparência\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Veste uma mistura de túnicas arcanas e armaduras tecnomágicas. Um de seus braços é parcialmente feito de Archtech, coberto de runas pulsantes.\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "HEADING_2",
+         "r": [
+          {
+           "t": "Papel no mundo\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Criador da Archtech, a tecnomancia de Belegor, Ignes moldou uma revolução arcana: armas de pulso, construtos sencientes e até dirigíveis movidos por circuitos rúnicos. Sua torre em Belegor é chamada de Obelisco do Progresso.\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "HEADING_2",
+         "r": [
+          {
+           "t": "Influência\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Reverenciado como profeta de um mundo novo e criticado como herege pelos tradicionalistas, é o engenheiro da mudança da Tríade dos Arquimagos, e atrai tanto gênios quanto fanáticos para a sua causa.\n"
           }
          ]
         }
@@ -3791,10 +7513,135 @@
          "s": "NORMAL_TEXT",
          "r": [
           {
-           "t": "Uma dos três Arquimagos de Edoran, ao lado de Solon e Ignes. No plano de Gideon contra Zhaitan, seus xamãs varreriam a névoa necrótica com ventos de fora do anel, deixando o céu limpo."
-          },
+           "t": "Uma dos três Arquimagos de Edoran, ao lado de Solon e Ignes, e regente de O'nima. No plano de Gideon contra Zhaitan, seus xamãs varreriam a névoa necrótica com ventos de fora do anel, deixando o céu limpo.\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
           {
            "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "HEADING_2",
+         "r": [
+          {
+           "t": "Personalidade e filosofia\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Lyra é instintiva e visceral, e acredita que a magia é vida em seu estado mais puro, sem moldes, sem correntes e sem dogmas. Para ela, controlar a magia é uma blasfêmia; o verdadeiro poder está em se deixar consumir por ela.\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "HEADING_2",
+         "r": [
+          {
+           "t": "Aparência\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Seus cabelos flutuam como se estivessem sempre sob correntes de ar invisíveis. Os olhos têm o brilho de relâmpagos distantes, e a pele carrega pequenas marcas de queimadura, cicatrizes da energia selvagem que manipula.\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "HEADING_2",
+         "r": [
+          {
+           "t": "Papel no mundo\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Guardiã de O'nima, Lyra protege o vórtice selvagem e só concede passagem a quem julga digno. Muitos acreditam que ela mesma seja uma extensão do tornado que envolve sua terra.\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "HEADING_2",
+         "r": [
+          {
+           "t": "Influência\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Inspira os magos que buscam a magia instintiva, xamânica, elemental e caótica. É vista como a chama indomável da Tríade dos Arquimagos.\n"
           }
          ]
         }
@@ -3818,7 +7665,7 @@
          "s": "NORMAL_TEXT",
          "r": [
           {
-           "t": "Arquimago que vive em Tanah, um dos três Arquimagos de Edoran, ao lado de Ignes e Lyra. Quando Celegon caiu, convocou os governantes sobreviventes para o Grande Conselho em sua residência, por meio de uma ave forjada em metal arcano, e recebeu de Soma os ossos misteriosos.\n"
+           "t": "Arquimago regente de Zoldrah, com residência em Tanah, um dos três Arquimagos de Edoran, ao lado de Ignes e Lyra. Quando Celegon caiu, convocou os governantes sobreviventes para o Grande Conselho em sua residência, por meio de uma ave forjada em metal arcano, e recebeu de Soma os ossos misteriosos.\n"
           }
          ]
         },
@@ -3834,10 +7681,135 @@
          "s": "NORMAL_TEXT",
          "r": [
           {
-           "t": "Depois do Conselho, levou o grupo às Raízes do Éter, sob a Academia Arcana de Zoldrah, para estabilizar os Ossos Negros de Celegon. Ali o grupo descobriu o Protocolo Lâmina do Inverno: depois de calcular milhões de cenários contra Zhaitan, Solon concluiu que a única saída era cortar a magia do continente. Ao ser flagrado, quase matou o grupo, e só parou quando Gideon Vance interveio."
-          },
+           "t": "Depois do Conselho, levou o grupo às Raízes do Éter, sob a Academia Arcana de Zoldrah, para estabilizar os Ossos Negros de Celegon. Ali o grupo descobriu o Protocolo Lâmina do Inverno: depois de calcular milhões de cenários contra Zhaitan, Solon concluiu que a única saída era cortar a magia do continente. Ao ser flagrado, quase matou o grupo, e só parou quando Gideon Vance interveio.\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
           {
            "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "HEADING_2",
+         "r": [
+          {
+           "t": "Personalidade e filosofia\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Sereno, austero e inquebrantável, Solon acredita que a magia deve ser domada pela disciplina, pelo estudo e pela ordem. Para ele, cada palavra, cada gesto e cada runa têm peso e consequência. Ele se vê como o vigia que impede o mundo de afundar no caos.\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "HEADING_2",
+         "r": [
+          {
+           "t": "Aparência\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Um homem de presença fria, com longas vestes cinzentas bordadas de símbolos arcanos dourados. A barba é prateada, e os olhos brilham como brasas em cinzas. Nunca levanta a voz: sua autoridade vem do silêncio e do olhar.\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "HEADING_2",
+         "r": [
+          {
+           "t": "Papel no mundo\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Mestre de Zoldrah e fundador da Academia Arcana, onde todo aspirante a mago precisa passar por treinamento formal. Criou a Licença de Arcano e controla quem pode ou não exercer magia livremente.\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "HEADING_2",
+         "r": [
+          {
+           "t": "Influência\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "\n"
+          }
+         ]
+        },
+        {
+         "s": "NORMAL_TEXT",
+         "r": [
+          {
+           "t": "Seus métodos são temidos e respeitados. Muitos o consideram o pilar da civilização arcana; outros o chamam de tirano dos grimórios. Sua aprovação é rara e preciosa, e seu julgamento, implacável.\n"
           }
          ]
         }
