@@ -3,7 +3,7 @@ tags:
   - arco
 ---
 
-Tudo começou quando o [[Rei Nuthre]], ciente de que seu trono repousava sobre uma farsa, confiou a um de seus agentes a missão secreta de procurar o enigmático [[Cassian|Lobo Cinzento]] na taverna Sopro da Dama e obter o [[Colar Vivre]], a única relíquia capaz de revelar o verdadeiro descendente do herói [[Alaggio]].
+Tudo começou quando o [[Rei Nuthre]], ciente de que seu trono repousava sobre uma farsa, confiou a um de seus agentes a missão secreta de procurar o enigmático [[Cassian|Lobo Cinzento]] na taverna Sopro da Dama e obter o [[Colar Vivre]], a única relíquia capaz de revelar o verdadeiro descendente do herói [[Alaggio|Alagio]].
 
 Sob a tutela de Lobo Cinzento, formou-se um grupo improvável composto por [[Aisha]], [[Aurora]], [[Boorbach]] e [[Soma]]. A busca pela relíquia os levou até as muralhas gélidas de [[Fort Kelra|Forte Kelra]], onde o jovem e arrogante [[Mikha|Lorde Mikha]], de apenas dezesseis anos, exigiu que exterminassem uma ameaça goblin nas ruínas vizinhas antes de revelar o paradeiro do colar.
 

@@ -3,13 +3,13 @@ tags:
   - arco
 ---
 
-A paz da trégua dos clãs mal tivera tempo de respirar quando um colossal feixe azul rasgou os céus do continente: [[Celegon]] caiu em ruínas e as próprias Linhas da Lei começaram a apodrecer sob o domínio de [[Zoltan]].
+A paz da trégua dos clãs mal tivera tempo de respirar quando um colossal feixe azul rasgou os céus do continente: [[Celegon]] caiu em ruínas e as próprias Linhas da Lei começaram a apodrecer sob o domínio de [[Zoltan|Zhaitan]].
 
 Pouco depois, uma ave forjada em metal arcano pousou em [[Gorgol]] trazendo o chamado urgente do arquimago [[Solon|Sólon]], que convocava todos os governantes sobreviventes para um tratado decisivo em sua residência em [[Tanah]].
 
 Sentindo o peso da ruína iminente, [[Soma]] rompeu de vez seu pacto com [[Lazarus]] e entregou os ossos misteriosos diretamente nas mãos de Sólon. Assim, os salões de Tanah tornaram-se o palco do Grande Conselho, reunindo figuras que antes só se encontravam em campos opostos: ao lado de Sólon e Soma estavam [[Desmond Thorncrest|Desmond]], agora Rei do Norte, os conspiradores [[Vicius Higfre|Vicius]] e [[Tombadir]],  líder de [[O'del Manor]], a [[Rainha Yilva]] acompanhada do arquimago [[Ignes]] de [[Belegor]], a misteriosa Arquimaga do Caos, elfos da noite, o [[O Homem da Máscara de Ferro|homem da máscara de ferro]] e [[Cassian|Lobo Cinzento]].
 
-No ápice desse encontro, Lazarus surgiu diante de todos, baixou o capuz e lançou uma nova tempestade política sobre a mesa ao se declarar o filho bastardo de Yilva e opositor direto de Belegor, deixando o destino do continente suspenso às vésperas da guerra final contra Zoltan.
+No ápice desse encontro, Lobo Cinzento se levantou diante de todos, baixou o capuz e lançou uma nova tempestade política sobre a mesa ao se declarar o filho bastardo de Yilva e opositor direto de Belegor, deixando o destino do continente suspenso às vésperas da guerra final contra Zhaitan.
 
 ## A Descida às Raízes
 
@@ -133,12 +133,12 @@ Gideon crava uma adaga enferrujada bem no centro de Celegon, no mapa.
 
 O silêncio no salão é o som da rendição. Gideon Vance amarrou cada líder com a corda do próprio ego e competência. A magia não vai lutar com magia; eles criaram uma armadilha perfeita de física, luz e vácuo.
 
-A guerra contra Zoltan seguiu o plano de Gideon. Solon drenou as Linhas de Ley ao redor de Celegon e abriu um vácuo onde nenhuma magia funcionava. Os paladinos de Hiff ergueram a gaiola de luz que impediu o dragão de fugir, os xamãs de Lyra limparam o céu, a artilharia de Ignes despedaçou a horda de mortos-vivos e os vampiros de Lazarus caíram do alto sobre os generais inimigos. A Horda de Gorgol, com Boorbach no centro, abriu caminho até o dragão, e quando a magia voltou, Términa estava diante dele. Zoltan caiu, e ninguém morreu.
+A guerra contra Zhaitan seguiu o plano de Gideon. Solon drenou as Linhas de Ley ao redor de Celegon e abriu um vácuo onde nenhuma magia funcionava. Os paladinos de Hiff ergueram a gaiola de luz que impediu o dragão de fugir, os xamãs de Lyra limparam o céu, a artilharia de Ignes despedaçou a horda de mortos-vivos e os vampiros de Lazarus caíram do alto sobre os generais inimigos. A Horda de Gorgol, com Boorbach no centro, abriu caminho até o dragão, e quando a magia voltou, Términa estava diante dele. Zhaitan caiu, e ninguém morreu.
 
-Depois da batalha, todos foram descansar em [[Xhalteah]], e foi ali que Hiff armou a emboscada. Ele pretendia executar o grupo naquela noite e tomar o trono, e conseguiu. Uma grande batalha estourou no centro da capital entre a [[Ordem da Cruz]] e os soldados de Desmond e de Lazarus, que tentavam proteger os heróis e impedir o golpe. No meio dela, Hiff ergueu a espada cravada de [[Alaggio]] e a usou para matar Términa, que se pôs na frente de Boorbach para protegê-lo. Desmond ficou para enfrentar Hiff enquanto o grupo fugia com a ajuda do Lobo Cinzento, e morreu na luta.
+Depois da batalha, todos foram descansar em [[Xhalteah]], e foi ali que Hiff armou a emboscada. Ele pretendia executar o grupo naquela noite e tomar o trono, e conseguiu. Uma grande batalha estourou no centro da capital entre a [[Ordem da Cruz]] e os soldados de Desmond e de Lazarus, que tentavam proteger os heróis e impedir o golpe. No meio dela, Hiff ergueu a espada cravada de [[Alaggio|Alagio]] e a usou para matar Términa, que se pôs na frente de Boorbach para protegê-lo. Desmond ficou para enfrentar Hiff enquanto o grupo fugia com a ajuda do Lobo Cinzento, e morreu na luta.
 
 Hiff se tornou Rei de Xhalteah e espalhou a mentira de que os heróis, e Boorbach em especial, mataram Términa enquanto ela tentava proteger Hiff, seu parente de sangue. Desde então eles são conhecidos como os Regicidas e caçados por todo o continente. Fugiram para o Norte.
 
 ---
 
-← [[III - A ameaça de Zoltan]] · [[index|Índice]] · [[V - A Trégua da Neve]] →
+← [[III - A ameaça de Zhaitan]] · [[index|Índice]] · [[V - A Trégua da Neve]] →

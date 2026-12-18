@@ -14,7 +14,7 @@ Mapa da campanha, a partir do Omnibus.
 - [[Prólogo]]
 - [[I - O Regicídio]]
 - [[II - Fortaleza de Marfim]]
-- [[III - A ameaça de Zoltan]]
+- [[III - A ameaça de Zhaitan]]
 - [[IV - Tambores de guerra]]
 - [[V - A Trégua da Neve]]
 
