@@ -36,6 +36,7 @@ Mapa da campanha, a partir do Omnibus.
 ## Livros e cartas
 
 - [[Carta interceptada]]
+- [[Fogbound Firewood]]
 
 ## Lugares
 
@@ -44,7 +45,6 @@ Mapa da campanha, a partir do Omnibus.
 - [[Bel'Agur]]
 - [[Belegor]]
 - [[Celegon]]
-- [[Fogbound Firewood]]
 - [[Fort Kelra]]
 - [[Gorgol]]
 - [[King's Icewell]]

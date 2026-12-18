@@ -1,6 +1,4 @@
 ---
-aliases:
-  - "Omnibus intro"
 tags:
   - arco
 ---

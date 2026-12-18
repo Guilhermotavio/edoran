@@ -2,7 +2,7 @@
 aliases:
   - "Firewood"
 tags:
-  - lugar
+  - carta
 ---
 
 Ao norte das estradas mais seguras, onde a umidade se agarra às roupas e o sol mal rompe a copa das árvores, ergue-se a **Fogbound Firewood**, uma floresta antiga envolta por névoa constante e por histórias que poucos ousam confirmar. Seu nome é sussurrado com cautela por viajantes, lenhadores e caçadores, pois há muito se diz que aquela mata não é apenas um lugar, mas uma presença.
