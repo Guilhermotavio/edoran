@@ -38,6 +38,7 @@ apelidos:
   "Mikha": ["Lorde Mikha"]
   "Rainha Yilva": ["Yilva"]
   "Cassian": ["Lobo Cinzento"]
+  "Celegon": ["reino élfico de Celegon"]
   "Lady Celeste Vaelor": ["Lady Celeste", "Celeste"]
   "Hiff": ["Hiff O Iluminado"]
   "O Homem da Máscara de Ferro": ["homem da máscara de ferro", "Homem da Máscara de Ferro"]
@@ -66,27 +67,24 @@ notas_extras:
     texto: "Lança do Lobo de Cinza. Recebeu do Comandante Orsk a missão de descobrir o que aconteceu com os quarenta soldados desaparecidos da Companhia."
   - nome: "Meggie"
     pasta: "Personagens/Jogadores"
-    texto: "Integrante do grupo, presente nas Raízes do Éter quando Gideon Vance apareceu."
+    texto: "Integrante do grupo formado depois do salto de dez anos, com Boorbach, Soma e Dahlia. Estava nas Raízes do Éter quando Gideon Vance apareceu."
   - nome: "Dahlia"
     pasta: "Personagens/Jogadores"
     apelidos: ["Dhalia"]
-    texto: "Integrante da companhia contratada por Lazarus."
+    texto: "Integrante do grupo formado depois do salto de dez anos, com Boorbach, Soma e Meggie."
+  - nome: "Vash"
+    pasta: "Personagens/Jogadores"
+    texto: "Juntou-se ao grupo de Boorbach, Soma, Dahlia e Meggie depois do salto de dez anos."
   - nome: "Aisha"
     pasta: "Personagens/Jogadores"
-    texto: "Integrante do grupo original formado sob a tutela do Lobo Cinzento. Sua vila é Owl Groove."
+    texto: "Integrante do grupo original formado sob a tutela do Lobo Cinzento, com Aurora, Boorbach e Soma, até a queda de Celegon. Sua vila é Owl Groove."
   - nome: "Aurora"
     pasta: "Personagens/Jogadores"
-    texto: "Integrante do grupo original formado sob a tutela do Lobo Cinzento."
-  - nome: "Silvern"
-    pasta: "Personagens/Jogadores"
-    texto: "Integrante da companhia contratada por Lazarus."
-  - nome: "Oliver"
-    pasta: "Personagens/Jogadores"
-    texto: "Integrante da companhia contratada por Lazarus."
+    texto: "Integrante do grupo original formado sob a tutela do Lobo Cinzento, com Aisha, Boorbach e Soma, até a queda de Celegon."
   - nome: "Términa"
     pasta: "Personagens/Nobreza de Xhalteah"
     apelidos: ["Termina"]
-    texto: "A legítima herdeira do trono de Xhalteah, encontrada por Boorbach. Revelou sua identidade ao povo orc e recebeu a lealdade dos cinco clãs. Foi o gatilho do plano de Gideon Vance contra Zoltan. Foi morta por Hiff com a espada de Alaggio quando protegia Boorbach."
+    texto: "A legítima herdeira do trono de Xhalteah, encontrada por Boorbach e Lobo Cinzento pouco antes da queda de Celegon. Ressuscitou Garshnak, revelou sua identidade ao povo orc e recebeu a lealdade dos cinco clãs. Foi o gatilho do plano de Gideon Vance contra Zhaitan. Foi morta por Hiff com a espada de Alagio quando protegia Boorbach."
   - nome: "Sigrun Thorncrest"
     pasta: "Personagens/O Norte"
     apelidos: ["Sigrun"]
@@ -110,20 +108,20 @@ notas_extras:
   - nome: "Gideon Vance"
     pasta: "Personagens/Arqui-magos"
     apelidos: ["Gideon"]
-    texto: "Arquimago exilado pelo Coro dos Arquimagos há cinquenta anos. Apareceu nas Raízes do Éter para impedir Solon de matar o grupo e propôs o plano que derrotou Zoltan."
-  - nome: "Zoltan"
+    texto: "Arquimago exilado pelo Coro dos Arquimagos há cinquenta anos. Apareceu nas Raízes do Éter para impedir Solon de matar o grupo e propôs o plano que derrotou Zhaitan."
+  - nome: "Zhaitan"
     pasta: "Personagens/Inimigos"
-    apelidos: ["Zhaitan"]
-    texto: "O dragão necromante. Destruiu Celegon e apodreceu as Linhas de Ley. Foi derrotado no plano de Gideon Vance."
+    apelidos: ["Zoltan"]
+    texto: "O dragão necromante, Dragão Ancião despertado em Celegon pelo sino do culto. Destruiu Celegon e apodreceu as Linhas de Ley. Foi derrotado no plano de Gideon Vance."
   - nome: "Vruk"
     pasta: "Personagens/Gorgol e os Clãs Orcs"
-    texto: "O traidor que abriu os portões de Gorgol a Zoltan, apontado por Garshnak."
+    texto: "O traidor que abriu os portões de Gorgol a Zhaitan, apontado por Garshnak."
   - nome: "Lila"
     pasta: "Personagens/Outros"
     texto: "Citada por Tombadir no recado a Soma: \"Se sobreviver, volte para casa. Lila está esperando.\""
-  - nome: "Alaggio"
+  - nome: "Alagio"
     pasta: "Personagens/Outros"
-    apelidos: ["Alagio", "Herói Alaggio"]
+    apelidos: ["Alaggio", "Herói Alagio"]
     texto: "O herói lendário que enfrentou o Rei Demônio e cravou sua espada numa rocha no centro de Xhalteah."
   - nome: "King's Icewell"
     pasta: "Lugares"
@@ -182,4 +180,4 @@ notas_extras:
     texto: "Um dos cinco clãs de Gorgol, hoje comandado por Boorbach."
   - nome: "Colar Vivre"
     pasta: "Organizações e objetos"
-    texto: "A relíquia capaz de revelar o verdadeiro descendente do herói Alaggio."
+    texto: "A relíquia capaz de revelar o verdadeiro descendente do herói Alagio."
