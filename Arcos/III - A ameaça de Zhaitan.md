@@ -5,7 +5,7 @@ tags:
 
 Dez anos se passaram desde que [[Boorbach]] se separou de seus antigos companheiros e cumpriu o propósito da jornada ao encontrar [[Términa|Termina]], a legítima herdeira do trono de [[Xhalteah]].
 
-Quando o dragão necromante [[Zhaitan]] despertou sua sombra sobre o continente, uma nova companhia, formada por Boorbach, [[Soma]], [[Dahlia]] e [[Meggie]], à qual mais tarde se juntariam [[Vash]] e [[Bram]], foi contratada por [[Lazarus]], da [[Lâmina Escarlate]], para recuperar artefatos de uma caravana élfica. Em um desfiladeiro congelado, o grupo interceptou uma carta selada com magia de sangue que denunciava uma traição iminente: um dos cinco líderes orcs havia se aliado ao dragão para entregar [[Gorgol]].
+Quando o dragão necromante [[Zhaitan]] despertou sua sombra sobre o continente, uma nova companhia, formada por Boorbach, [[Soma]], [[Dahlia]] e [[Meggie]], à qual mais tarde se juntariam [[Vash]] e [[Bram]], foi contratada por [[Lazarus]], da [[Lâmina Escarlate]], para encontrar uma caravana élfica desaparecida perto de [[Gorgol]] e recuperar seus artefatos, ossos de energia obscura e grimórios sobre [[Celegon]], além de seus sete refugiados. Guiado por três bruxas que surgiam e sumiam na mata, o grupo atravessou a Floresta da Neblina até um desfiladeiro congelado, onde encontrou mortos os sete elfos da caravana e interceptou uma carta selada com magia de sangue que denunciava uma traição iminente: um dos cinco líderes orcs havia se aliado ao dragão para entregar Gorgol.
 
 Ao chegarem ao grande acampamento de guerra, Boorbach reencontrou sua mãe, [[Garshnak]], líder do [[Clã Gromkar]], e expôs a conspiração diante dos representantes de Gromkar, Durokhan, Morgash, Throkmar e Gorgar
 

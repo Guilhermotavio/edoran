@@ -50,6 +50,7 @@ Mapa da campanha, a partir do Omnibus.
 - [[King's Icewell]]
 - [[Nelvar Mines]]
 - [[O'del Manor]]
+- [[O'nima]]
 - [[Owl Groove]]
 - [[Ruínas de Tharin]]
 - [[Tanah]]

@@ -19,7 +19,7 @@ Investigando a origem do ataque, os heróis perceberam que as Linhas de Ley de C
 
 Diante do cataclismo, Ego sacrificou a própria existência para restaurar a barreira mágica do castelo de Celegon, dando aos sobreviventes o tempo de que precisavam para tentar fugir. O destino daquele grupo permaneceu um mistério.
 
-Pouco antes da queda de Celegon, nos confins do continente, Boorbach e Lobo Cinzento haviam encontrado [[Términa]], a legítima herdeira do trono de Xhalteah.
+Pouco antes do despertar de Zhaitan, nos confins do continente, Boorbach e Lobo Cinzento haviam encontrado [[Términa]], a legítima herdeira do trono de Xhalteah.
 
 ---
 

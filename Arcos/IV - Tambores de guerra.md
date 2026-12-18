@@ -9,11 +9,19 @@ Pouco depois, uma ave forjada em metal arcano pousou em [[Gorgol]] trazendo o ch
 
 Sentindo o peso da ruína iminente, [[Soma]] rompeu de vez seu pacto com [[Lazarus]] e entregou os ossos misteriosos diretamente nas mãos de Sólon. Assim, os salões de Tanah tornaram-se o palco do Grande Conselho, reunindo figuras que antes só se encontravam em campos opostos: ao lado de Sólon e Soma estavam [[Desmond Thorncrest|Desmond]], agora Rei do Norte, os conspiradores [[Vicius Higfre|Vicius]] e [[Tombadir]],  líder de [[O'del Manor]], a [[Rainha Yilva]] acompanhada do arquimago [[Ignes]] de [[Belegor]], a misteriosa Arquimaga do Caos, elfos da noite, o [[O Homem da Máscara de Ferro|homem da máscara de ferro]] e [[Cassian|Lobo Cinzento]].
 
-No ápice desse encontro, Lobo Cinzento se levantou diante de todos, baixou o capuz e lançou uma nova tempestade política sobre a mesa ao se declarar o filho bastardo de Yilva e opositor direto de Belegor, deixando o destino do continente suspenso às vésperas da guerra final contra Zhaitan.
+No ápice desse encontro, Lobo Cinzento se levantou diante de todos, baixou o capuz e lançou uma nova tempestade política sobre a mesa ao se declarar opositor do governo de [[Bel'Agur]] e filho bastardo de Yilva, o verdadeiro herdeiro do reino, deixando o destino do continente suspenso às vésperas da guerra final contra Zhaitan.
+
+Antes que a poeira baixasse, [[Hiff]] declarou que Bel'Agur agora pertencia à [[Ordem da Cruz]], já que fora ela quem curara a Rainha Yilva do envenenamento, e que nenhum herdeiro apagaria essa dívida. Lazarus deu um passo à frente, sorrindo, e comprou as dívidas de Bel'Agur em nome da [[Lâmina Escarlate]]. Hiff aceitou vender, e o reino passou das mãos da Ordem para as da Lâmina Escarlate e do Lobo Cinzento.
+
+Em seguida, Lazarus cobrou reparação pelo contrato quebrado. Um pergaminho em chamas surgiu diante do grupo, um colar de runas se fechou no pescoço de Soma, e as marcas do Contrato de Alma queimaram em todos: a partir dali, os heróis eram fiadores da Lâmina Escarlate, obrigados a cumprir sem falhas qualquer missão dada por ela. Se Cassian e Bel'Agur caíssem, as runas os consumiriam até que a dívida do reino fosse paga. Das chamas de Lazarus saiu ainda um novo companheiro: [[Vash]], um infernal de pele roxa e rosto de leão, funcionário da Lâmina, que passaria a ser os olhos de Lazarus junto ao grupo. Sua arma trazia o símbolo de [[Xylidur]].
+
+Hiff, por sua vez, pagou pela defesa de [[Xhalteah]] e conseguiu de Vicius passagem livre para os soldados da Ordem pela capital. Foi Solon quem calou o salão, erguendo os ossos: a morte não aceitaria ouro, e o verdadeiro perigo estava lá fora, vindo devorar todos os vivos. Mais tarde, o Lobo Cinzento contou que Desmond pedira sua ajuda sem dizer por quê, e que o Norte proclamara independência de Xhalteah, incluindo Nexus Bridge.
+
+Na véspera da guerra, [[Boorbach]] entregou a cada companheiro um broche que simbolizava [[Términa]] e o próprio grupo.
 
 ## A Descida às Raízes
 
-**A Chegada e o Clima:** A sessão começa com a tensão pós-Tratado das Cinzas. O grupo chega à [[Zoldrah|Academia Arcana de Zoldrah]]. A marca de Lazarus queima sutilmente no peito dos jogadores (o Contrato de Alma). Mestre Solon guia o grupo para as profundezas da academia, descendo espirais de pedra maciça até as "Raízes do Éter". O ar cheira a ozônio, pedra fria e poeira milenar. Grossos veios azuis de magia pura (as Linhas de Ley) pulsam nas paredes.
+**A Chegada e o Clima:** A sessão começa com a tensão pós-Tratado das Cinzas. O grupo chega à Academia Arcana de [[Zoldrah]]. A marca de Lazarus queima sutilmente no peito dos jogadores (o Contrato de Alma). Mestre Solon guia o grupo para as profundezas da academia, descendo espirais de pedra maciça até as "Raízes do Éter". O ar cheira a ozônio, pedra fria e poeira milenar. Grossos veios azuis de magia pura (as Linhas de Ley) pulsam nas paredes.
 
 **O Diálogo com Mestre Solon:** Solon para diante de imensas portas de chumbo. Sua postura é gélida e exausta.
 
@@ -97,7 +105,7 @@ Gideon crava uma adaga enferrujada bem no centro de Celegon, no mapa.
 
 **Gideon Vance:** *(Caminhando até Solon, a voz calma e inabalável de um mestre ensinando um aluno)* "O rebote só destrói a represa se a água não tiver para onde fluir, Solon. Nós não vamos segurar a magia para sempre. Zhaitan vai estar no centro desse vácuo, de boca aberta, morrendo de fome. Quando você soltar a tensão, a magia não vai bater nas paredes da terra; ela vai jorrar direto para a garganta do dragão. E ele vai engasgar."
 
-**2. O Embate com [[Hiff]] (A Gaiola de Luz)** Hiff levanta-se, a armadura branca rangendo. O desdém pinga de suas palavras.
+**2. O Embate com Hiff (A Gaiola de Luz)** Hiff levanta-se, a armadura branca rangendo. O desdém pinga de suas palavras.
 
 **Hiff:** "E enquanto o dragão 'engasga' no seu vácuo teórico, o que impede a criatura de simplesmente voar para fora do raio e atacar nossas cidades buscando energia? Vai me pedir para os meus paladinos correrem atrás dele com lanças mundanas?"
 
@@ -113,11 +121,11 @@ Gideon crava uma adaga enferrujada bem no centro de Celegon, no mapa.
 
 **4. O Embate com Lazarus (As Estacas no Coração)** Lazarus Morven bate as unhas polidas na mesa. O sorriso felino carrega veneno.
 
-**Lazarus:** "Adorável. Uma zona morta onde a magia não funciona. E suponho que você quer que a [[Lâmina Escarlate]] marche no centro disso? Se não há magia, meus vampiros ficam lentos. Perdemos nossas ilusões, nossas curas. Você me pede para jogar meus imortais em um moedor de carne físico, apenas para distrair infantaria?"
+**Lazarus:** "Adorável. Uma zona morta onde a magia não funciona. E suponho que você quer que a Lâmina Escarlate marche no centro disso? Se não há magia, meus vampiros ficam lentos. Perdemos nossas ilusões, nossas curas. Você me pede para jogar meus imortais em um moedor de carne físico, apenas para distrair infantaria?"
 
 **Gideon Vance:** *(Gideon se apoia na mesa, o rosto a centímetros do de Lazarus)* "Eu não quero a sua guilda lutando, Morven. Eu quero que vocês pulem de aeronaves acima da zona morta. Vampiros são as únicas criaturas fisicamente duráveis o suficiente para sobreviver a uma queda livre direto no fosso necrótico sem magia de levitação. Vocês não vão lutar; vocês vão cravar âncoras arcanas no peito dos generais mortos-vivos. Quando Solon devolver a magia, essas âncoras vão explodir de dentro para fora, destruindo a cadeia de comando. Vocês farão o que fazem de melhor: assassinato de precisão, sem testemunhas. Sobreviva a isso, e Edoran terá uma dívida eterna de sangue com os vampiros." *(Lazarus estreita os olhos. O risco de pular do céu sem magia é extremo, mas a utilidade tática dos seus "imortais" quebra o seu argumento de que vampiros não servem para a guerra de cerco. Ele aceita).*
 
-**5. O Embate de Gorgol e [[Boorbach]] (A Caçada Bruta)** Gideon vira-se para Boorbach e as frentes orcs, e a voz dele engrossa, soando perigosamente como um verdadeiro deus da guerra.
+**5. O Embate de Gorgol e Boorbach (A Caçada Bruta)** Gideon vira-se para Boorbach e as frentes orcs, e a voz dele engrossa, soando perigosamente como um verdadeiro deus da guerra.
 
 **Gideon Vance:** "Lá dentro do vácuo, não haverá feitiços de cura. Não haverá escudos brilhantes ou ressurreições. Será apenas carne, osso, aço e vontade. Quem em Edoran é moldado pela própria terra para esmagar montanhas com as mãos nuas?"
 
@@ -127,7 +135,7 @@ Gideon crava uma adaga enferrujada bem no centro de Celegon, no mapa.
 
 **Gideon Vance:** "E então, sobram vocês. Boorbach e a horda orc abrirão o caminho até a boca do dragão. Quando Zhaitan estiver exposto, sofrendo no vácuo de Solon, a gaiola de Hiff o impedirá de fugir. Nós daremos o sinal."
 
-*(Ele olha diretamente para [[Términa]])* > **Gideon Vance:** "Solon vai religar a energia do continente. A magia vai jorrar como um tsunami de volta para o vale, e o dragão vai tentar engolir tudo de uma vez. Mas antes que ele morda essa energia, Términa... você precisa estar na frente dele. Você é a única criatura viva que carrega a Faísca de Criação de dois mundos."
+*(Ele olha diretamente para Términa)* > **Gideon Vance:** "Solon vai religar a energia do continente. A magia vai jorrar como um tsunami de volta para o vale, e o dragão vai tentar engolir tudo de uma vez. Mas antes que ele morda essa energia, Términa... você precisa estar na frente dele. Você é a única criatura viva que carrega a Faísca de Criação de dois mundos."
 
 **Gideon Vance:** "Você vai canalizar o seu sangue híbrido nisso. O dragão vai engolir a sua faísca, achando que é magia pura. Mas não se combate o vazio com mais vazio, combate-se com a criação. O choque da sua linhagem divina com a necrose dele vai colapsar o núcleo do Ancião. Isso vai exigir muito de você, menina. Você vai sentir como se o seu espírito estivesse sendo puxado. Mas você não estará sozinha; os seus amigos garantirão que o caminho esteja livre. Vocês são o gatilho desta guerra."
 
@@ -135,7 +143,7 @@ O silêncio no salão é o som da rendição. Gideon Vance amarrou cada líder c
 
 A guerra contra Zhaitan seguiu o plano de Gideon. Solon drenou as Linhas de Ley ao redor de Celegon e abriu um vácuo onde nenhuma magia funcionava. Os paladinos de Hiff ergueram a gaiola de luz que impediu o dragão de fugir, os xamãs de Lyra limparam o céu, a artilharia de Ignes despedaçou a horda de mortos-vivos e os vampiros de Lazarus caíram do alto sobre os generais inimigos. A Horda de Gorgol, com Boorbach no centro, abriu caminho até o dragão, e quando a magia voltou, Términa estava diante dele. Zhaitan caiu, e ninguém morreu.
 
-Depois da batalha, todos foram descansar em [[Xhalteah]], e foi ali que Hiff armou a emboscada. Ele pretendia executar o grupo naquela noite e tomar o trono, e conseguiu. Uma grande batalha estourou no centro da capital entre a [[Ordem da Cruz]] e os soldados de Desmond e de Lazarus, que tentavam proteger os heróis e impedir o golpe. No meio dela, Hiff ergueu a espada cravada de [[Alagio]] e a usou para matar Términa, que se pôs na frente de Boorbach para protegê-lo. Desmond ficou para enfrentar Hiff enquanto o grupo fugia com a ajuda do Lobo Cinzento, e morreu na luta.
+Depois da batalha, todos foram descansar em Xhalteah, e foi ali que Hiff armou a emboscada. Ele pretendia executar o grupo naquela noite e tomar o trono, e conseguiu. Uma grande batalha estourou no centro da capital entre a Ordem da Cruz e os soldados de Desmond e de Lazarus, que tentavam proteger os heróis e impedir o golpe. No meio dela, Hiff ergueu a espada cravada de [[Alagio]] e a usou para matar Términa, que se pôs na frente de Boorbach para protegê-lo. Desmond ficou para enfrentar Hiff enquanto o grupo fugia com a ajuda do Lobo Cinzento, e morreu na luta.
 
 Hiff se tornou Rei de Xhalteah e espalhou a mentira de que os heróis, e Boorbach em especial, mataram Términa enquanto ela tentava proteger Hiff, seu parente de sangue. Desde então eles são conhecidos como os Regicidas e caçados por todo o continente. Fugiram para o Norte.
 
