@@ -1,7 +1,7 @@
 ---
 aliases:
-  - "Alagio"
-  - "Herói Alaggio"
+  - "Alaggio"
+  - "Herói Alagio"
 tags:
   - personagem
 ---

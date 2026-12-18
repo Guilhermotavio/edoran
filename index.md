@@ -83,7 +83,7 @@ Mapa da campanha, a partir do Omnibus.
 
 ## Inimigos
 
-- [[Zoltan]]
+- [[Zhaitan]]
 
 ## Jogadores
 
@@ -93,9 +93,8 @@ Mapa da campanha, a partir do Omnibus.
 - [[Bram]]
 - [[Dahlia]]
 - [[Meggie]]
-- [[Oliver]]
-- [[Silvern]]
 - [[Soma]]
+- [[Vash]]
 
 ## Lâmina Escarlate
 
@@ -146,5 +145,5 @@ Mapa da campanha, a partir do Omnibus.
 
 ## Outros
 
-- [[Alaggio]]
+- [[Alagio]]
 - [[Lila]]

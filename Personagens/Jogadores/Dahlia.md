@@ -5,4 +5,4 @@ tags:
   - personagem
 ---
 
-Integrante da companhia contratada por [[Lazarus]].
+Integrante do grupo formado depois do salto de dez anos, com [[Boorbach]], [[Soma]] e [[Meggie]].

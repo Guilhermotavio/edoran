@@ -11,11 +11,11 @@ Ao alcançarem [[Bel'Agur]], o grupo deparou-se com uma nação sufocada pela mi
 
 Unindo forças aos rebeldes liderados por [[Lady Celeste Vaelor|Lady Celeste]] e [[Garret]], os aventureiros invadiram a imponente Fortaleza de Marfim e resgataram a rainha, mas não conseguiram salvar a terra. A [[Ordem da Cruz]], liderada por [[Hiff]], "O Iluminado", chegou primeiro e conteve a praga, deixando a Rainha Yilva e o reino sob uma dívida política e financeira impagável com a Ordem. Foi uma vitória pela metade: em gratidão, a rainha entregou o [[Colar Vivre]] ao grupo.
 
-Derrotados politicamente por Hiff, os heróis decidiram seguir rumo ao reino élfico de [[Celegon]]. No caminho, uma crise interna rachou o grupo: Boorbach descobriu que [[Soma]], movida pela fome de sangue, havia matado uma criança humana para se alimentar. Uma discussão violenta tomou conta do acampamento, e o restante do grupo ficou do lado de Soma. Indignado, Boorbach abandonou os companheiros e levou consigo o Colar Vivre.
+Derrotados politicamente por Hiff, os heróis decidiram seguir rumo ao [[Celegon|reino élfico de Celegon]]. No caminho, uma crise interna rachou o grupo: Boorbach descobriu que [[Soma]], movida pela fome de sangue, havia matado uma criança humana para se alimentar. Uma discussão violenta tomou conta do acampamento, e o restante do grupo ficou do lado de Soma. Indignado, Boorbach abandonou os companheiros e levou consigo o Colar Vivre.
 
 Os demais subiram o rio de navio até Celegon e encontraram o reino sitiado por hordas de mortos-vivos que atacavam em ondas incessantes. Para conter a invasão, contaram com a ajuda de Ego, um garotinho misterioso e imensamente poderoso. Nesse meio-tempo, Soma abandonou o grupo e sumiu nas sombras.
 
-Investigando a origem do ataque, os heróis perceberam que as Linhas de Ley de Celegon estavam sendo corrompidas por dentro por uma organização secreta. Tentaram intervir, mas um erro permitiu que um dos capangas do culto tocasse um sino ancestral. O som ecoou por toda a região, ativou as runas de corrupção e despertou o Dragão Ancião [[Zoltan|Zhaitan]].
+Investigando a origem do ataque, os heróis perceberam que as Linhas de Ley de Celegon estavam sendo corrompidas por dentro por uma organização secreta. Tentaram intervir, mas um erro permitiu que um dos capangas do culto tocasse um sino ancestral. O som ecoou por toda a região, ativou as runas de corrupção e despertou o Dragão Ancião [[Zhaitan]].
 
 Diante do cataclismo, Ego sacrificou a própria existência para restaurar a barreira mágica do castelo de Celegon, dando aos sobreviventes o tempo de que precisavam para tentar fugir. O destino daquele grupo permaneceu um mistério.
 
