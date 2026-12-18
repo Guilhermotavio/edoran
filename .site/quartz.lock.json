@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "plugins": {
+    "@quartz-community/obsidian-plugin-excalidraw": {
+      "source": "@quartz-community/obsidian-plugin-excalidraw",
+      "version": "1.2.1",
+      "integrity": "sha512-zEqEFa5rj94SRFFuCSfcADTNIST4BArUNy6ITeiCifeuG5wRsnwN2pEeoU+mBtYfG/4iHnxyH5R6HB47RzepwQ==",
+      "resolved": "https://registry.npmjs.org/@quartz-community/obsidian-plugin-excalidraw/-/obsidian-plugin-excalidraw-1.2.1.tgz",
+      "installedAt": "2026-12-18T16:47:16.599Z"
+    },
+    "quartz-leaflet-bases-plugin": {
+      "source": "github:Requiae/quartz-leaflet-bases-plugin",
+      "resolved": "https://github.com/Requiae/quartz-leaflet-bases-plugin.git",
+      "commit": "48da13cf01ba6d742e616da2e837fd2a9478ac79",
+      "installedAt": "2026-12-18T16:47:17.662Z"
+    }
+  }
+}
