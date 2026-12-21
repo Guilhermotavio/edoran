@@ -406,7 +406,7 @@
        "s": "NORMAL_TEXT",
        "r": [
         {
-         "t": "Quando o dragão necromante Zhaitan despertou sua sombra sobre o continente, uma nova companhia, formada por Boorbach, Soma, Dahlia e Meggie, à qual mais tarde se juntariam Vash e Bram, foi contratada por Lazarus, da Lâmina Escarlate, para encontrar uma caravana élfica desaparecida perto de Gorgol e recuperar seus artefatos, ossos de energia obscura e grimórios sobre Celegon, além de seus sete refugiados. Guiado por três bruxas que surgiam e sumiam na mata, o grupo atravessou a Floresta da Neblina até um desfiladeiro congelado, onde encontrou mortos os sete elfos da caravana e interceptou uma carta selada com magia de sangue que denunciava uma traição iminente: um dos cinco líderes orcs havia se aliado ao dragão para entregar Gorgol.\n"
+         "t": "Quando o dragão necromante Zhaitan despertou sua sombra sobre o continente, uma nova companhia, formada por Boorbach, Soma e Meggie, foi contratada por Lazarus, da Lâmina Escarlate, para recuperar uma caravana de elfos sobreviventes de Celegon que estava sendo enviada através de Gorgol, levando também alguns itens resgatados, entre eles ossos negros carregados com a energia de Zhaitan. Para ajudá-los na missão, Lazarus contratou ainda Dahlia e Vash, que a partir dali passaram a seguir com o grupo. Bram só se juntaria a eles mais tarde, já em fuga. Guiado por três bruxas que surgiam e sumiam na mata, o grupo atravessou a Floresta da Neblina até um desfiladeiro congelado, onde encontrou mortos os sete elfos da caravana e interceptou uma carta selada com magia de sangue que denunciava uma traição iminente: um dos cinco líderes orcs havia se aliado ao dragão para entregar Gorgol.\n"
         }
        ]
       },
@@ -565,7 +565,7 @@
        "s": "NORMAL_TEXT",
        "r": [
         {
-         "t": "Em seguida, Lazarus cobrou reparação pelo contrato quebrado. Um pergaminho em chamas surgiu diante do grupo, um colar de runas se fechou no pescoço de Soma, e as marcas do Contrato de Alma queimaram em todos: a partir dali, os heróis eram fiadores da Lâmina Escarlate, obrigados a cumprir sem falhas qualquer missão dada por ela. Se Cassian e Bel'Agur caíssem, as runas os consumiriam até que a dívida do reino fosse paga. Das chamas de Lazarus saiu ainda um novo companheiro: Vash, um infernal de pele roxa e rosto de leão, funcionário da Lâmina, que passaria a ser os olhos de Lazarus junto ao grupo. Sua arma trazia o símbolo de Xylidur.\n"
+         "t": "Em seguida, Lazarus cobrou reparação pelo contrato quebrado. Um pergaminho em chamas surgiu diante do grupo, um colar de runas se fechou no pescoço de Soma, e as marcas do Contrato de Alma queimaram em todos: a partir dali, os heróis eram fiadores da Lâmina Escarlate, obrigados a cumprir sem falhas qualquer missão dada por ela. Se Cassian e Bel'Agur caíssem, as runas os consumiriam até que a dívida do reino fosse paga. Vash, o infernal de pele roxa e rosto de leão que Lazarus contratara para ajudar o grupo na missão da caravana, passou a ser também os olhos da Lâmina entre os heróis. Sua arma trazia o símbolo de Xylidur.\n"
         }
        ]
       },
@@ -1442,7 +1442,7 @@
        "s": "NORMAL_TEXT",
        "r": [
         {
-         "t": "Hiff se tornou Rei de Xhalteah e espalhou a mentira de que os heróis, e Boorbach em especial, mataram Términa enquanto ela tentava proteger Hiff, seu parente de sangue. Desde então eles são conhecidos como os Regicidas e caçados por todo o continente. Fugiram para o Norte.\n"
+         "t": "Hiff se tornou Rei de Xhalteah e espalhou a mentira de que os heróis, e Boorbach em especial, mataram Términa enquanto ela tentava proteger Hiff, seu parente de sangue. Desde então eles são conhecidos como os Regicidas e caçados por todo o continente. Para escapar dos arredores de Xhalteah, o grupo contratou Bram, um mercenário de Vil'Aviv, que o guiou até o Norte.\n"
         }
        ]
       }
@@ -1457,7 +1457,7 @@
        "s": "NORMAL_TEXT",
        "r": [
         {
-         "t": "Os heróis fugiram para o Norte, as terras de Desmond. Seus rostos estavam pregados em cartazes por todo o continente, e Boorbach passou a ser chamado de \"o machado que matou a santa Términa\".\n"
+         "t": "Guiados por Bram, os heróis fugiram para o Norte, as terras de Desmond. Seus rostos estavam pregados em cartazes por todo o continente, e Boorbach passou a ser chamado de \"o machado que matou a santa Términa\".\n"
         }
        ]
       },
@@ -7326,7 +7326,7 @@
          "s": "NORMAL_TEXT",
          "r": [
           {
-           "t": "Lazarus Morven, líder da Lâmina Escarlate, uma guilda de vampiros. Contratou a companhia de Boorbach, Soma, Dahlia e Meggie para encontrar uma caravana élfica desaparecida perto de Gorgol e recuperar seus artefatos e refugiados. Soma rompeu de vez o pacto ao entregar os ossos misteriosos diretamente a Sólon.\n"
+           "t": "Lazarus Morven, líder da Lâmina Escarlate, uma guilda de vampiros. Contratou a companhia de Boorbach, Soma e Meggie para recuperar uma caravana de elfos sobreviventes de Celegon enviada através de Gorgol, com os ossos negros carregados da energia de Zhaitan, e contratou também Dahlia e Vash para ajudá-los. Soma rompeu de vez o pacto ao entregar os ossos misteriosos diretamente a Sólon.\n"
           }
          ]
         },
