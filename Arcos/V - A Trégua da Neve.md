@@ -3,7 +3,7 @@ tags:
   - arco
 ---
 
-Os heróis fugiram para o Norte, as terras de [[Desmond Thorncrest|Desmond]]. Seus rostos estavam pregados em cartazes por todo o continente, e [[Boorbach]] passou a ser chamado de "o machado que matou a santa [[Términa]]".
+Guiados por [[Bram]], os heróis fugiram para o Norte, as terras de [[Desmond Thorncrest|Desmond]]. Seus rostos estavam pregados em cartazes por todo o continente, e [[Boorbach]] passou a ser chamado de "o machado que matou a santa [[Términa]]".
 
 O Norte se recusou a se ajoelhar e seguiu resistindo sem Desmond até o inverno. Então a neve fechou as estradas e parou a guerra, e os dois lados aceitaram a Trégua da Neve, que só dura até o degelo. [[Hiff]] aproveitou a pausa para mandar ao Norte a [[Ordem da Cruz|Inquisição]] em vez de soldados: o [[Caius Merrow|Inquisidor Caius Merrow]] chegou em "missão de paz", oferecendo perdão aos lordes que se ajoelhassem e recolhendo "hereges" que nunca mais eram vistos.
 
@@ -15,7 +15,7 @@ As notícias eram todas ruins. O tesouro de Desmond tinha acabado no contrato do
 
 Quando os outros saíram, Sigrun entregou a [[Soma]] uma carta lacrada que o pai deixara para a filha da Marquesa Maero. Nela, Desmond dizia ter conhecido [[Lady Maria|Maria]] e saber que ela não matou o [[Rei Nuthre]], contava que seus soldados capturados não apareciam em nenhuma prisão do sul e lembrava o que os velhos de O'del Manor contam: a árvore daquela casa só se curva ao sangue de quem a plantou. No fim, pedia que dissessem ao Lobo Cinzento que ele tinha orgulho.
 
-Naquela mesma noite, o Comandante Orsk chamou [[Bram]] para conversar a sós. Quarenta soldados do Lobo de Cinza tinham saído em patrulha e nunca chegaram a King's Icewell. A Inquisição dizia que a nevasca os engolira, mas a trilha terminava na estrada das [[Nelvar Mines]]. Como um ataque da Companhia quebraria a trégua, Orsk deu a missão a quem não existia em nenhum contrato: Bram e os Corvos deveriam descobrir o que tinha acontecido com eles.
+Naquela mesma noite, o Comandante Orsk chamou Bram para conversar a sós. Quarenta soldados do Lobo de Cinza tinham saído em patrulha e nunca chegaram a King's Icewell. A Inquisição dizia que a nevasca os engolira, mas a trilha terminava na estrada das [[Nelvar Mines]]. Como um ataque da Companhia quebraria a trégua, Orsk deu a missão a quem não existia em nenhum contrato: Bram e os Corvos deveriam descobrir o que tinha acontecido com eles.
 
 Nas Nelvar Mines, antigas minas de prata que a Inquisição transformou em prisão, o grupo encontrou os soldados de Vil'Aviv entre os prisioneiros. Perto do fundo da mina, libertou um anão que prometeu pagar a dívida, e a revolta dos prisioneiros abriu caminho para a descida até uma saída secreta, selada a solda, no fundo das galerias.
 

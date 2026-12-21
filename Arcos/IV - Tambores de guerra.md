@@ -13,7 +13,7 @@ No ápice desse encontro, Lobo Cinzento se levantou diante de todos, baixou o ca
 
 Antes que a poeira baixasse, [[Hiff]] declarou que Bel'Agur agora pertencia à [[Ordem da Cruz]], já que fora ela quem curara a Rainha Yilva do envenenamento, e que nenhum herdeiro apagaria essa dívida. Lazarus deu um passo à frente, sorrindo, e comprou as dívidas de Bel'Agur em nome da [[Lâmina Escarlate]]. Hiff aceitou vender, e o reino passou das mãos da Ordem para as da Lâmina Escarlate e do Lobo Cinzento.
 
-Em seguida, Lazarus cobrou reparação pelo contrato quebrado. Um pergaminho em chamas surgiu diante do grupo, um colar de runas se fechou no pescoço de Soma, e as marcas do Contrato de Alma queimaram em todos: a partir dali, os heróis eram fiadores da Lâmina Escarlate, obrigados a cumprir sem falhas qualquer missão dada por ela. Se Cassian e Bel'Agur caíssem, as runas os consumiriam até que a dívida do reino fosse paga. Das chamas de Lazarus saiu ainda um novo companheiro: [[Vash]], um infernal de pele roxa e rosto de leão, funcionário da Lâmina, que passaria a ser os olhos de Lazarus junto ao grupo. Sua arma trazia o símbolo de [[Xylidur]].
+Em seguida, Lazarus cobrou reparação pelo contrato quebrado. Um pergaminho em chamas surgiu diante do grupo, um colar de runas se fechou no pescoço de Soma, e as marcas do Contrato de Alma queimaram em todos: a partir dali, os heróis eram fiadores da Lâmina Escarlate, obrigados a cumprir sem falhas qualquer missão dada por ela. Se Cassian e Bel'Agur caíssem, as runas os consumiriam até que a dívida do reino fosse paga. [[Vash]], o infernal de pele roxa e rosto de leão que Lazarus contratara para ajudar o grupo na missão da caravana, passou a ser também os olhos da Lâmina entre os heróis. Sua arma trazia o símbolo de [[Xylidur]].
 
 Hiff, por sua vez, pagou pela defesa de [[Xhalteah]] e conseguiu de Vicius passagem livre para os soldados da Ordem pela capital. Foi Solon quem calou o salão, erguendo os ossos: a morte não aceitaria ouro, e o verdadeiro perigo estava lá fora, vindo devorar todos os vivos. Mais tarde, o Lobo Cinzento contou que Desmond pedira sua ajuda sem dizer por quê, e que o Norte proclamara independência de Xhalteah, incluindo Nexus Bridge.
 
@@ -145,7 +145,7 @@ A guerra contra Zhaitan seguiu o plano de Gideon. Solon drenou as Linhas de Ley 
 
 Depois da batalha, todos foram descansar em Xhalteah, e foi ali que Hiff armou a emboscada. Ele pretendia executar o grupo naquela noite e tomar o trono, e conseguiu. Uma grande batalha estourou no centro da capital entre a Ordem da Cruz e os soldados de Desmond e de Lazarus, que tentavam proteger os heróis e impedir o golpe. No meio dela, Hiff ergueu a espada cravada de [[Alagio]] e a usou para matar Términa, que se pôs na frente de Boorbach para protegê-lo. Desmond ficou para enfrentar Hiff enquanto o grupo fugia com a ajuda do Lobo Cinzento, e morreu na luta.
 
-Hiff se tornou Rei de Xhalteah e espalhou a mentira de que os heróis, e Boorbach em especial, mataram Términa enquanto ela tentava proteger Hiff, seu parente de sangue. Desde então eles são conhecidos como os Regicidas e caçados por todo o continente. Fugiram para o Norte.
+Hiff se tornou Rei de Xhalteah e espalhou a mentira de que os heróis, e Boorbach em especial, mataram Términa enquanto ela tentava proteger Hiff, seu parente de sangue. Desde então eles são conhecidos como os Regicidas e caçados por todo o continente. Para escapar dos arredores de Xhalteah, o grupo contratou [[Bram]], um mercenário de [[Vil'Aviv]], que o guiou até o Norte.
 
 ---
 
