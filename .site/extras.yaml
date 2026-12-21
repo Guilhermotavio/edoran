@@ -67,14 +67,15 @@ notas_extras:
     texto: "Lança do Lobo de Cinza. Recebeu do Comandante Orsk a missão de descobrir o que aconteceu com os quarenta soldados desaparecidos da Companhia."
   - nome: "Meggie"
     pasta: "Personagens/Jogadores"
-    texto: "Integrante do grupo formado depois do salto de dez anos, com Boorbach, Soma e Dahlia. Estava nas Raízes do Éter quando Gideon Vance apareceu."
+    apelidos: ["Maggie"]
+    texto: "Integrante da companhia formada depois do salto de dez anos com Boorbach e Soma, à qual se juntaram Dahlia, Vash e, mais tarde, Bram. Estava nas Raízes do Éter quando Gideon Vance apareceu."
   - nome: "Dahlia"
     pasta: "Personagens/Jogadores"
     apelidos: ["Dhalia"]
-    texto: "Integrante do grupo formado depois do salto de dez anos, com Boorbach, Soma e Meggie."
+    texto: "Contratada por Lazarus depois do salto de dez anos para ajudar Boorbach, Soma e Meggie a recuperar a caravana de elfos sobreviventes de Celegon. Desde então segue com o grupo."
   - nome: "Vash"
     pasta: "Personagens/Jogadores"
-    texto: "Infernal de pele roxa e rosto de leão, funcionário da Lâmina Escarlate. Surgiu das chamas de Lazarus no Grande Conselho de Tanah e se juntou ao grupo de Boorbach, Soma, Dahlia e Meggie como os olhos de Lazarus. Sua arma traz o símbolo de Xylidur."
+    texto: "Infernal de pele roxa e rosto de leão, funcionário da Lâmina Escarlate. Contratado por Lazarus depois do salto de dez anos para ajudar Boorbach, Soma e Meggie a recuperar a caravana de elfos sobreviventes de Celegon, junto com Dahlia. Também é os olhos de Lazarus no grupo. Sua arma traz o símbolo de Xylidur."
   - nome: "Aisha"
     pasta: "Personagens/Jogadores"
     texto: "Integrante do grupo original formado sob a tutela do Lobo Cinzento, com Aurora, Boorbach e Soma, até o cerco de Celegon. Sua vila é Owl Groove."
